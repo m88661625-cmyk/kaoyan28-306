@@ -378,7 +378,12 @@ function ensureLog(ds) { if (!state.dailyLogs[ds]) state.dailyLogs[ds]={newIds:[
 function esc(s) { return String(s==null?"":s).replace(/[&<>"']/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m])); }
 let toastT = null;
 function toast(msg) { const el=document.getElementById("toast"); el.textContent=msg; el.classList.remove("hidden"); clearTimeout(toastT); toastT=setTimeout(()=>el.classList.add("hidden"),2400); }
-function scoreOfQuestion(q) { if (q.num<=40) return 1.5; if (q.num<=115) return 2; if (q.num<=135) return 1.5; return 2; }
+function scoreOfQuestion(q) {
+  if (Number(q.year) === 2016) {
+    if (q.num<=90) return 1.5; if (q.num<=120) return 2; if (q.num<=150) return 1.5; return 2;
+  }
+  if (q.num<=40) return 1.5; if (q.num<=115) return 2; if (q.num<=135) return 1.5; return 2;
+}
 
 let curTab = "study";
 let studyView = "lecture";
@@ -810,7 +815,7 @@ window.rateCard = (cid, g) => {
 function initTestSelectors() {
   document.getElementById("tLvl1").innerHTML = [`<option value="all">全部科目</option>`]
     .concat(CATALOG.subjects.map(s=>`<option value="${s.id}" ${s.id==='physio'?'selected':''}>${s.icon} ${s.name}</option>`)).join("");
-  document.getElementById("exYearSel").innerHTML = EXAM_INDEX.map(e=>`<option value="${e.year}">${e.year} 年 306 真题（${e.total}题）</option>`).join("");
+  document.getElementById("exYearSel").innerHTML = EXAM_INDEX.map(e=>`<option value="${e.year}">${e.year} 年 306 真题（${e.total}题${e.has_ans!==undefined?` · 标答${e.has_ans}`:''}）</option>`).join("");
   onTestLvl1(false);
 }
 window.setQSource = s => { qSource=s; testSubmitted=false; testChecked={}; document.querySelectorAll("#srcChips .chip").forEach(c=>c.classList.toggle("active",c.dataset.src===s)); renderTest(); };
@@ -849,11 +854,11 @@ function renderInteractiveQ(q, scope) {
   const srcLbl = { past_paper:"历年真题", textbook_drill:"大纲训练", ttsx_bank:"讲义配套题", user_import:"我的题库" }[q.source] || q.source;
   const optsHtml = ["A","B","C","D","E"].filter(k=>q.options&&q.options[k]).map(k=>{
     const p=pick.includes(k), a=(q.answer||"").includes(k);
-    let cls=""; if(!done&&p)cls="selected"; if(done){if(a&&p)cls="right";else if(a&&!p)cls=isX?"missed":"right";else if(!a&&p)cls="wrong";}
+    let cls=""; if(!done&&p)cls="selected"; if(done&&q.answer){if(a&&p)cls="right";else if(a&&!p)cls=isX?"missed":"right";else if(!a&&p)cls="wrong";}
     const mk=(!done&&isX)?`<span class="elim-group" onclick="event.stopPropagation()">${["✓","✗","?"].map(m=>`<button class="elim-btn ${elim[k]===m?'on':''}" onclick="toggleElim('${scope}','${q.id}','${k}','${m}')">${m}</button>`).join("")}</span>`:"";
     return `<div class="q-opt ${cls}" onclick="pickQ('${scope}','${q.id}','${k}',${isX})"><strong>${k}.</strong><span>${esc(q.options[k])}</span>${mk}</div>`;
   }).join("");
-  const status = done ? (pick===q.answer?`<span class="pill pill-ok">✔ 正确</span>`:(isX&&pick&&pick.split("").every(ch=>q.answer.includes(ch))?`<span class="pill pill-warn">⚠ 漏选</span>`:`<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`)) : "";
+  const status = done ? (!q.answer?`<span class="pill pill-warn">待核对</span>`:(pick===q.answer?`<span class="pill pill-ok">✔ 正确</span>`:(isX&&pick&&pick.split("").every(ch=>q.answer.includes(ch))?`<span class="pill pill-warn">⚠ 漏选</span>`:`<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`))) : "";
   return `<div class="q-card" id="${scope}_q_${q.id}">
     <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
       <span class="pill pill-blue">${q.year}·#${q.num}·${q.type}型</span>
@@ -886,6 +891,7 @@ window.checkSingleQ = qid => {
   renderTest();
 };
 function recordAnswerOutcome(q, pick) {
+  if (!q.answer) return;
   const today = todayStr(), ok = pick === q.answer;
   if (!state.qStats[q.id]) state.qStats[q.id] = { attempts:0, correct:0 };
   state.qStats[q.id].attempts++;
@@ -937,7 +943,7 @@ function renderExamRoom() {
   let scoreHtml = "";
   if (examSubmitted) {
     let right=0, tot=0, earn=0; const byS={};
-    examQuestions.forEach(q=>{ const sc=scoreOfQuestion(q); tot+=sc; if(!byS[q.subject])byS[q.subject]={c:0,t:0}; byS[q.subject].t++; if((examDraft[q.id]||"")===q.answer){right++;earn+=sc;byS[q.subject].c++;} });
+    examQuestions.forEach(q=>{ if(!q.answer)return; const sc=scoreOfQuestion(q); tot+=sc; if(!byS[q.subject])byS[q.subject]={c:0,t:0}; byS[q.subject].t++; if((examDraft[q.id]||"")===q.answer){right++;earn+=sc;byS[q.subject].c++;} });
     scoreHtml = `<div class="panel" style="margin-bottom:12px;border-color:var(--primary);">
       <div style="font-size:19px;font-weight:800;color:var(--primary);">🏆 ${yr} 年真题成绩：${earn} / ${tot} 分（正确 ${right}/${examQuestions.length}，${Math.round(right/Math.max(1,examQuestions.length)*100)}%）</div>
       <div style="margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;">

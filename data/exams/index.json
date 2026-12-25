@@ -12,8 +12,24 @@
       "surgery": 37,
       "humanities": 6
     },
-    "missing_ans": 0,
-    "missing_opts": 0
+    "has_ans": 165,
+    "missing_ans": 0
+  },
+  {
+    "year": 2025,
+    "title": "2025年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2025.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 58,
+      "surgery": 31,
+      "humanities": 6
+    },
+    "has_ans": 160,
+    "missing_ans": 5
   },
   {
     "year": 2024,
@@ -28,7 +44,134 @@
       "surgery": 37,
       "humanities": 7
     },
-    "missing_ans": 0,
-    "missing_opts": 0
+    "has_ans": 165,
+    "missing_ans": 0
+  },
+  {
+    "year": 2023,
+    "title": "2023年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2023.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 54,
+      "surgery": 35,
+      "humanities": 6
+    },
+    "has_ans": 7,
+    "missing_ans": 158
+  },
+  {
+    "year": 2022,
+    "title": "2022年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2022.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 56,
+      "surgery": 34,
+      "humanities": 5
+    },
+    "has_ans": 11,
+    "missing_ans": 154
+  },
+  {
+    "year": 2021,
+    "title": "2021年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2021.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 56,
+      "surgery": 35,
+      "humanities": 4
+    },
+    "has_ans": 10,
+    "missing_ans": 155
+  },
+  {
+    "year": 2020,
+    "title": "2020年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2020.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 57,
+      "surgery": 34,
+      "humanities": 4
+    },
+    "has_ans": 7,
+    "missing_ans": 158
+  },
+  {
+    "year": 2019,
+    "title": "2019年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2019.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 52,
+      "surgery": 36,
+      "humanities": 7
+    },
+    "has_ans": 5,
+    "missing_ans": 160
+  },
+  {
+    "year": 2018,
+    "title": "2018年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2018.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 59,
+      "surgery": 32,
+      "humanities": 4
+    },
+    "has_ans": 6,
+    "missing_ans": 159
+  },
+  {
+    "year": 2017,
+    "title": "2017年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2017.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 54,
+      "surgery": 34,
+      "humanities": 7
+    },
+    "has_ans": 6,
+    "missing_ans": 159
+  },
+  {
+    "year": 2016,
+    "title": "2016年西医综合（306）真题",
+    "total": 180,
+    "file": "data/exams/2016.json",
+    "subjects": {
+      "physio": 38,
+      "biochem": 28,
+      "patho": 28,
+      "intmed": 46,
+      "surgery": 40
+    },
+    "has_ans": 9,
+    "missing_ans": 171
   }
 ]
