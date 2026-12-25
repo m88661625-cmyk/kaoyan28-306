@@ -1,6 +1,6 @@
 {
   "appTitle": "西医综合 306 · 随身背",
-  "version": "v0.1-preview",
+  "version": "v0.2-ttsx",
   "textbookEdition": "人卫第10版（2024）",
   "axes": [
     {
@@ -32,7 +32,8 @@
       "share": 14,
       "offset": 23,
       "ready": true,
-      "cardCount": 41
+      "cardCount": 41,
+      "lectureCount": 42
     },
     {
       "id": "biochem",
@@ -40,8 +41,9 @@
       "icon": "🧬",
       "share": 12,
       "offset": 29,
-      "ready": false,
-      "cardCount": 0
+      "ready": true,
+      "cardCount": 85,
+      "lectureCount": 21
     },
     {
       "id": "patho",
@@ -49,8 +51,9 @@
       "icon": "🔬",
       "share": 12,
       "offset": 25,
-      "ready": false,
-      "cardCount": 0
+      "ready": true,
+      "cardCount": 126,
+      "lectureCount": 26
     },
     {
       "id": "intmed",
@@ -58,8 +61,9 @@
       "icon": "🩺",
       "share": 33,
       "offset": 31,
-      "ready": false,
-      "cardCount": 0
+      "ready": true,
+      "cardCount": 285,
+      "lectureCount": 57
     },
     {
       "id": "surgery",
@@ -67,8 +71,9 @@
       "icon": "🔪",
       "share": 23,
       "offset": 39,
-      "ready": false,
-      "cardCount": 0
+      "ready": true,
+      "cardCount": 190,
+      "lectureCount": 38
     },
     {
       "id": "humanities",
@@ -76,8 +81,9 @@
       "icon": "⚖️",
       "share": 6,
       "offset": 0,
-      "ready": false,
-      "cardCount": 0
+      "ready": true,
+      "cardCount": 2,
+      "lectureCount": 1
     }
   ]
 }
