@@ -164,6 +164,8 @@
   .explain-box { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); font-size: 12.8px; line-height: 1.7; }
   .tb-quote { margin-top: 7px; padding: 8px 10px; border-left: 3px solid var(--teal); background: var(--surface); border-radius: 6px; font-size: 12.5px; color: var(--text); }
   .tb-quote-src { font-size: 11.5px; color: var(--teal); font-weight: 700; margin-bottom: 3px; }
+  .ai-box { margin-top: 8px; padding: 9px 11px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); font-size: 12.7px; line-height: 1.75; color: var(--text); }
+  .ai-box strong { color: var(--primary); }
 
   .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(36px, 1fr)); gap: 5px; }
   .sheet-num { padding: 5px 0; text-align: center; border-radius: 6px; border: 1px solid var(--border); font-size: 12px; cursor: pointer; background: var(--surface); }
@@ -632,20 +634,37 @@ async function switchTab(tab) {
 document.querySelectorAll(".nav-tab").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
 window.toggleTheme = () => { state.dark=!state.dark; document.body.classList.toggle("dark",state.dark); document.getElementById("themeBtn").textContent=state.dark?"☀️":"🌙"; saveState(); };
 
+// ===== Safe lightweight Markdown renderer for AI output =====
+function renderSimpleMd(txt) {
+  let h = esc(String(txt || "").trim());
+  h = h.replace(/^###\s*(.+)$/gm, "<strong>$1</strong>");
+  h = h.replace(/^##\s*(.+)$/gm, "<strong>$1</strong>");
+  h = h.replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>");
+  h = h.replace(/^[ \t]*[-*]\s+/gm, "• ");
+  h = h.replace(/\n/g, "<br>");
+  return h;
+}
+
 // ===== Shared Question Explanation + 10e Textbook Quote =====
 function renderExplainHTML(q) {
-  const ansLine = q.answer ? `<strong>参考答案：${esc(q.answer)}</strong>` : `<strong>参考答案：待核对</strong>`;
-  const expLine = q.explanation ? `<div style="margin-top:4px;">${esc(q.explanation)}</div>` : "";
+  const opts = q.options || {};
+  const pickedTxt = q.answer ? q.answer.split("").filter(ch => opts[ch]).map(ch => `${ch}. ${esc(opts[ch])}`).join("；") : "";
+  const ansLine = q.answer
+    ? `<div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;"><span class="pill pill-ok" style="font-size:12.5px;">✅ 标准答案：${esc(q.answer)}</span>${pickedTxt ? `<span style="font-size:12.5px;color:var(--text);">${pickedTxt}</span>` : ""}</div>`
+    : `<span class="pill pill-warn">⚠️ 原卷未附标答（1995–2023 待补标答）</span>`;
+  const expLine = q.explanation && !q.explanation.startsWith("正确项：") && !q.explanation.startsWith("正确选项：") && !q.explanation.startsWith("参考答案：")
+    ? `<div style="margin-top:6px;">${esc(q.explanation)}</div>` : "";
   const tbHtml = q.textbookQuote ? `
     <div class="tb-quote">
-      <div class="tb-quote-src">📖 ${esc(q.sourcePage || "人卫第10版教材原文")}</div>
+      <div class="tb-quote-src">📖 人卫第10版教材原文 · ${esc(q.sourcePage || "")}</div>
       <div>「${esc(q.textbookQuote)}」</div>
-    </div>` : (q.sourcePage ? `<div style="margin-top:4px;font-size:12px;color:var(--muted);">📖 ${esc(q.sourcePage)}</div>` : "");
+    </div>` : (q.sourcePage ? `<div style="margin-top:5px;font-size:12px;color:var(--muted);">📖 ${esc(q.sourcePage)}</div>` : "");
   const cardBtns = (q.cardIds||[]).filter(cid=>CARD_MAP[cid]).map(cid=>`<button class="btn btn-sm" onclick="jumpToCard('${cid}')">看考点卡：${esc(CARD_MAP[cid].title)}</button>`).join("");
+  const aiBtnLabel = q.answer ? "🤖 AI 结合教材原文解析" : "🤖 AI 结合教材原文作答并解析";
   return `<div class="explain-box">
     <div>${ansLine}</div>${expLine}${tbHtml}
-    <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap;">${cardBtns}<button class="btn btn-sm" onclick="askAi('${q.id}')">🤖 AI 追问</button></div>
-    <div id="aiRes_${q.id}" style="margin-top:5px;white-space:pre-wrap;font-size:12.5px;color:var(--teal);"></div>
+    <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap;">${cardBtns}<button class="btn btn-sm" onclick="askAi('${q.id}')">${aiBtnLabel}</button></div>
+    <div id="aiRes_${q.id}" style="margin-top:6px;"></div>
   </div>`;
 }
 
@@ -1182,17 +1201,33 @@ function renderSettings() {
     </ul>`;
 }
 window.askAi = async qid => {
-  const q = Q_MAP[qid]; const out = document.getElementById(`aiRes_${qid}`); if (!out) return;
-  if (!state.aiConfig.apiKey) { out.textContent = "请先在「同步与设置」填写你自己的 API Key。"; return; }
-  out.textContent = "思考中…";
+  const q = Q_MAP[qid]; const out = document.getElementById(`aiRes_${qid}`); if (!out || !q) return;
+  if (!state.aiConfig.apiKey) { out.innerHTML = `<div class="ai-box" style="color:var(--warn);">请先在「同步与设置」填写你自己的 API Key。</div>`; return; }
+  out.innerHTML = `<div class="ai-box" style="color:var(--muted);">思考中…</div>`;
+  const optsTxt = ["A","B","C","D","E"].filter(k => q.options && q.options[k]).map(k => `${k}. ${q.options[k]}`).join("\n");
+  const tbCtx = q.textbookQuote
+    ? `【本地已检索人卫第10版教材原文】\n出处：${q.sourcePage || "未知"}\n原文：「${q.textbookQuote}」`
+    : "【本地已检索人卫第10版教材原文】\n（本题暂未命中高置信度原文片段，请勿编造页码或原句）";
+  const prompt = `你是西医综合306辅导老师，请严格按以下3部分输出（简洁清晰）：
+1. 【参考答案】：明确给出选项字母与内容。
+2. 【人卫第10版教材依据】：结合下方提供的出处与原文片段说明；若上方未直接覆盖本题关键点，请直说「所附原文未直接覆盖」，禁止编造页码或原句。
+3. 【逐项解析】：简明说明正确项为何对、每个错项为何错。
+
+题目：${q.stem}
+选项：
+${optsTxt}
+${q.answer ? "参考标答：" + q.answer : "参考标答：原卷未附，请根据医学原理判断"}
+
+${tbCtx}`;
   try {
     const res = await fetch(state.aiConfig.baseUrl.replace(/\/$/,"")+"/chat/completions", {
       method:"POST", headers:{"Content-Type":"application/json","Authorization":"Bearer "+state.aiConfig.apiKey},
-      body: JSON.stringify({ model:state.aiConfig.model, messages:[{role:"user",content:`你是西医综合306辅导老师，请简明解析：\n${q.stem}\n${JSON.stringify(q.options)}\n参考答案：${q.answer}`}] })
+      body: JSON.stringify({ model:state.aiConfig.model, messages:[{role:"user",content:prompt}] })
     });
     const j = await res.json();
-    out.textContent = (j.choices&&j.choices[0]&&j.choices[0].message.content)||JSON.stringify(j);
-  } catch(e) { out.textContent = "请求失败：" + e.message; }
+    const content = (j.choices&&j.choices[0]&&j.choices[0].message.content)||JSON.stringify(j);
+    out.innerHTML = `<div class="ai-box">${renderSimpleMd(content)}</div>`;
+  } catch(e) { out.innerHTML = `<div class="ai-box" style="color:var(--bad);">请求失败：${esc(e.message)}</div>`; }
 };
 window.saveCloudCfg = () => { state.cloudSync={workerUrl:cfgWorkerUrl.value.trim(),syncId:cfgSyncId.value.trim(),passcode:cfgPasscode.value.trim()}; saveState(); toast("云同步配置已保存"); };
 window.saveAiCfg = () => { state.aiConfig={baseUrl:cfgAiBase.value.trim(),model:cfgAiModel.value.trim(),apiKey:cfgAiKey.value.trim()}; saveState(); toast("AI 设置已保存"); };
