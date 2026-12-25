@@ -28,7 +28,7 @@
       "surgery": 31,
       "humanities": 6
     },
-    "has_ans": 160,
+    "has_ans": 164,
     "missing_ans": 5
   },
   {
@@ -140,7 +140,7 @@
       "surgery": 32,
       "humanities": 4
     },
-    "has_ans": 6,
+    "has_ans": 131,
     "missing_ans": 159
   },
   {
@@ -156,7 +156,7 @@
       "surgery": 34,
       "humanities": 7
     },
-    "has_ans": 6,
+    "has_ans": 133,
     "missing_ans": 159
   },
   {
@@ -171,7 +171,7 @@
       "intmed": 46,
       "surgery": 40
     },
-    "has_ans": 9,
+    "has_ans": 132,
     "missing_ans": 171
   }
 ]
