@@ -1,0 +1,169 @@
+[
+  {
+    "chapter": 1,
+    "title": "绪论",
+    "label": "第一章",
+    "bookPageStart": 1,
+    "bookPageEnd": 12,
+    "sections": [
+      "内环境与稳态",
+      "生理功能的调节",
+      "自动控制系统"
+    ],
+    "cardCount": 3
+  },
+  {
+    "chapter": 2,
+    "title": "细胞的基本功能",
+    "label": "第二章",
+    "bookPageStart": 13,
+    "bookPageEnd": 52,
+    "sections": [
+      "物质跨膜转运",
+      "细胞的电活动",
+      "肌细胞的收缩"
+    ],
+    "cardCount": 6
+  },
+  {
+    "chapter": 3,
+    "title": "血液",
+    "label": "第三章",
+    "bookPageStart": 53,
+    "bookPageEnd": 78,
+    "sections": [
+      "血浆渗透压",
+      "血细胞生理",
+      "生理性止血与抗凝",
+      "血型与输血"
+    ],
+    "cardCount": 4
+  },
+  {
+    "chapter": 4,
+    "title": "血液循环",
+    "label": "第四章",
+    "bookPageStart": 79,
+    "bookPageEnd": 134,
+    "sections": [
+      "心脏电生理",
+      "心脏的泵血功能",
+      "血管生理与微循环",
+      "心血管活动的调节"
+    ],
+    "cardCount": 5
+  },
+  {
+    "chapter": 5,
+    "title": "呼吸",
+    "label": "第五章",
+    "bookPageStart": 135,
+    "bookPageEnd": 164,
+    "sections": [
+      "肺通气",
+      "肺换气与气体运输",
+      "呼吸运动的调节"
+    ],
+    "cardCount": 3
+  },
+  {
+    "chapter": 6,
+    "title": "消化和吸收",
+    "label": "第六章",
+    "bookPageStart": 165,
+    "bookPageEnd": 195,
+    "sections": [
+      "胃内消化",
+      "小肠内消化",
+      "吸收"
+    ],
+    "cardCount": 3
+  },
+  {
+    "chapter": 7,
+    "title": "能量代谢与体温",
+    "label": "第七章",
+    "bookPageStart": 196,
+    "bookPageEnd": 212,
+    "sections": [
+      "能量代谢",
+      "体温及其调节"
+    ],
+    "cardCount": 2
+  },
+  {
+    "chapter": 8,
+    "title": "尿的生成和排出",
+    "label": "第八章",
+    "bookPageStart": 213,
+    "bookPageEnd": 241,
+    "sections": [
+      "肾小球滤过",
+      "肾小管和集合管转运",
+      "尿生成的调节"
+    ],
+    "cardCount": 3
+  },
+  {
+    "chapter": 9,
+    "title": "感觉器官的功能",
+    "label": "第九章",
+    "bookPageStart": 242,
+    "bookPageEnd": 279,
+    "sections": [
+      "视觉器官",
+      "听觉与前庭器官"
+    ],
+    "cardCount": 2
+  },
+  {
+    "chapter": 10,
+    "title": "神经系统的功能",
+    "label": "第十章",
+    "bookPageStart": 280,
+    "bookPageEnd": 336,
+    "sections": [
+      "突触传递",
+      "自主神经系统",
+      "神经系统对姿势的调节",
+      "觉醒与睡眠"
+    ],
+    "cardCount": 4
+  },
+  {
+    "chapter": 11,
+    "title": "内分泌",
+    "label": "第十一章",
+    "bookPageStart": 337,
+    "bookPageEnd": 382,
+    "sections": [
+      "激素作用机制",
+      "腺垂体激素",
+      "甲状腺与肾上腺",
+      "胰岛素与血糖调节"
+    ],
+    "cardCount": 4
+  },
+  {
+    "chapter": 12,
+    "title": "生殖",
+    "label": "第十二章",
+    "bookPageStart": 383,
+    "bookPageEnd": 399,
+    "sections": [
+      "女性生殖"
+    ],
+    "cardCount": 1
+  },
+  {
+    "chapter": 13,
+    "title": "生长发育和衰老",
+    "label": "第十三章",
+    "bookPageStart": 400,
+    "bookPageEnd": 409,
+    "sections": [
+      "生长发育和衰老"
+    ],
+    "cardCount": 1
+  }
+]

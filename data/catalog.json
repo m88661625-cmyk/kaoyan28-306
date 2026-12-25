@@ -1,0 +1,83 @@
+{
+  "appTitle": "西医综合 306 · 随身背",
+  "version": "v0.1-preview",
+  "textbookEdition": "人卫第10版（2024）",
+  "axes": [
+    {
+      "id": "cv",
+      "label": "心血管轴",
+      "desc": "心肌电生理 → 动脉粥样硬化/心梗 → 心衰/心律失常"
+    },
+    {
+      "id": "resp",
+      "label": "呼吸轴",
+      "desc": "V/Q比值与氧解离 → 慢支/肺气肿 → COPD/呼衰 → 气胸"
+    },
+    {
+      "id": "gi",
+      "label": "消化与急腹症轴",
+      "desc": "胃肠激素 → 溃疡/肝硬化 → 胰腺炎 → 穿孔/胆道"
+    },
+    {
+      "id": "kidney",
+      "label": "肾脏与水电解质轴",
+      "desc": "滤过/重吸收 → 肾炎 → 肾衰 → 休克/补液"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "physio",
+      "name": "生理学",
+      "icon": "🫀",
+      "share": 14,
+      "offset": 23,
+      "ready": true,
+      "cardCount": 41
+    },
+    {
+      "id": "biochem",
+      "name": "生物化学",
+      "icon": "🧬",
+      "share": 12,
+      "offset": 29,
+      "ready": false,
+      "cardCount": 0
+    },
+    {
+      "id": "patho",
+      "name": "病理学",
+      "icon": "🔬",
+      "share": 12,
+      "offset": 25,
+      "ready": false,
+      "cardCount": 0
+    },
+    {
+      "id": "intmed",
+      "name": "内科学",
+      "icon": "🩺",
+      "share": 33,
+      "offset": 31,
+      "ready": false,
+      "cardCount": 0
+    },
+    {
+      "id": "surgery",
+      "name": "外科学",
+      "icon": "🔪",
+      "share": 23,
+      "offset": 39,
+      "ready": false,
+      "cardCount": 0
+    },
+    {
+      "id": "humanities",
+      "name": "医学人文",
+      "icon": "⚖️",
+      "share": 6,
+      "offset": 0,
+      "ready": false,
+      "cardCount": 0
+    }
+  ]
+}

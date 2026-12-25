@@ -1,0 +1,3517 @@
+{
+  "year": 2026,
+  "title": "2026年西医综合（306）真题",
+  "total": 165,
+  "note": "按题目官方分值计分（A型1-40×1.5、41-115×2；B型116-135×1.5；X型136-165×2，满分300分）",
+  "questions": [
+    {
+      "id": "2026_001",
+      "year": 2026,
+      "num": 1,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 1,
+      "stem": "下列哪一项属于神经一体液调节",
+      "options": {
+        "A": "血糖升高导致胰岛素释放增加",
+        "B": "血压升高使副交感神经兴奋",
+        "C": "肾动脉血压升高导致入球小动脉平滑肌收缩",
+        "D": "婴儿吮吸母亲乳头使乳汁分泌"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "第1章 · 书 p8（PDF p31）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_01_02",
+        "phy_11_04"
+      ]
+    },
+    {
+      "id": "2026_002",
+      "year": 2026,
+      "num": 2,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 2,
+      "stem": "细胞内的Na 和Ca 通过膜上的Na-Ca 交换体跨膜运输属于",
+      "options": {
+        "A": "原发性主动转运",
+        "B": "继发性主动转运",
+        "C": "载体的易化扩散",
+        "D": "通道易化扩散"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "第2章 · 书 p15（PDF p38）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_02_01"
+      ]
+    },
+    {
+      "id": "2026_003",
+      "year": 2026,
+      "num": 3,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 2,
+      "stem": "静息电位状态下，神经元细胞膜内的K⁺ 离子流出所依赖的是",
+      "options": {
+        "A": "Na-K 泵",
+        "B": "非门控通道",
+        "C": "化学门控通道",
+        "D": "电门控通道"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "第2章 · 书 p29（PDF p52）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_02_02",
+        "phy_02_01"
+      ]
+    },
+    {
+      "id": "2026_004",
+      "year": 2026,
+      "num": 4,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 2,
+      "stem": "组成骨骼肌粗肌丝的是",
+      "options": {
+        "A": "肌动蛋白",
+        "B": "肌钙蛋白",
+        "C": "肌球蛋白",
+        "D": "原肌球蛋白"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "第2章 · 书 p45（PDF p68）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_02_05"
+      ]
+    },
+    {
+      "id": "2026_005",
+      "year": 2026,
+      "num": 5,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 3,
+      "stem": "促红细胞生成素的主要功能是",
+      "options": {
+        "A": "促进晚期红细胞凋亡",
+        "B": "促进晚期红系祖细胞增殖",
+        "C": "促进网织红细胞增殖",
+        "D": "促进肺循环内红细胞进入体循环"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "第3章 · 书 p59（PDF p82）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_03_02"
+      ]
+    },
+    {
+      "id": "2026_006",
+      "year": 2026,
+      "num": 6,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 4,
+      "stem": "兴奋在心脏内传导速度最快的是",
+      "options": {
+        "A": "心房优势传导通路",
+        "B": "房室交界",
+        "C": "心室肌",
+        "D": "浦肯野纤维"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "第4章 · 书 p94（PDF p117）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_04_01"
+      ]
+    },
+    {
+      "id": "2026_007",
+      "year": 2026,
+      "num": 7,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 2,
+      "stem": "乙酰胆碱打开的通道是",
+      "options": {
+        "A": "钾离子通道",
+        "B": "钠离子通道",
+        "C": "钙离子通道",
+        "D": "氯离子通道"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_008",
+      "year": 2026,
+      "num": 8,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 4,
+      "stem": "丝虫病组织水肿的原因",
+      "options": {
+        "A": "血浆胶体渗透压降低",
+        "B": "毛细血管通透性升高",
+        "C": "毛细血管血压升高",
+        "D": "淋巴管阻塞"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "第4章 · 书 p110（PDF p133）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_04_04"
+      ]
+    },
+    {
+      "id": "2026_009",
+      "year": 2026,
+      "num": 9,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 5,
+      "stem": "能使肺顺应性增加的疾病",
+      "options": {
+        "A": "肺水肿",
+        "B": "肺纤维化",
+        "C": "新生儿呼吸窘迫综合征",
+        "D": "肺气肿"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_010",
+      "year": 2026,
+      "num": 10,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 1,
+      "stem": "可以保证胰脂肪酶发挥作用的物质是",
+      "options": {
+        "A": "磷脂酶A2",
+        "B": "辅脂酶",
+        "C": "胆固醇脂酶",
+        "D": "肠激酶"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_011",
+      "year": 2026,
+      "num": 11,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 8,
+      "stem": "肾小管髓祥升支细段通透性较高的物质是",
+      "options": {
+        "A": "水",
+        "B": "尿素",
+        "C": "Na⁺",
+        "D": "菊粉"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_012",
+      "year": 2026,
+      "num": 12,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 8,
+      "stem": "可导致抗利尿激素分泌减少的因素是",
+      "options": {
+        "A": "静脉滴注甘露醇",
+        "B": "静脉滴注生理盐水",
+        "C": "动脉血压低于正常",
+        "D": "饮用大量清水"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "第8章 · 书 p230（PDF p253）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_08_03"
+      ]
+    },
+    {
+      "id": "2026_013",
+      "year": 2026,
+      "num": 13,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 9,
+      "stem": "人在暗处视物时，视网膜上较多的物质是",
+      "options": {
+        "A": "视紫红质",
+        "B": "全反型视黄醛",
+        "C": "11-顺反视黄醛",
+        "D": "全反型视黄醇"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "第9章 · 书 p257（PDF p280）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_09_01"
+      ]
+    },
+    {
+      "id": "2026_014",
+      "year": 2026,
+      "num": 14,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 10,
+      "stem": "成人大脑皮层处于紧张活动时，脑电波常见波形是",
+      "options": {
+        "A": "α波",
+        "B": "β波",
+        "C": "θ波",
+        "D": "δ波"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_015",
+      "year": 2026,
+      "num": 15,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 6,
+      "stem": "不通过升高血糖直接导致胰岛素增高的激素是",
+      "options": {
+        "A": "促胃液素",
+        "B": "促胰液素",
+        "C": "缩胆囊素",
+        "D": "抑胃肽"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "第6章 · 书 p168（PDF p191）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_06_02",
+        "phy_06_01"
+      ]
+    },
+    {
+      "id": "2026_016",
+      "year": 2026,
+      "num": 16,
+      "type": "A",
+      "subject": "physio",
+      "chapter": 12,
+      "stem": "卵巢排卵前的哪个激素释放最多",
+      "options": {
+        "A": "雌酮",
+        "B": "雌二醇",
+        "C": "雌三醇",
+        "D": "孕激素"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "第12章 · 书 p386（PDF p409）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_12_01"
+      ]
+    },
+    {
+      "id": "2026_017",
+      "year": 2026,
+      "num": 17,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "能引起靶细胞mRNA 特异降解的双链小RNA 分子是",
+      "options": {
+        "A": "核小RNA",
+        "B": "核仁小RNA",
+        "C": "干扰小RNA",
+        "D": "催化小RNA"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_018",
+      "year": 2026,
+      "num": 18,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "能使酶表现Km 值不变，Vmax 降低的抑制性质是",
+      "options": {
+        "A": "竞争性抑制",
+        "B": "非竞争性抑制",
+        "C": "反竞争性抑制",
+        "D": "不可逆性抑制"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_019",
+      "year": 2026,
+      "num": 19,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "肌糖原不能转化为葡萄糖的原因是",
+      "options": {
+        "A": "缺乏糖原磷酸化酶",
+        "B": "缺乏葡萄糖-6-磷酸酶",
+        "C": "缺乏葡萄糖激酶",
+        "D": "缺乏脱支酶"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_020",
+      "year": 2026,
+      "num": 20,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "ATP 合酶由F₁和F₀ 组成，其中F₀ 的含义是",
+      "options": {
+        "A": "首先发现的氧化磷酸化因子",
+        "B": "ATP 合成的部位",
+        "C": "寡霉素结合部位",
+        "D": "递氢递电子体"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_021",
+      "year": 2026,
+      "num": 21,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "关于组氨酸正确的是",
+      "options": {
+        "A": "分子结构中含有苯环",
+        "B": "代谢障碍可产生一碳单位",
+        "C": "活性形式可作为甲基供体",
+        "D": "代谢障碍可引起白化病"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_022",
+      "year": 2026,
+      "num": 22,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "能够催化RNA 链3'末端和NTP 形成磷酸二酯键的酶是",
+      "options": {
+        "A": "DNA 聚合酶",
+        "B": "逆转录酶",
+        "C": "连接酶",
+        "D": "引物酶"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_023",
+      "year": 2026,
+      "num": 23,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "端粒酶RNA 具有的特点是",
+      "options": {
+        "A": "自身具有转录模板的功能",
+        "B": "具有特定启动子结构",
+        "C": "属于催化性RNA",
+        "D": "新发现的小RNA 分子"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_024",
+      "year": 2026,
+      "num": 24,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "密码子第3 位碱基与反密码子第1 位碱基不严格配对的特点是",
+      "options": {
+        "A": "密码子的连续性",
+        "B": "密码子的简并性",
+        "C": "密码子的摆动性",
+        "D": "密码子的通用性"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_025",
+      "year": 2026,
+      "num": 25,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "基因启动子CpG 岛高度甲基化可导致的结果是",
+      "options": {
+        "A": "DNA 聚合酶活性改变",
+        "B": "沉默子失去作用",
+        "C": "转录受到抑制",
+        "D": "肽链合成不成熟"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_026",
+      "year": 2026,
+      "num": 26,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "可作为G 蛋白偶联受体配体的是",
+      "options": {
+        "A": "肾上腺素",
+        "B": "甲状腺激素",
+        "C": "生长因子",
+        "D": "维甲酸"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_027",
+      "year": 2026,
+      "num": 27,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "属于肝生物转化第二相反应的是",
+      "options": {
+        "A": "酰基水杨酸酶水解成水杨酸",
+        "B": "乙醇氧化成乙醛",
+        "C": "苯酚转化成苯β-葡萄糖醛酸",
+        "D": "硝基苯还原成亚硝基苯"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_028",
+      "year": 2026,
+      "num": 28,
+      "type": "A",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "影响血红蛋白合成的主要因素是",
+      "options": {
+        "A": "ALA 合酶活性调节",
+        "B": "清蛋白结构改变",
+        "C": "维生素B₆ 的缺乏",
+        "D": "2,3-BPG 与血红蛋白结合"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_029",
+      "year": 2026,
+      "num": 29,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "脓肿病变组织的坏死类型属于",
+      "options": {
+        "A": "凝固性坏死",
+        "B": "液化性坏死",
+        "C": "纤维蛋白样坏死",
+        "D": "脂肪坏死"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_030",
+      "year": 2026,
+      "num": 30,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "关于凋亡的叙述，正确的是",
+      "options": {
+        "A": "意外事故性细胞死亡",
+        "B": "由严重病理性刺激因子诱导发生",
+        "C": "无新蛋白合成",
+        "D": "不引起周围组织炎症反应"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_031",
+      "year": 2026,
+      "num": 31,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "易引起肺褐色硬化的病变是",
+      "options": {
+        "A": "大叶性肺炎",
+        "B": "小叶性肺炎",
+        "C": "间质性肺炎",
+        "D": "慢性肺淤血"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_032",
+      "year": 2026,
+      "num": 32,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "对缺血最耐受的细胞",
+      "options": {
+        "A": "神经元细胞",
+        "B": "心肌细胞",
+        "C": "平滑肌细胞",
+        "D": "纤维细胞"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_033",
+      "year": 2026,
+      "num": 33,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "丰乳术的填充物引起的炎症类型是",
+      "options": {
+        "A": "浆液性炎",
+        "B": "纤维蛋白性炎",
+        "C": "肉芽肿性炎",
+        "D": "化脓性炎"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_034",
+      "year": 2026,
+      "num": 34,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "肺心病的心脏肉眼表现",
+      "options": {
+        "A": "心室壁增厚，室间隔厚度大于左心室游离壁",
+        "B": "心室壁增厚，室间隔厚度小于左心室游离壁",
+        "C": "心房壁增厚，房间隔厚度大于左心房游离壁",
+        "D": "心房壁增厚，房间隔厚度小于左心房游离壁"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_035",
+      "year": 2026,
+      "num": 35,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "支原体肺炎的肉眼病理变化的特点是？",
+      "options": {
+        "A": "累及一侧肺，红色，有实变",
+        "B": "累及一侧肺，灰色，无实变",
+        "C": "累及双侧肺，红色，无实变",
+        "D": "累及双侧肺，灰色，无实变"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_036",
+      "year": 2026,
+      "num": 36,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "肝细胞碎片状坏死指的是什么",
+      "options": {
+        "A": "肝小叶任何部位肝细胞灶状坏死",
+        "B": "肝小叶周围界板肝细胞灶状坏死",
+        "C": "肝小叶中央静脉周围肝细胞灶状坏死",
+        "D": "两个中央静脉之间出现坏死带"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_037",
+      "year": 2026,
+      "num": 37,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "弥漫性毒性甲状腺肿的组织改变是",
+      "options": {
+        "A": "滤泡上皮增生，胶质稀薄，间质淋巴组织增生",
+        "B": "滤泡上皮细胞局灶性增生或萎缩性改变，间质纤维化",
+        "C": "部分滤泡上皮破坏，胶质外溢，肉芽肿形成",
+        "D": "甲状腺间质大量淋巴细胞和嗜酸性细胞浸润"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_038",
+      "year": 2026,
+      "num": 38,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "小细胞肺癌呈阴性表达的免疫组化标志物",
+      "options": {
+        "A": "神经元特异性烯醇化酶(NSE)",
+        "B": "嗜铬粒蛋白A (Cga)",
+        "C": "突触素(Cyn)",
+        "D": "结蛋白(desmin)"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_039",
+      "year": 2026,
+      "num": 39,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "二型糖尿病的胰岛的病理变化",
+      "options": {
+        "A": "玻璃样变性",
+        "B": "黏液样变性",
+        "C": "淀粉样变性",
+        "D": "脂肪变性"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_040",
+      "year": 2026,
+      "num": 40,
+      "type": "A",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "急性细菌性痢疾在肠道上的病理变化",
+      "options": {
+        "A": "纤维蛋白性炎",
+        "B": "出血性炎",
+        "C": "化脓性炎",
+        "D": "肉芽肿性炎"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_041",
+      "year": 2026,
+      "num": 41,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "典型心脏压塞的Beck 三联征是",
+      "options": {
+        "A": "低血压、呼吸困难、心力衰竭",
+        "B": "低血压、心音低钝、颈静脉怒张",
+        "C": "心音低钝、心前区疼痛、心力衰竭",
+        "D": "心前区疼痛、低血压、颈静脉怒张"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_042",
+      "year": 2026,
+      "num": 42,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列心电图最可能的诊断是(是一张图，心电图图样：V2-V4 下移，Ⅲ导联轻度抬高)",
+      "options": {
+        "A": "陈旧性下壁心肌梗死",
+        "B": "预激综合征",
+        "C": "左心室肥厚",
+        "D": "心肌缺血"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_043",
+      "year": 2026,
+      "num": 43,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列不属于慢性阻塞性肺疾病发病机制的是",
+      "options": {
+        "A": "慢性气道炎症",
+        "B": "蛋白酶一抗蛋白酶失衡",
+        "C": "氧化应激增加",
+        "D": "变态反应"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_044",
+      "year": 2026,
+      "num": 44,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，60 岁，右肺腺癌1 周，肺部原发肿瘤，最大行径为2cm，伴纵隔，右肺门和右 锁骨上淋巴结转移，未见远处转移。该患者TNM 分期是",
+      "options": {
+        "A": "T₁N₁M₀",
+        "B": "T₁N₂M₀",
+        "C": "T₁N₃Mo",
+        "D": "T₂N₃Mo"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_045",
+      "year": 2026,
+      "num": 45,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，25 岁，接触宠物后突发喘息半小时，急诊入院。查体：P120 次/分，意识模糊，颜面 水肿，口唇轻度发绀，双肺呼吸音明显降低。动脉血气分析示：pH 7.10，PaCO₂95mmHg，PaO₂ 60mmHg。下列处理措施错误的是",
+      "options": {
+        "A": "雾化吸入支气管扩张剂",
+        "B": "静脉注射糖皮质激素",
+        "C": "机械通气",
+        "D": "应用IgE 单克隆抗体"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_046",
+      "year": 2026,
+      "num": 46,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性68 岁，高血压20 余年，间断服药，偶有短阵发作，休息可缓解，3h 前心悸，胸闷，伴出 汗来院就诊，查体：P106 次/分，BP110/64mmHg，平卧位，双肺(-)，心率140，心律不齐，心音 强弱不等，无杂音，双下肢无水肿。该患者最可能的诊断是",
+      "options": {
+        "A": "急性心肌梗死伴心脏衰竭",
+        "B": "阵发性室上性心动过速",
+        "C": "快速性心动过速伴房颤",
+        "D": "阵发性室性心动过速"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_047",
+      "year": 2026,
+      "num": 47,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，64 岁，活动时胸骨后闷痛，心悸气短1 年余。2 个月来加重。查体：BP90/60mmHg，双 肺(-)，心律齐，心尖可闻及S4、A2 减弱，胸骨后右缘第2 肋间可闻及4/6 级收缩期射性杂音，向 颈部传导。最有可能的诊断是",
+      "options": {
+        "A": "主动脉瓣狭窄",
+        "B": "主动脉瓣反流",
+        "C": "二尖瓣反流",
+        "D": "室间隔缺损"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_048",
+      "year": 2026,
+      "num": 48,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，52 岁。两天前感心前区锐痛，向颈部及左肩部放射，呼吸及运动可明显加剧。1 天来疼痛 稍有缓解，感胸闷气短，明显乏力。既往曾有肺结核病史，三个月前有胸部外伤史，2 周前有上感 史。查体：T37.8℃，BP125/75mmHg，P82 次/分，双肺(-)，心界不大，心音正常，心前区及胸 骨左缘3~4 助间收缩期可闻及粗糙高频抓刮样音。血WBC 9.8×10⁹ 。该患者可能诊断是",
+      "options": {
+        "A": "非特异性心包炎",
+        "B": "感染性心内膜炎",
+        "C": "心脏损伤后综合征",
+        "D": "不稳定型心绞痛"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_049",
+      "year": 2026,
+      "num": 49,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列关于胃食管反流病的处理，不恰当的是",
+      "options": {
+        "A": "抑酸药为治疗基础用药",
+        "B": "急性期临时缓解治疗可用抗酸药",
+        "C": "睡前四小时禁食",
+        "D": "嘱患者戒烟戒酒"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_050",
+      "year": 2026,
+      "num": 50,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，28 岁，一年来反复右下腹痛，腹泻便秘交替，偶有黏液脓血便，腹痛发作时 常有低热。查体：T37.5℃，右侧颊部黏膜处有溃疡，右下腹触及一边界不清的肿物， 可移动，压痛。为明确诊断，最重要的检查是",
+      "options": {
+        "A": "腹部B 超",
+        "B": "腹部CT",
+        "C": "钡剂灌肠",
+        "D": "结肠镜"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_051",
+      "year": 2026,
+      "num": 51,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "女性，60 岁，三个月来肝区疼痛，纳差，消瘦，加重一周，查体：肝肋下4cm， 质硬，边缘不整齐。对诊断最有点义的血清标志物是",
+      "options": {
+        "A": "CEA",
+        "B": "AFP",
+        "C": "CA125",
+        "D": "GPC3"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_052",
+      "year": 2026,
+      "num": 52,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，21 岁，自述感冒2 周后尿液呈浑浊红棕色，伴眼睑及颜面水肿2 天就诊。 查体：BP150/90mmHg，眼睑水肿，心肺腹无异常，双下肢中度可凹陷性水肿。其尿液 最可能是",
+      "options": {
+        "A": "肌红蛋白尿",
+        "B": "血红蛋白尿",
+        "C": "肉眼血尿",
+        "D": "卟啉尿"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_053",
+      "year": 2026,
+      "num": 53,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "女性，76 岁，乏力伴腰痛2 月，加重伴少尿2 周。血液蛋白电泳可见一高峰凸起的 M 蛋白，腰椎X 片显示3、4 椎体压缩性骨折。",
+      "options": {
+        "A": "慢性肾小球肾炎",
+        "B": "化脓性关节炎",
+        "C": "脊柱结核",
+        "D": "多发性骨髓瘤"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_054",
+      "year": 2026,
+      "num": 54,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "以下疾病，常出现低钾血症的是",
+      "options": {
+        "A": "原发性醛固酮增多症",
+        "B": "Cushing 综合征",
+        "C": "甲状腺功能减退",
+        "D": "甲状腺功能亢进"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_055",
+      "year": 2026,
+      "num": 55,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "早期诊断类风湿性关节炎最有价值的检查",
+      "options": {
+        "A": "关节X 线",
+        "B": "关节超声",
+        "C": "关节MRI",
+        "D": "关节镜"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_056",
+      "year": 2026,
+      "num": 56,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，50 岁，眼干口干1 年，加重伴双膝关节疼痛1 周，哭时无泪，查体：牙齿脱落，余少 量残根，双膝关节无红肿。为确诊应做的特异性检查是",
+      "options": {
+        "A": "Schirmer 实验",
+        "B": "泪膜破裂时间",
+        "C": "唾液流率",
+        "D": "唇腺病理学检查"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_057",
+      "year": 2026,
+      "num": 57,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "单人进行成人体外心肺复苏时的按压一通气比例是",
+      "options": {
+        "A": "15:2",
+        "B": "20:1",
+        "C": "20:2",
+        "D": "30:2"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_058",
+      "year": 2026,
+      "num": 58,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列不属于休克代偿期的表现的是",
+      "options": {
+        "A": "心率加快",
+        "B": "血压下降",
+        "C": "呼吸加快",
+        "D": "脉压减小"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_059",
+      "year": 2026,
+      "num": 59,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "女性，68 岁。胃癌根治术后6 天，出现发热，呼吸急促，无明显腹痛，查体：T37. 8℃，P120 次/分, B30 次/分, BP140/80mmHg, WBC18×10⁹ /L。该患者最有可能并发 的感染是",
+      "options": {
+        "A": "术后感染",
+        "B": "泌尿系感染",
+        "C": "肺部感染",
+        "D": "腹腔感染"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_060",
+      "year": 2026,
+      "num": 60,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "下列选项中，应进行根治性肾切除术的是",
+      "options": {
+        "A": "解剖性或功能性孤立肾肾癌",
+        "B": "单侧肾癌伴肾静脉内癌栓",
+        "C": "单侧肾血管平滑肌脂肪瘤",
+        "D": "单侧肾癌伴肾功能不全"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_061",
+      "year": 2026,
+      "num": 61,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "无胸腔积液的创伤性气胸，放置胸腔闭式引流管的正确位置是?",
+      "options": {
+        "A": "腋前线第2 肋间",
+        "B": "锁骨中线第2 肋间",
+        "C": "腋后线第6 肋间",
+        "D": "腋前线第6 肋间"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_062",
+      "year": 2026,
+      "num": 62,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "男，21 岁，急性化脓性阑尾炎切除术后5 天，切口疼痛伴发热。T38.5℃，血WBC1 5×10⁹ /L，切口穿刺可见脓液，最重要的处理是",
+      "options": {
+        "A": "局部理疗",
+        "B": "穿刺抽脓，局部注入抗生素",
+        "C": "拆除缝线，通畅引流",
+        "D": "加大抗生素用量"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_063",
+      "year": 2026,
+      "num": 63,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "下列哪种肛瘘适合一期手术切除",
+      "options": {
+        "A": "低位复杂性肛瘘",
+        "B": "低位单纯性肛瘘",
+        "C": "低位复杂性肛瘘肛周脓肿",
+        "D": "高位复杂性肛瘘"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_064",
+      "year": 2026,
+      "num": 64,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "关于切口疝，下列说法正确的是",
+      "options": {
+        "A": "最常发生于旁正中切口",
+        "B": "疝壁多数较完整",
+        "C": "发生嵌顿的机会较小",
+        "D": "多数为易复疝"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_065",
+      "year": 2026,
+      "num": 65,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "髋关节脱位复位后，需要牵拉或钉子鞋固定至少多久时间",
+      "options": {
+        "A": "2 周",
+        "B": "4 周",
+        "C": "6 周",
+        "D": "8 周"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_066",
+      "year": 2026,
+      "num": 66,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "骨关节结核患者，高热3 天，体质虚弱，寒性脓肿混合感染，脓液粘稠，未经过规范的抗结 核药物治疗，目前最适宜的治疗方式是",
+      "options": {
+        "A": "单纯规范的抗结核药物治疗",
+        "B": "穿刺抽脓，注入抗生素",
+        "C": "脓肿切开引流",
+        "D": "病灶清除术"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_067",
+      "year": 2026,
+      "num": 67,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "女性，52 岁，3 个月来左肘部疼痛，向前臂外侧放射，肘关节活动正常，肱骨外上髁局限性 压痛，外用药物无明显改善，目前最佳的治疗方法是",
+      "options": {
+        "A": "关节镜手术",
+        "B": "压痛点封闭",
+        "C": "按摩",
+        "D": "加强腕部活动"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_068",
+      "year": 2026,
+      "num": 68,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "患者首先可排除的晕厥病因是",
+      "options": {
+        "A": "低血糖晕厥",
+        "B": "单纯性晕厥",
+        "C": "脑源性晕厥",
+        "D": "心源性晕厥"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_069",
+      "year": 2026,
+      "num": 69,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "为了明确诊断，首选检查是什么",
+      "options": {
+        "A": "快速血糖检测",
+        "B": "动态心电图",
+        "C": "头颅核磁",
+        "D": "冠状动脉CTA"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_070",
+      "year": 2026,
+      "num": 70,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "该患者最可能的诊断是",
+      "options": {
+        "A": "慢性胃溃疡",
+        "B": "返流性食管炎",
+        "C": "幽门梗阻",
+        "D": "慢性胰腺炎"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_071",
+      "year": 2026,
+      "num": 71,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "该患者可能出现的体征是",
+      "options": {
+        "A": "压痛反跳痛肌紧张",
+        "B": "振水音阳性",
+        "C": "液波震颤阳性",
+        "D": "移动性浊音阳性"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_072",
+      "year": 2026,
+      "num": 72,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "该患者可能出现的电解质代谢紊乱是",
+      "options": {
+        "A": "低钾血症",
+        "B": "高氯血症",
+        "C": "高钠血症",
+        "D": "低钙血症"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_073",
+      "year": 2026,
+      "num": 73,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "以下哪项最符合积液的性质",
+      "options": {
+        "A": "肿瘤生积液",
+        "B": "结核性积液",
+        "C": "肺炎相关积液",
+        "D": "类风湿相关性积液"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_074",
+      "year": 2026,
+      "num": 74,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "确诊首选的胸腔积液检查",
+      "options": {
+        "A": "涂片找结核细胞",
+        "B": "查肿瘤细胞",
+        "C": "细菌培养+药敏",
+        "D": "类风湿因子"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_075",
+      "year": 2026,
+      "num": 75,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "治疗措施是",
+      "options": {
+        "A": "四联抗结核杆菌",
+        "B": "全身化疗",
+        "C": "静脉应用抗菌药",
+        "D": "加大剂量用糖皮质激素"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_076",
+      "year": 2026,
+      "num": 76,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "该患者可能的诊断是",
+      "options": {
+        "A": "稳定型心绞痛",
+        "B": "初发型心绞痛",
+        "C": "变异型心绞痛",
+        "D": "非ST 段抬高型心绞痛"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_077",
+      "year": 2026,
+      "num": 77,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "胸痛发作时心电图的改变是",
+      "options": {
+        "A": "病理性Q 波",
+        "B": "QRS 段增宽",
+        "C": "ST 段抬高",
+        "D": "ST 段压低"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_078",
+      "year": 2026,
+      "num": 78,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "最佳的治疗药物是",
+      "options": {
+        "A": "地尔硫卓",
+        "B": "单硝酸异山梨酯",
+        "C": "美托洛尔",
+        "D": "尼可地尔"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_079",
+      "year": 2026,
+      "num": 79,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "最有可能诊断的是",
+      "options": {
+        "A": "慢性浅表性胃炎",
+        "B": "慢性萎缩性胃炎",
+        "C": "胃癌",
+        "D": "胃溃疡"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_080",
+      "year": 2026,
+      "num": 80,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "对诊断最有意义的检查是",
+      "options": {
+        "A": "粪隐血实验",
+        "B": "血清抗壁细胞抗体",
+        "C": "血清甲胎蛋白",
+        "D": "¹³C-尿素呼气实验"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_081",
+      "year": 2026,
+      "num": 81,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "首选的治疗措施是",
+      "options": {
+        "A": "抗Hp 治疗",
+        "B": "补铁剂",
+        "C": "补叶酸+维生素B₁₂",
+        "D": "手术治疗"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_082",
+      "year": 2026,
+      "num": 82,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "对该病的诊断，最可能的是",
+      "options": {
+        "A": "慢性膀胱炎急性发作",
+        "B": "急性肾盂肾炎",
+        "C": "慢性肾盂肾炎急性发作",
+        "D": "肾结核"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_083",
+      "year": 2026,
+      "num": 83,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列检查结果最支持诊断的是",
+      "options": {
+        "A": "尿沉渣镜检见颗粒管型",
+        "B": "血白细胞计数和中性粒细胞比例增高",
+        "C": "γ-干扰素释放试验阳性",
+        "D": "持续性肾小管功能损害"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_084",
+      "year": 2026,
+      "num": 84,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "清洁后中段尿培养最常见的细菌是",
+      "options": {
+        "A": "金黄色葡萄球菌",
+        "B": "大肠埃希菌",
+        "C": "结核杆菌",
+        "D": "厌氧菌"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_085",
+      "year": 2026,
+      "num": 85,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "目前考虑诊断为",
+      "options": {
+        "A": "急性白血病",
+        "B": "巨幼贫",
+        "C": "再生障碍性贫血",
+        "D": "PNH"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_086",
+      "year": 2026,
+      "num": 86,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "明确诊断的首选检查是",
+      "options": {
+        "A": "维生素B₁₂、叶酸",
+        "B": "CD55、CD59 阴性",
+        "C": "NAP",
+        "D": "骨髓细胞学检查"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_087",
+      "year": 2026,
+      "num": 87,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "该患者目前的应急处理是",
+      "options": {
+        "A": "输入悬浮红细胞",
+        "B": "血小板成分血输入",
+        "C": "叶酸维生素B₁₂",
+        "D": "化疗"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_088",
+      "year": 2026,
+      "num": 88,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "该患者最可能的诊断是",
+      "options": {
+        "A": "高血压病",
+        "B": "Cushing 综合征",
+        "C": "糖耐量异常",
+        "D": "肥胖症"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_089",
+      "year": 2026,
+      "num": 89,
+      "type": "A",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "为明确诊断最具有价值的检查的是",
+      "options": {
+        "A": "口服葡萄糖耐量试验",
+        "B": "性激素水平测定",
+        "C": "24 小时动态血压监测",
+        "D": "血皮质醇水平及节律测定"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_090",
+      "year": 2026,
+      "num": 90,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "为明确诊断首选的影像学检查是",
+      "options": {
+        "A": "胰腺CT",
+        "B": "超声心动图",
+        "C": "肾上腺CT",
+        "D": "双肾及肾血管B 超"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_091",
+      "year": 2026,
+      "num": 91,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "该患者最可能的诊断是",
+      "options": {
+        "A": "肉芽肿性多血管炎",
+        "B": "系统性红斑狼疮",
+        "C": "显微镜下多血管炎",
+        "D": "类风湿性关节炎"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_092",
+      "year": 2026,
+      "num": 92,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "对确诊最有意义的检查是",
+      "options": {
+        "A": "血类风湿因子",
+        "B": "肾活检",
+        "C": "肾血管造影",
+        "D": "血抗核抗体"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_093",
+      "year": 2026,
+      "num": 93,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "该患者最可能诊断为",
+      "options": {
+        "A": "腹股沟直疝",
+        "B": "腹股沟斜疝",
+        "C": "股疝",
+        "D": "切口疝"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_094",
+      "year": 2026,
+      "num": 94,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "术中证实为嵌顿疝，疝内容物为小肠。下列叙述错误的是",
+      "options": {
+        "A": "肠管呈紫黑色，无光泽及弹性，应考虑肠坏死",
+        "B": "刺激肠管无蠕动，相应肠系膜动脉无搏动，应考虑肠坏死",
+        "C": "逆行性嵌顿疝，术中应同时探查腹腔内肠管活性",
+        "D": "无法确定肠管是否坏死时，可还纳入腹腔并结束手术"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_095",
+      "year": 2026,
+      "num": 95,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "如发现肠管绞窄坏死，正确的手术方法是",
+      "options": {
+        "A": "坏死肠段切除术+疝囊高位结扎术",
+        "B": "坏死肠段切除+疝修补术",
+        "C": "坏死肠段切除+无张力疝修补",
+        "D": "坏死肠段切除+填充式疝成形术"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_096",
+      "year": 2026,
+      "num": 96,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "该患者最可能的诊断是",
+      "options": {
+        "A": "急性胰腺炎",
+        "B": "胃十二指肠溃疡穿孔",
+        "C": "肠系膜上动脉栓塞",
+        "D": "急性胆管炎"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_097",
+      "year": 2026,
+      "num": 97,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "最恰当的处理是",
+      "options": {
+        "A": "观察病情，保守治疗",
+        "B": "急诊穿孔修补术",
+        "C": "急诊内镜下胆管引流",
+        "D": "肠系膜上动脉切开取栓"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_098",
+      "year": 2026,
+      "num": 98,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "该患者最合适的治疗是",
+      "options": {
+        "A": "乳腺癌改良根治术",
+        "B": "乳腺癌全切术",
+        "C": "乳腺癌扩大根治术",
+        "D": "乳腺癌根治术"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_099",
+      "year": 2026,
+      "num": 99,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "术后病理提示ER (-)，HER2 (+++)，下列治疗药物中不恰当的是",
+      "options": {
+        "A": "环磷酰胺",
+        "B": "他莫昔芬",
+        "C": "曲妥珠单抗",
+        "D": "多西赛芬"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_100",
+      "year": 2026,
+      "num": 100,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "此时最可能的疾病是",
+      "options": {
+        "A": "胰头癌",
+        "B": "胆囊癌",
+        "C": "肝门部胆管癌",
+        "D": "肝内胆管癌"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_101",
+      "year": 2026,
+      "num": 101,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "为明确诊断，首选的检查是",
+      "options": {
+        "A": "PCT",
+        "B": "ERCP",
+        "C": "腹部CT",
+        "D": "超声造影"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_102",
+      "year": 2026,
+      "num": 102,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "进一步检查发现肝内多发结节，转移性肿瘤可能性大，合适的治疗方法是",
+      "options": {
+        "A": "胰十二指肠切除术",
+        "B": "胆囊切除术",
+        "C": "胆肠吻合术",
+        "D": "肝切除术"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_103",
+      "year": 2026,
+      "num": 103,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "最可能的诊断是",
+      "options": {
+        "A": "骨结核",
+        "B": "骨髓炎",
+        "C": "骨肉瘤",
+        "D": "骨巨细胞瘤"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_104",
+      "year": 2026,
+      "num": 104,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "为了明确诊断还需要做的检查是",
+      "options": {
+        "A": "核素骨显像",
+        "B": "穿刺活检",
+        "C": "MRI",
+        "D": "CT"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_105",
+      "year": 2026,
+      "num": 105,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "最佳的治疗方式是",
+      "options": {
+        "A": "单纯截肢术",
+        "B": "刮除植骨",
+        "C": "化疗+保肢治疗",
+        "D": "放疗"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_106",
+      "year": 2026,
+      "num": 106,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "该患者最可能的诊断是",
+      "options": {
+        "A": "腹股沟疝",
+        "B": "脊柱结核",
+        "C": "化脓性脊柱炎",
+        "D": "化脓性骨髓炎"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_107",
+      "year": 2026,
+      "num": 107,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "早期最具有诊断价值的检查是",
+      "options": {
+        "A": "MRI",
+        "B": "X 线",
+        "C": "CI",
+        "D": "结核菌素试验"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_108",
+      "year": 2026,
+      "num": 108,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "关于医学专业精神的三项基本原则和十项专业责任，下列表述最恰当的是",
+      "options": {
+        "A": "医务人员应当不断提高业务能力，积极向患者提供创新疗法",
+        "B": "医务人员应不断提升医疗质量，向患者推荐使用最新设备",
+        "C": "医务人员应不断探索医学知识，确保创新成果的合理应用",
+        "D": "医务人员应努力维护公众信任，避免向公众揭露利益冲突"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_109",
+      "year": 2026,
+      "num": 109,
+      "type": "A",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "男性，36 岁，经检查确诊为艾滋病，患者十分沮丧的问：“大夫，艾滋病是不治之症 吗？我还能活多久？”下列医生的回答，不恰当的是",
+      "options": {
+        "A": "艾滋病可以治疗，但治疗过程中要注意保护自己和他人",
+        "B": "艾滋病是免疫缺陷性疾病，生存期与个体差异有关",
+        "C": "目前艾滋病虽不能根治，但经过合理治疗，可长期生存",
+        "D": "艾滋病综合治疗方法不断进步，哪儿那么容易就死了"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_110",
+      "year": 2026,
+      "num": 110,
+      "type": "A",
+      "subject": "humanities",
+      "chapter": 0,
+      "stem": "医患沟通包括需要沟通和非语言沟通，以下属于医生非语言沟通方式的是",
+      "options": {
+        "A": "使用敬称与患者和家属沟通",
+        "B": "术前握一下紧张患者的手",
+        "C": "用书面语言解释知情同意的内容",
+        "D": "通过互联网诊疗给患者解释病情"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_111",
+      "year": 2026,
+      "num": 111,
+      "type": "A",
+      "subject": "humanities",
+      "chapter": 0,
+      "stem": "“要点反馈”的目的是医生确认患者自诉的关键信息，当患者说，大夫，我右边肚 子特别疼，疼得一晚上没睡好。下列不属于“要点反馈”的是",
+      "options": {
+        "A": "你昨天晚上吃什么特殊东西了吗",
+        "B": "嗯，你右边肚子非常疼",
+        "C": "你是说你右边肚子很疼吗",
+        "D": "你说的是右边腹痛非常明显吗"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_112",
+      "year": 2026,
+      "num": 112,
+      "type": "A",
+      "subject": "humanities",
+      "chapter": 0,
+      "stem": "知情同意是重要的医学伦理要求，实践中获取患者知情同意有若干形式，其中最符 合明示的知情同意含义的是",
+      "options": {
+        "A": "推定的知情同意",
+        "B": "知情的选择退出",
+        "C": "口头的知情同意",
+        "D": "书面的知情同意"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_113",
+      "year": 2026,
+      "num": 113,
+      "type": "A",
+      "subject": "humanities",
+      "chapter": 0,
+      "stem": "医学研究涉及使用患者临床诊疗剩余血样，对此通用的伦理要求是获得患者的知情 同意，下列不适用这一要求的情形是",
+      "options": {
+        "A": "使用诊疗剩余将要废弃的血样",
+        "B": "使用诊疗剩余去除标识的血样",
+        "C": "使用无法回溯起源的血样",
+        "D": "使用经过加密编码的血样"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_114",
+      "year": 2026,
+      "num": 114,
+      "type": "A",
+      "subject": "humanities",
+      "chapter": 0,
+      "stem": "干细胞研究已取得令人瞩目的成果，但其研究成果的临床转化必须具有重要的科学 及社会价值。关于干细胞临床转化，下列最应优先考虑的理由是",
+      "options": {
+        "A": "国外类似产品已获批上市，国内产品也应尽快获批",
+        "B": "为解决严重威胁患者生命且无有效干预措施",
+        "C": "该疗法适应症广泛，经济效益颇佳，患者热切期待",
+        "D": "研究结果提示该干细胞制剂疗效可能优于现有疗法"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_115",
+      "year": 2026,
+      "num": 115,
+      "type": "A",
+      "subject": "humanities",
+      "chapter": 0,
+      "stem": "医师王某将自己的医师执业证书出租给个体门诊部，每年获利八千元，根据我国《医 师法》，王某需要承担的法律责任是",
+      "options": {
+        "A": "批评教育，警告，责令改正",
+        "B": "警告，没收违法所得，并处罚款",
+        "C": "批评教育，责令改正，没收违法所得",
+        "D": "责令改正，没收违法所得，并处罚款"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_116",
+      "year": 2026,
+      "num": 116,
+      "type": "B",
+      "subject": "physio",
+      "chapter": 11,
+      "stem": "与核受体结合发挥生理作用的激素是",
+      "options": {
+        "A": "甲状腺激素",
+        "B": "生长激素",
+        "C": "甲状旁腺激素",
+        "D": "肾上腺素"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "第11章 · 书 p340（PDF p363）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_11_01",
+        "phy_11_02"
+      ]
+    },
+    {
+      "id": "2026_117",
+      "year": 2026,
+      "num": 117,
+      "type": "B",
+      "subject": "physio",
+      "chapter": 11,
+      "stem": "与催乳素的作用有一定交叉重叠的激素是",
+      "options": {
+        "A": "甲状腺激素",
+        "B": "生长激素",
+        "C": "甲状旁腺激素",
+        "D": "肾上腺素"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "第11章 · 书 p349（PDF p372）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_11_02",
+        "phy_11_01"
+      ]
+    },
+    {
+      "id": "2026_118",
+      "year": 2026,
+      "num": 118,
+      "type": "B",
+      "subject": "physio",
+      "chapter": 2,
+      "stem": "兴奋可引起骨骼肌收缩的受体是",
+      "options": {
+        "A": "M 受体",
+        "B": "N 受体",
+        "C": "a 受体",
+        "D": "B 受体"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_119",
+      "year": 2026,
+      "num": 119,
+      "type": "B",
+      "subject": "physio",
+      "chapter": 12,
+      "stem": "兴奋可引起有因子宫平滑肌收缩的受体是",
+      "options": {
+        "A": "M 受体",
+        "B": "N 受体",
+        "C": "a 受体",
+        "D": "B 受体"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_120",
+      "year": 2026,
+      "num": 120,
+      "type": "B",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "构成人体蛋白质的氨基酸是",
+      "options": {
+        "A": "鸟氨酸",
+        "B": "硒代半胱氨酸",
+        "C": "瓜氨酸",
+        "D": "胱氨酸"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_121",
+      "year": 2026,
+      "num": 121,
+      "type": "B",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "含有二硫键的氨基酸是",
+      "options": {
+        "A": "鸟氨酸",
+        "B": "硒代半胱氨酸",
+        "C": "瓜氨酸",
+        "D": "胱氨酸"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_122",
+      "year": 2026,
+      "num": 122,
+      "type": "B",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "转染是指",
+      "options": {
+        "A": "遗传物质在细菌之间转移的过程",
+        "B": "质粒携带外源DNA 转入细菌的过程",
+        "C": "质粒携带外源DNA 进入真核细胞的过程",
+        "D": "病毒携带外源DNA 进入靶细胞的过程"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_123",
+      "year": 2026,
+      "num": 123,
+      "type": "B",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "转化是指",
+      "options": {
+        "A": "遗传物质在细菌之间转移的过程",
+        "B": "质粒携带外源DNA 转入细菌的过程",
+        "C": "质粒携带外源DNA 进入真核细胞的过程",
+        "D": "病毒携带外源DNA 进入靶细胞的过程"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_124",
+      "year": 2026,
+      "num": 124,
+      "type": "B",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "常发生于老年人头面部，不发生转移的恶性肿瘤",
+      "options": {
+        "A": "黑色素瘤",
+        "B": "鳞状细胞癌",
+        "C": "基底细胞癌",
+        "D": "淋巴瘤"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_125",
+      "year": 2026,
+      "num": 125,
+      "type": "B",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "肿瘤细胞间常出现细胞间桥的恶性肿瘤",
+      "options": {
+        "A": "黑色素瘤",
+        "B": "鳞状细胞癌",
+        "C": "基底细胞癌",
+        "D": "淋巴瘤"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_126",
+      "year": 2026,
+      "num": 126,
+      "type": "B",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "膜性肾小球病组织学特点",
+      "options": {
+        "A": "弥漫性肾小球系膜细胞和内皮细胞增生",
+        "B": "弥漫肾小球肌膜增厚伴钉突",
+        "C": "肾小球系膜细胞增生和细胞基质增生",
+        "D": "光镜下肾小球正常，肾小管脂质沉积"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_127",
+      "year": 2026,
+      "num": 127,
+      "type": "B",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "急性弥漫性毛细血管内增生性肾炎组织学特点",
+      "options": {
+        "A": "弥漫性肾小球系膜细胞和内皮细胞增生",
+        "B": "弥漫肾小球肌膜增厚伴钉突",
+        "C": "肾小球系膜细胞增生和细胞基质增生",
+        "D": "光镜下肾小球正常，肾小管脂质沉积"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_128",
+      "year": 2026,
+      "num": 128,
+      "type": "B",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "以EGFR 突变阳性为靶点，进行靶向治疗的最常见的肺癌类型是",
+      "options": {
+        "A": "肺腺癌",
+        "B": "肺鳞状细胞癌",
+        "C": "小细胞癌",
+        "D": "肺大细胞癌"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_129",
+      "year": 2026,
+      "num": 129,
+      "type": "B",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "可导致类癌综合征的最常见肺癌类型是",
+      "options": {
+        "A": "肺腺癌",
+        "B": "肺鳞状细胞癌",
+        "C": "小细胞癌",
+        "D": "肺大细胞癌"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_130",
+      "year": 2026,
+      "num": 130,
+      "type": "B",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "器官衰竭后48 小时恢复和或无菌性胰腺坏死的急性胰腺炎",
+      "options": {
+        "A": "轻度急性胰腺炎",
+        "B": "中度重症急性胰腺炎",
+        "C": "重度重症急性胰腺炎",
+        "D": "危重重症急性胰腺炎"
+      },
+      "answer": "B",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_131",
+      "year": 2026,
+      "num": 131,
+      "type": "B",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "器官衰竭后48 小时不恢复和感染性胰腺坏死的急性胰腺炎",
+      "options": {
+        "A": "轻度急性胰腺炎",
+        "B": "中度重症急性胰腺炎",
+        "C": "重度重症急性胰腺炎",
+        "D": "危重重症急性胰腺炎"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_132",
+      "year": 2026,
+      "num": 132,
+      "type": "B",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "胆囊颈结石嵌顿的腹痛特点",
+      "options": {
+        "A": "突发上腹部持续性刀割样痛，查体呈板状腹",
+        "B": "突发上腹部阵发性钻顶样剧痛，间歇期无痛",
+        "C": "突发上腹部持续性绞痛，阵发性加重向右肩部放射",
+        "D": "突发上腹部持续性剧烈疼痛，呈束带状向腰背部放射"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_133",
+      "year": 2026,
+      "num": 133,
+      "type": "B",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "上消化道穿孔的腹痛特点",
+      "options": {
+        "A": "突发上腹部持续性刀割样痛，查体呈板状腹",
+        "B": "突发上腹部阵发性钻顶样剧痛，间歇期无痛",
+        "C": "突发上腹部持续性绞痛，阵发性加重向右肩部放射",
+        "D": "突发上腹部持续性剧烈疼痛，呈束带状向腰背部放射"
+      },
+      "answer": "A",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_134",
+      "year": 2026,
+      "num": 134,
+      "type": "B",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "甲状腺乳头状瘤基本治疗",
+      "options": {
+        "A": "TSH 抑制",
+        "B": "外放射治疗",
+        "C": "放射性核素治疗",
+        "D": "手术治疗"
+      },
+      "answer": "D",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_135",
+      "year": 2026,
+      "num": 135,
+      "type": "B",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "甲状腺未分化癌治疗基本方式",
+      "options": {
+        "A": "TSH 抑制",
+        "B": "外放射治疗",
+        "C": "放射性核素治疗",
+        "D": "手术治疗"
+      },
+      "answer": "C",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_136",
+      "year": 2026,
+      "num": 136,
+      "type": "X",
+      "subject": "physio",
+      "chapter": 4,
+      "stem": "可使心肌收缩能力升高的",
+      "options": {
+        "A": "前负荷增加",
+        "B": "甲状腺激素分泌增加",
+        "C": "儿茶酚胺分泌增加",
+        "D": "血钙浓度降低"
+      },
+      "answer": "BC",
+      "source": "past_paper",
+      "sourcePage": "第4章 · 书 p86（PDF p109）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_04_03"
+      ]
+    },
+    {
+      "id": "2026_137",
+      "year": 2026,
+      "num": 137,
+      "type": "X",
+      "subject": "physio",
+      "chapter": 3,
+      "stem": "血红蛋白氧饱和度降低的有",
+      "options": {
+        "A": "人处在高原环境中",
+        "B": "动脉血PCO₂升高",
+        "C": "缺铁性贫血",
+        "D": "动脉血pH 升高"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "第5章 · 书 p153（PDF p176）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_05_02"
+      ]
+    },
+    {
+      "id": "2026_138",
+      "year": 2026,
+      "num": 138,
+      "type": "X",
+      "subject": "physio",
+      "chapter": 6,
+      "stem": "促进胰液分泌的因素有",
+      "options": {
+        "A": "促胰液素分泌增加",
+        "B": "缩胆囊素分泌增加",
+        "C": "促胃液素分泌增加",
+        "D": "小肠内盐酸浓度增加"
+      },
+      "answer": "ABCD",
+      "source": "past_paper",
+      "sourcePage": "第6章 · 书 p168（PDF p191）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_06_02",
+        "phy_06_01"
+      ]
+    },
+    {
+      "id": "2026_139",
+      "year": 2026,
+      "num": 139,
+      "type": "X",
+      "subject": "physio",
+      "chapter": 9,
+      "stem": "人平衡感觉相关的生理现象",
+      "options": {
+        "A": "毛细胞电位",
+        "B": "前庭姿势反射",
+        "C": "半规管内淋巴活动",
+        "D": "耳蜗微音器电位"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "第9章 · 书 p272（PDF p295）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_09_02"
+      ]
+    },
+    {
+      "id": "2026_140",
+      "year": 2026,
+      "num": 140,
+      "type": "X",
+      "subject": "physio",
+      "chapter": 8,
+      "stem": "使尿量增加的因素",
+      "options": {
+        "A": "剧烈疼痛",
+        "B": "肾髓质渗透压下降",
+        "C": "激活RAAS 系统",
+        "D": "抗利尿激素减少"
+      },
+      "answer": "BD",
+      "source": "past_paper",
+      "sourcePage": "第8章 · 书 p230（PDF p253）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_08_03"
+      ]
+    },
+    {
+      "id": "2026_141",
+      "year": 2026,
+      "num": 141,
+      "type": "X",
+      "subject": "physio",
+      "chapter": 11,
+      "stem": "糖皮质激素对血细胞的影响",
+      "options": {
+        "A": "红细胞增加",
+        "B": "血小板增加",
+        "C": "嗜酸性粒细胞增加",
+        "D": "淋巴细胞增加"
+      },
+      "answer": "AB",
+      "source": "past_paper",
+      "sourcePage": "第11章 · 书 p369（PDF p392）",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": [
+        "phy_11_03"
+      ]
+    },
+    {
+      "id": "2026_142",
+      "year": 2026,
+      "num": 142,
+      "type": "X",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "下列具有蛋白质超二级结构特点的有",
+      "options": {
+        "A": "亮氨酸拉链",
+        "B": "锌指结构",
+        "C": "β折叠",
+        "D": "α螺旋"
+      },
+      "answer": "AB",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_143",
+      "year": 2026,
+      "num": 143,
+      "type": "X",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "胆固醇在体内可转化为的物质有",
+      "options": {
+        "A": "胆红素",
+        "B": "胆汁酸",
+        "C": "维生素D₃",
+        "D": "胆素原"
+      },
+      "answer": "BC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_144",
+      "year": 2026,
+      "num": 144,
+      "type": "X",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "嘌呤核苷酸从头合成中反馈调节的酶",
+      "options": {
+        "A": "PRPP 合成酶",
+        "B": "PRPP 酰胺转移酶",
+        "C": "IMP 脱氢酶",
+        "D": "CPS-II"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_145",
+      "year": 2026,
+      "num": 145,
+      "type": "X",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "酶化学修饰的特点",
+      "options": {
+        "A": "修饰的基团与酶共价连接",
+        "B": "酶活性变化有级联放大效应",
+        "C": "修饰反应是由另一种酶催化",
+        "D": "酶构象变化引起酶活性变化"
+      },
+      "answer": "ABD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_146",
+      "year": 2026,
+      "num": 146,
+      "type": "X",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "p53 抑癌基因发挥作用的机制是",
+      "options": {
+        "A": "诱导BAX 基因表达",
+        "B": "促进细胞凋亡",
+        "C": "使细胞周期阻滞于G₁期",
+        "D": "使原癌基因获得启动子"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_147",
+      "year": 2026,
+      "num": 147,
+      "type": "X",
+      "subject": "biochem",
+      "chapter": 0,
+      "stem": "细胞内信号受体",
+      "options": {
+        "A": "甲状腺激素",
+        "B": "类固醇激素",
+        "C": "转化生长因子β",
+        "D": "乙酰胆碱"
+      },
+      "answer": "AB",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_148",
+      "year": 2026,
+      "num": 148,
+      "type": "X",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "参与炎症反应的机体成分有",
+      "options": {
+        "A": "血浆蛋白",
+        "B": "血管内皮细胞",
+        "C": "细胞外基质",
+        "D": "成纤维细胞"
+      },
+      "answer": "ABCD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_149",
+      "year": 2026,
+      "num": 149,
+      "type": "X",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "关于肉瘤的叙述，正确的有",
+      "options": {
+        "A": "表现出向某种间叶组织分化的特点",
+        "B": "大体特点为质软，色灰红，鱼肉状",
+        "C": "镜下特点为实质与间质界限不清",
+        "D": "多经淋巴道转移"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_150",
+      "year": 2026,
+      "num": 150,
+      "type": "X",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "导致自身免疫耐受丧失的机制有",
+      "options": {
+        "A": "活化诱导的细胞死亡功能丧失",
+        "B": "共同抗原诱发交叉反应",
+        "C": "T 细胞“免疫不应答”功能丧失",
+        "D": "Treg 细胞与th 细胞功能失衡"
+      },
+      "answer": "ABCD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_151",
+      "year": 2026,
+      "num": 151,
+      "type": "X",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "关于B 型慢性萎缩性胃炎的叙述，正确的有",
+      "options": {
+        "A": "与幽门螺杆菌感染密切相关",
+        "B": "好发于胃窦部",
+        "C": "胃内G 细胞增生明显",
+        "D": "胃酸分泌中度降低至正常"
+      },
+      "answer": "ABD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_152",
+      "year": 2026,
+      "num": 152,
+      "type": "X",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "成熟B 细胞肿瘤有",
+      "options": {
+        "A": "滤泡性淋巴瘤",
+        "B": "弥漫大B 细胞淋巴瘤，非特殊类型",
+        "C": "结外边缘区黏膜相关淋巴组织淋巴瘤",
+        "D": "ALK 阳性间变性大细胞淋巴瘤"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_153",
+      "year": 2026,
+      "num": 153,
+      "type": "X",
+      "subject": "patho",
+      "chapter": 0,
+      "stem": "关于成熟性畸胎瘤的叙述，正确的有",
+      "options": {
+        "A": "多数肿瘤有2~3 个胚层的成熟组织构成",
+        "B": "卵巢皮样囊肿是多胚层畸胎瘤",
+        "C": "卵巢甲状腺肿瘤是单胚层畸胎瘤",
+        "D": "不发生恶变"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_154",
+      "year": 2026,
+      "num": 154,
+      "type": "X",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "男性，72 岁，反复咳黄绿色浓痰、咯血30 余年。近2 年来加重，每年需住院4 次。再发 伴发热5 天来诊。查体：T38℃，双侧中下肺可闻及湿啰音，胸部CT 示：双下肺囊样支气管扩 张，其内可见气液平。建议使用的抗菌药物有",
+      "options": {
+        "A": "头孢他啶",
+        "B": "哌拉西林/他唑巴坦",
+        "C": "头孢曲松",
+        "D": "头孢哌酮/舒巴坦"
+      },
+      "answer": "AB",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_155",
+      "year": 2026,
+      "num": 155,
+      "type": "X",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "可改善慢性心力衰竭患者生存预后的治疗药物有",
+      "options": {
+        "A": "正性肌力药",
+        "B": "β受体拮抗剂",
+        "C": "血管紧张素转换酶抑制剂",
+        "D": "袢利尿剂"
+      },
+      "answer": "BC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_156",
+      "year": 2026,
+      "num": 156,
+      "type": "X",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列符合有机磷中毒特点的有",
+      "options": {
+        "A": "呕吐物有蒜味",
+        "B": "大小便失禁",
+        "C": "四肢肌纤维颤动",
+        "D": "胆碱酯酶活力升高"
+      },
+      "answer": "BC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_157",
+      "year": 2026,
+      "num": 157,
+      "type": "X",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列符合肾病综合征诊断标准的有",
+      "options": {
+        "A": "尿蛋白大于3.5g/d",
+        "B": "血清白蛋白低于30g/L",
+        "C": "水肿",
+        "D": "高血压"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_158",
+      "year": 2026,
+      "num": 158,
+      "type": "X",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "APTT 延长而PT、TT 正常时，缺乏的凝血因子有",
+      "options": {
+        "A": "纤维蛋白原",
+        "B": "凝血因子Ⅷ",
+        "C": "凝血因子IX",
+        "D": "凝血因子X"
+      },
+      "answer": "BC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_159",
+      "year": 2026,
+      "num": 159,
+      "type": "X",
+      "subject": "intmed",
+      "chapter": 0,
+      "stem": "下列不使体重增加的降糖药有",
+      "options": {
+        "A": "二肽基肽酶-4 抑制剂",
+        "B": "噻唑烷二酮",
+        "C": "二甲双胍类",
+        "D": "磺酰脲类"
+      },
+      "answer": "ABC",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_160",
+      "year": 2026,
+      "num": 160,
+      "type": "X",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "属于无张力疝修补术的是",
+      "options": {
+        "A": "Bassini 法",
+        "B": "Ferguson 法",
+        "C": "Stoppa 手术",
+        "D": "Lichtenstein 手术"
+      },
+      "answer": "CD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_161",
+      "year": 2026,
+      "num": 161,
+      "type": "X",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "下列符合绞窄性肠梗阻的是",
+      "options": {
+        "A": "持续性腹痛阵发加重",
+        "B": "肠鸣音亢进",
+        "C": "腹部有压痛、反跳痛、肌紧张",
+        "D": "腹部X 线见孤立扩大的肠袢"
+      },
+      "answer": "ACD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_162",
+      "year": 2026,
+      "num": 162,
+      "type": "X",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "闭式胸腔引流术的适应证有",
+      "options": {
+        "A": "张力性气胸",
+        "B": "拔出胸腔引流管后血胸复发",
+        "C": "开胸手术后",
+        "D": "中等量闭合性气胸"
+      },
+      "answer": "ABCD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_163",
+      "year": 2026,
+      "num": 163,
+      "type": "X",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "属于恶性的体表肿瘤有",
+      "options": {
+        "A": "黑色素瘤",
+        "B": "隆突性皮肤纤维肉瘤",
+        "C": "纤维黄色瘤",
+        "D": "神经纤维瘤"
+      },
+      "answer": "AB",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_164",
+      "year": 2026,
+      "num": 164,
+      "type": "X",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "原发性髋关节脱位的常见原因",
+      "options": {
+        "A": "髋关节肌肉萎缩，韧带变粗变短",
+        "B": "髋臼浅平，股骨头扁小",
+        "C": "股骨颈前倾角增大，关节囊松弛",
+        "D": "骨盆倾斜，脊柱侧凸"
+      },
+      "answer": "ABCD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    },
+    {
+      "id": "2026_165",
+      "year": 2026,
+      "num": 165,
+      "type": "X",
+      "subject": "surgery",
+      "chapter": 0,
+      "stem": "骨折晚期并发症有",
+      "options": {
+        "A": "急性骨萎缩",
+        "B": "脂肪栓塞",
+        "C": "缺血性骨坏死",
+        "D": "缺血性肌挛生"
+      },
+      "answer": "ACD",
+      "source": "past_paper",
+      "sourcePage": "",
+      "editionNote": "",
+      "explanation": "",
+      "cardIds": []
+    }
+  ]
+}

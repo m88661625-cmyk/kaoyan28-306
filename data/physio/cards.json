@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "phy_01_01",
+    "subject": "physio",
+    "chapter": 1,
+    "chapterTitle": "绪论",
+    "section": "内环境与稳态",
+    "title": "内环境与稳态的定义",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "内环境是指{{d:细胞外液}}（占体重约{{v:20%}}，含血浆{{v:5%}}和组织液{{v:15%}}）。稳态是指内环境的{{d:理化性质}}保持{{d:相对恒定}}的动态平衡状态，是机体正常生命活动的必要条件。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "血浆与组织液是内环境的核心组成部分；细胞内液不属于内环境。",
+    "sourcePage": "第1章 · 书 p7（PDF p30）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "kidney",
+        "label": "内科学：水电解质与酸碱平衡"
+      }
+    ],
+    "questionIds": []
+  },
+  {
+    "id": "phy_01_02",
+    "subject": "physio",
+    "chapter": 1,
+    "chapterTitle": "绪论",
+    "section": "生理功能的调节",
+    "title": "人体功能的三种调节方式",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "1. {{d:神经调节}}：最主要，特点是{{d:迅速、准确、局限、短暂}}。\n2. {{d:体液调节}}：通过激素/化学物质经血液运输，特点是{{d:缓慢、广泛、持久}}。\n3. {{d:自身调节}}：不依赖神经体液，特点是幅度小、范围局限（如肾血流量的自身调节）。\n4. {{d:神经-体液调节}}：如寒冷时甲状腺激素分泌、吸吮乳头引起乳汁分泌。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "看到「反射弧+激素分泌」（如吸吮乳头→催产素→排乳），优先选神经-体液调节。",
+    "sourcePage": "第1章 · 书 p8（PDF p31）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_001"
+    ]
+  },
+  {
+    "id": "phy_01_03",
+    "subject": "physio",
+    "chapter": 1,
+    "chapterTitle": "绪论",
+    "section": "自动控制系统",
+    "title": "负反馈、正反馈与前馈对比",
+    "cardType": "compare",
+    "freqTier": "high",
+    "body": "人体自动控制系统的核心区别在于{{d:反馈信息}}的作用方向及是否具有{{d:预见性}}。",
+    "chainSteps": [],
+    "compareTable": {
+      "headers": [
+        "类型",
+        "调节方向",
+        "核心特点",
+        "典型生理实例"
+      ],
+      "rows": [
+        [
+          "负反馈",
+          "{{d:逆转}}偏差，维持稳态",
+          "有滞后性、{{d:波动性}}",
+          "减压反射、体温调节、多数激素反馈"
+        ],
+        [
+          "正反馈",
+          "{{d:加强}}原有过程，迅速完成",
+          "不可逆、放大效应",
+          "排尿反射、分娩、血液凝固、动作电位Na⁺内流"
+        ],
+        [
+          "前馈",
+          "{{d:提前}}干预，先于偏差",
+          "迅速、有预见性、{{d:可能失误}}",
+          "条件反射、见食物分泌唾液、运动前心率加快"
+        ]
+      ]
+    },
+    "tip": "「偏差信息」由比较器比较调定点与反馈信息产生；由受控部分发出到达控制部分的是反馈信息。",
+    "sourcePage": "第1章 · 书 p10（PDF p33）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_001",
+      "2024_136"
+    ]
+  },
+  {
+    "id": "phy_02_01",
+    "subject": "physio",
+    "chapter": 2,
+    "chapterTitle": "细胞的基本功能",
+    "section": "物质跨膜转运",
+    "title": "物质跨膜转运方式分类",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:单纯扩散}}：O₂、CO₂、N₂、尿素、乙醇（脂溶性小分子，顺浓度差）。\n• {{d:易化扩散}}：经通道（离子，速度快）或经载体（葡萄糖入红细胞/氨基酸，有饱和性）。\n• {{d:原发性主动转运}}：直接耗ATP（如{{d:Na⁺-K⁺泵}}、Ca²⁺泵、H⁺泵）。\n• {{d:继发性主动转运}}：利用Na⁺梯度（如小肠/肾小管重吸收葡萄糖、{{d:Na⁺-Ca²⁺交换体}}）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "每消耗1分子ATP，Na⁺-K⁺泵将{{v:3}}个Na⁺泵出细胞外、{{v:2}}个K⁺泵入细胞内。",
+    "sourcePage": "第2章 · 书 p15（PDF p38）",
+    "crossLinks": [
+      {
+        "subject": "biochem",
+        "axis": "general",
+        "label": "生物化学：生物膜与ATP供能"
+      }
+    ],
+    "questionIds": [
+      "2026_002",
+      "2026_003"
+    ]
+  },
+  {
+    "id": "phy_02_02",
+    "subject": "physio",
+    "chapter": 2,
+    "chapterTitle": "细胞的基本功能",
+    "section": "细胞的电活动",
+    "title": "静息电位（RP）的产生机制",
+    "cardType": "value",
+    "freqTier": "high",
+    "body": "静息电位表现为{{d:内负外正}}（如神经纤维约{{v:-70 mV}}，骨骼肌细胞约{{v:-90 mV}}）。主要成因是静息时膜对{{d:K⁺}}通透性最高，K⁺通过{{d:非门控K⁺通道}}顺浓度差{{d:外流}}达到K⁺平衡电位；Na⁺-K⁺泵生电性作用约贡献几mV。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "细胞外K⁺浓度升高 → K⁺外流减少 → 静息电位绝对值{{d:减小}}（去极化）。",
+    "sourcePage": "第2章 · 书 p29（PDF p52）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "kidney",
+        "label": "内科学：高/低钾血症心电图改变"
+      }
+    ],
+    "questionIds": [
+      "2026_003"
+    ]
+  },
+  {
+    "id": "phy_02_03",
+    "subject": "physio",
+    "chapter": 2,
+    "chapterTitle": "细胞的基本功能",
+    "section": "细胞的电活动",
+    "title": "动作电位的产生机制与特点",
+    "cardType": "chain",
+    "freqTier": "high",
+    "body": "动作电位具有{{d:「全或无」}}、{{d:不衰减传导}}及{{d:脉冲式}}特点（不能总和）。",
+    "chainSteps": [
+      "阈刺激使膜去极化达到{{d:阈电位}}（如{{v:-55 mV}}）",
+      "电压门控{{d:Na⁺通道}}激活门迅速开放（再生性正反馈）",
+      "{{d:Na⁺内流}} → 快速去极化（上升支，超射达{{v:+30 mV}}）",
+      "Na⁺通道失活关闭 + 电压门控{{d:K⁺通道}}开放 → {{d:K⁺外流}}（复极化）",
+      "{{d:Na⁺-K⁺泵}}激活，恢复膜内外离子分布"
+    ],
+    "compareTable": null,
+    "tip": "静息时电压门控Na⁺通道呈「激活门{{d:关闭}}、失活门{{d:开放}}」的备用状态。",
+    "sourcePage": "第2章 · 书 p32（PDF p55）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_002"
+    ]
+  },
+  {
+    "id": "phy_02_04",
+    "subject": "physio",
+    "chapter": 2,
+    "chapterTitle": "细胞的基本功能",
+    "section": "细胞的电活动",
+    "title": "局部电位 vs 动作电位对比",
+    "cardType": "compare",
+    "freqTier": "high",
+    "body": "局部电位（如终板电位、EPSP/IPSP）与动作电位在阈值、传播及总和能力上截然不同。",
+    "chainSteps": [],
+    "compareTable": {
+      "headers": [
+        "对比项",
+        "局部电位",
+        "动作电位"
+      ],
+      "rows": [
+        [
+          "刺激要求",
+          "{{d:阈下}}刺激",
+          "{{d:阈刺激}}或阈上刺激"
+        ],
+        [
+          "全或无现象",
+          "无（等级性变化）",
+          "{{d:有}}"
+        ],
+        [
+          "传导方式",
+          "{{d:电紧张}}衰减性扩布",
+          "{{d:不衰减}}双向传导"
+        ],
+        [
+          "能否总和",
+          "{{d:可}}（时间/空间总和）",
+          "{{d:不能}}总和"
+        ],
+        [
+          "不应期",
+          "无",
+          "有（{{d:绝对不应期}}决定最大频率）"
+        ]
+      ]
+    },
+    "tip": "神经纤维上两个先后锋电位的最短间隔时间 {{d:≥绝对不应期}}。",
+    "sourcePage": "第2章 · 书 p28（PDF p51）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_002"
+    ]
+  },
+  {
+    "id": "phy_02_05",
+    "subject": "physio",
+    "chapter": 2,
+    "chapterTitle": "细胞的基本功能",
+    "section": "肌细胞的收缩",
+    "title": "骨骼肌粗细肌丝组成与收缩耦联",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• 粗肌丝：由{{d:肌球蛋白}}（肌凝蛋白）组成，头部形成横桥并具{{d:ATP酶}}活性。\n• 细肌丝：含{{d:肌动蛋白}}（纤毛/结合位点）、{{d:原肌球蛋白}}（掩盖位点）、{{d:肌钙蛋白}}（TnC结合Ca²⁺）。\n• 兴奋-收缩耦联的结构基础是{{d:三联管}}，关键耦联因子是{{d:Ca²⁺}}。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "骨骼肌收缩所需的Ca²⁺主要来自{{d:肌质网}}（终池）；心肌细胞还需要细胞外Ca²⁺内流触发。",
+    "sourcePage": "第2章 · 书 p45（PDF p68）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_004"
+    ]
+  },
+  {
+    "id": "phy_02_06",
+    "subject": "physio",
+    "chapter": 2,
+    "chapterTitle": "细胞的基本功能",
+    "section": "肌细胞的收缩",
+    "title": "前负荷与后负荷对骨骼肌收缩的影响",
+    "cardType": "concept",
+    "freqTier": "mid",
+    "body": "• {{d:前负荷}}（初长度）：在一定范围内增加前负荷 → 肌肉收缩张力{{d:增大}}（最适初长度时张力最大）。\n• {{d:后负荷}}增加：肌肉开始缩短的时间{{d:推迟}}、缩短速度{{d:减小}}、缩短距离{{d:减小}}，但产生的张力{{d:增大}}（等长收缩时间延长）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "注意陷阱：后负荷增加时收缩张力是**增大**（而非减小），当后负荷大到肌肉不能缩短时达到最大张力。",
+    "sourcePage": "第2章 · 书 p48（PDF p71）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_003"
+    ]
+  },
+  {
+    "id": "phy_03_01",
+    "subject": "physio",
+    "chapter": 3,
+    "chapterTitle": "血液",
+    "section": "血浆渗透压",
+    "title": "血浆晶体与胶体渗透压数值及作用",
+    "cardType": "value",
+    "freqTier": "high",
+    "body": "血浆总渗透压约{{v:300 mOsm/(kg·H₂O)}}（≈{{v:770 kPa}}）。\n• {{d:晶体渗透压}}：主要由NaCl构成，维持{{d:细胞内外}}水平衡。\n• {{d:胶体渗透压}}：约{{v:25 mmHg}}（{{v:3.3 kPa}}），主要由{{d:白蛋白}}构成，维持{{d:血管内外}}水平衡。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第3章 · 书 p54（PDF p77）",
+    "crossLinks": [
+      {
+        "subject": "patho",
+        "axis": "kidney",
+        "label": "病理/内科：低蛋白血症与水肿"
+      }
+    ],
+    "questionIds": []
+  },
+  {
+    "id": "phy_03_02",
+    "subject": "physio",
+    "chapter": 3,
+    "chapterTitle": "血液",
+    "section": "血细胞生理",
+    "title": "EPO作用与红细胞生成原料",
+    "cardType": "concept",
+    "freqTier": "mid",
+    "body": "{{d:促红细胞生成素（EPO）}}主要在{{d:肾脏}}（肾小管周围间质细胞）产生，核心功能是促进{{d:晚期红系祖细胞}}（CFU-E）增殖分化为原红细胞。\n• 合成血红蛋白原料：{{d:铁}} + 蛋白质。\n• 促进红细胞成熟因子：{{d:维生素B₁₂}}和{{d:叶酸}}（缺乏致巨幼细胞贫血）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第3章 · 书 p59（PDF p82）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "general",
+        "label": "内科学：肾性贫血与缺铁/巨幼贫"
+      }
+    ],
+    "questionIds": [
+      "2026_005"
+    ]
+  },
+  {
+    "id": "phy_03_03",
+    "subject": "physio",
+    "chapter": 3,
+    "chapterTitle": "血液",
+    "section": "生理性止血与抗凝",
+    "title": "血小板生理特性与抗凝系统",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• 血小板特性：{{d:黏附}}（识别损伤部位，需vWF）、{{d:聚集}}（需纤维蛋白原、ADP、TXA₂）、释放、收缩、吸附。\n• 生理抗凝：\n  1. {{d:抗凝血酶}}：灭活FⅡa、FⅩa等（肝素可使其活性增强千倍）。\n  2. {{d:蛋白质C系统}}：灭活{{d:FⅤa和FⅧa}}。\n  3. {{d:组织因子途径抑制物（TFPI）}}：抑制FⅦa-TF复合物。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "看到「蛋白质C」直接对应灭活辅因子 **FⅤa 和 FⅧa**。",
+    "sourcePage": "第3章 · 书 p68（PDF p91）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_004"
+    ]
+  },
+  {
+    "id": "phy_03_04",
+    "subject": "physio",
+    "chapter": 3,
+    "chapterTitle": "血液",
+    "section": "血型与输血",
+    "title": "ABO与Rh血型特点",
+    "cardType": "concept",
+    "freqTier": "blind",
+    "body": "ABO血型依据红细胞膜上的凝集原（A/B）分型，血清中含天然{{d:IgM}}抗体（不能通过胎盘）。Rh阴性者首次接受Rh阳性血一般不立即溶血，但产生{{d:IgG}}抗体（可通过胎盘致新生儿溶血）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第3章 · 书 p76（PDF p99）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_04_01",
+    "subject": "physio",
+    "chapter": 4,
+    "chapterTitle": "血液循环",
+    "section": "心脏电生理",
+    "title": "窦房结P细胞 vs 心室肌细胞动作电位",
+    "cardType": "compare",
+    "freqTier": "high",
+    "body": "心肌分快反应细胞（心室肌、浦肯野）与慢反应自律细胞（窦房结P细胞），核心差异在{{d:0期去极化}}与{{d:4期自动去极化}}离子流。",
+    "chainSteps": [],
+    "compareTable": {
+      "headers": [
+        "对比项",
+        "心室肌细胞（快反应）",
+        "窦房结P细胞（慢反应自律）"
+      ],
+      "rows": [
+        [
+          "静息/最大复极电位",
+          "约{{v:-90 mV}}（稳定）",
+          "约{{v:-70 mV}}（不稳定）"
+        ],
+        [
+          "0期去极化离子流",
+          "{{d:I_Na}}（快Na⁺内流）",
+          "{{d:I_Ca-L}}（慢Ca²⁺内流）"
+        ],
+        [
+          "2期平台期",
+          "{{d:明显}}（I_Ca-L与I_K平衡）",
+          "无明显平台期"
+        ],
+        [
+          "4期自动去极化",
+          "无（非自律）",
+          "有（{{d:I_K衰减 + I_f + I_Ca-T}}）"
+        ],
+        [
+          "传导速度",
+          "较快（{{v:1 m/s}}）",
+          "慢（房室交界{{v:0.02 m/s}}）"
+        ]
+      ]
+    },
+    "tip": "心肌有效不应期特别长（覆盖整个收缩期及舒张早期），保证心肌不会发生{{d:强直收缩}}。",
+    "sourcePage": "第4章 · 书 p94（PDF p117）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "cv",
+        "label": "内科学：抗心律失常药与房颤"
+      }
+    ],
+    "questionIds": [
+      "2026_006",
+      "2024_006",
+      "2024_137"
+    ]
+  },
+  {
+    "id": "phy_04_02",
+    "subject": "physio",
+    "chapter": 4,
+    "chapterTitle": "血液循环",
+    "section": "心脏的泵血功能",
+    "title": "心输出量与射血分数数值",
+    "cardType": "value",
+    "freqTier": "high",
+    "body": "正常成年人安静时：\n• 心室舒张末期容积（EDV）约{{v:125 ml}}，每搏输出量（SV）约{{v:70 ml}}。\n• {{d:射血分数（EF）}} = SV / EDV，正常约{{v:55%~65%}}（心功能减退时下降）。\n• 心输出量（CO）= SV × 心率，约{{v:4.5~6.0 L/min}}。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第4章 · 书 p82（PDF p105）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "cv",
+        "label": "内科学：HFrEF（EF≤40%）心衰诊断"
+      }
+    ],
+    "questionIds": []
+  },
+  {
+    "id": "phy_04_03",
+    "subject": "physio",
+    "chapter": 4,
+    "chapterTitle": "血液循环",
+    "section": "心脏的泵血功能",
+    "title": "心肌收缩能力的影响因素",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "心肌收缩能力（等长自身调节）与前负荷无关，受以下因素增强：\n• {{d:儿茶酚胺}}（交感兴奋、β₁受体 → cAMP↑ → Ca²⁺内流↑）\n• {{d:甲状腺激素}}、高血钙、洋地黄类药物。\n• 减弱因素：缺氧、酸中毒、乙酰胆碱（主要作用于心房）、低血钙。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "题眼陷阱：**前负荷增加**是通过异长自身调节（Starling机制）增搏出量，**不改变**心肌收缩能力。",
+    "sourcePage": "第4章 · 书 p86（PDF p109）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_136",
+      "2024_006"
+    ]
+  },
+  {
+    "id": "phy_04_04",
+    "subject": "physio",
+    "chapter": 4,
+    "chapterTitle": "血液循环",
+    "section": "血管生理与微循环",
+    "title": "血压形成、脉压与微循环调节",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• 正常收缩压{{v:90~139 mmHg}}，舒张压{{v:60~89 mmHg}}，脉压{{v:30~40 mmHg}}。\n• 影响舒张压最主要因素：{{d:外周阻力}}（其次心率）；影响收缩压最主要因素：{{d:搏出量}}。\n• {{d:毛细血管前括约肌}}的舒缩主要受{{d:局部代谢产物}}调节（不主要受交感神经支配）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "中心静脉压（CVP）正常值{{v:4~12 cmH₂O}}，反映右心房和胸腔大静脉压力。",
+    "sourcePage": "第4章 · 书 p110（PDF p133）",
+    "crossLinks": [
+      {
+        "subject": "surgery",
+        "axis": "kidney",
+        "label": "外科学：休克微循环与CVP补液评估"
+      }
+    ],
+    "questionIds": [
+      "2026_008",
+      "2024_005"
+    ]
+  },
+  {
+    "id": "phy_04_05",
+    "subject": "physio",
+    "chapter": 4,
+    "chapterTitle": "血液循环",
+    "section": "心血管活动的调节",
+    "title": "颈动脉窦-主动脉弓减压反射",
+    "cardType": "chain",
+    "freqTier": "high",
+    "body": "减压反射是典型的{{d:负反馈}}调节，平时维持动脉血压相对稳定。",
+    "chainSteps": [
+      "动脉血压{{d:升高}}（有效范围{{v:60~180 mmHg}}）",
+      "颈动脉窦 / 主动脉弓{{d:压力感受器}}兴奋",
+      "窦神经 / 主动脉神经传入冲动{{d:增多}}",
+      "延髓心迷走中枢{{d:兴奋}}，心交感及缩血管中枢{{d:抑制}}",
+      "心率{{d:减慢}}、外周阻力{{d:降低}} → 动脉血压回降"
+    ],
+    "compareTable": null,
+    "tip": "心迷走神经（乙酰胆碱→M₂受体）主要引起心率减慢、传导减慢、{{d:心房肌}}收缩力减弱，对{{d:心室肌}}收缩力影响不明显。",
+    "sourcePage": "第4章 · 书 p122（PDF p145）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_05_01",
+    "subject": "physio",
+    "chapter": 5,
+    "chapterTitle": "呼吸",
+    "section": "肺通气",
+    "title": "肺表面活性物质与肺容积指标",
+    "cardType": "value",
+    "freqTier": "high",
+    "body": "• {{d:肺表面活性物质}}（{{d:肺泡Ⅱ型细胞}}分泌，主要成分DPPC）：降低肺泡表面张力 → 增大肺顺应性、防止肺泡萎陷。\n• 潮气量（TV）约{{v:500 ml}}；功能余气量（FRC）约{{v:2500 ml}}；无效腔约{{v:150 ml}}。\n• 阻塞性肺病（COPD/哮喘）：{{d:FEV₁/FVC降低}}，余气量{{d:增加}}；限制性肺病：FEV₁/FVC{{d:基本不变}}，余气量{{d:减小}}。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第5章 · 书 p144（PDF p167）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "resp",
+        "label": "内科学：COPD肺功能诊断标准"
+      }
+    ],
+    "questionIds": [
+      "2024_116",
+      "2024_117"
+    ]
+  },
+  {
+    "id": "phy_05_02",
+    "subject": "physio",
+    "chapter": 5,
+    "chapterTitle": "呼吸",
+    "section": "肺换气与气体运输",
+    "title": "通气/血流比值（V_A/Q）与氧解离曲线",
+    "cardType": "value",
+    "freqTier": "high",
+    "body": "正常成年人安静时 {{d:V_A/Q}} 约为{{v:0.84}}。\n• V_A/Q {{d:增大}}：肺泡无效腔增大（如肺栓塞）。\n• V_A/Q {{d:减小}}：功能性动-静脉短路（如肺不张、COPD）。\n• {{d:氧解离曲线右移}}（释放O₂增多，P₅₀升高）：{{d:PCO₂↑}}、{{d:H⁺↑(pH↓)}}、{{d:温度↑}}、{{d:2,3-DPG↑}}（波尔效应）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "CO中毒时血红蛋白与CO结合形成HbCO，使氧解离曲线{{d:左移}}（不易释放O₂），且氧含量显著下降。",
+    "sourcePage": "第5章 · 书 p153（PDF p176）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "resp",
+        "label": "内科学：呼吸衰竭机制"
+      }
+    ],
+    "questionIds": [
+      "2026_137",
+      "2024_007"
+    ]
+  },
+  {
+    "id": "phy_05_03",
+    "subject": "physio",
+    "chapter": 5,
+    "chapterTitle": "呼吸",
+    "section": "呼吸运动的调节",
+    "title": "CO₂、H⁺和低O₂对呼吸的调节",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:CO₂}}：维持正常呼吸最主要的生理刺激，主要通过{{d:中枢化学感受器}}（感受脑脊液H⁺）发挥作用（反应慢但强）。\n• {{d:低O₂}}：仅作用于{{d:外周化学感受器}}（颈动脉体/主动脉体），直接抑制呼吸中枢。\n• 肺牵张反射（黑-伯反射）：肺扩张反射使{{d:吸气转为呼气}}。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "缺铁性贫血时血红蛋白总数减少导致氧含量下降，但若无通气障碍，PaO₂通常正常（注意题目问的是氧饱和度还是氧含量）。",
+    "sourcePage": "第5章 · 书 p158（PDF p181）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_06_01",
+    "subject": "physio",
+    "chapter": 6,
+    "chapterTitle": "消化和吸收",
+    "section": "胃内消化",
+    "title": "胃液成分及胃排空的调控",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:壁细胞}}分泌{{d:盐酸}}和{{d:内因子}}（促进VitB₁₂吸收）；{{d:主细胞}}分泌胃蛋白酶原；黏液细胞分泌黏液和HCO₃⁻。\n• 促胃液素（G细胞）：促进胃酸分泌、刺激胃窦收缩但增强幽门括约肌张力（整体可延缓胃排空）。\n• 肠-胃反射、促胰液素、缩胆囊素（CCK）均{{d:抑制}}胃排空。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第6章 · 书 p171（PDF p194）",
+    "crossLinks": [
+      {
+        "subject": "patho",
+        "axis": "gi",
+        "label": "病理/内科：消化性溃疡与慢性胃炎"
+      }
+    ],
+    "questionIds": [
+      "2026_015",
+      "2026_138",
+      "2024_008"
+    ]
+  },
+  {
+    "id": "phy_06_02",
+    "subject": "physio",
+    "chapter": 6,
+    "chapterTitle": "消化和吸收",
+    "section": "小肠内消化",
+    "title": "三大胃肠激素（促胃液素/促胰液素/CCK）",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:促胰液素}}（S细胞，盐酸刺激最强）：主要促进胰腺导管细胞分泌大量{{d:水和HCO₃⁻}}。\n• {{d:缩胆囊素（CCK）}}（I细胞，蛋白质分解产物/脂肪刺激）：促进胰腺腺泡分泌大量{{d:胰酶}}，并使{{d:胆囊收缩}}、Oddi括约肌舒张。\n• 促进胰液分泌的体液因素包括：促胰液素、CCK、{{d:促胃液素}}（小肠内盐酸刺激促胰液素释放）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第6章 · 书 p168（PDF p191）",
+    "crossLinks": [
+      {
+        "subject": "surgery",
+        "axis": "gi",
+        "label": "外科学：急性胰腺炎与胆石症"
+      }
+    ],
+    "questionIds": [
+      "2026_015",
+      "2026_138",
+      "2024_008"
+    ]
+  },
+  {
+    "id": "phy_06_03",
+    "subject": "physio",
+    "chapter": 6,
+    "chapterTitle": "消化和吸收",
+    "section": "吸收",
+    "title": "铁、钙与三大营养物质吸收部位",
+    "cardType": "concept",
+    "freqTier": "mid",
+    "body": "大部分营养物质在{{d:十二指肠和空肠}}吸收；{{d:胆盐}}和{{d:维生素B₁₂}}特异性在{{d:回肠}}吸收。\n• 铁以{{d:Fe²⁺}}形式在十二指肠/空肠上段吸收（VitC促进还原吸收）。\n• 糖、蛋白质、脂肪消化产物主要经小肠绒毛吸收。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第6章 · 书 p182（PDF p205）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_07_01",
+    "subject": "physio",
+    "chapter": 7,
+    "chapterTitle": "能量代谢与体温",
+    "section": "能量代谢",
+    "title": "呼吸商、氧热价与基础代谢率（BMR）",
+    "cardType": "value",
+    "freqTier": "mid",
+    "body": "• 呼吸商（RQ）：糖={{v:1.0}}、脂肪≈{{v:0.71}}、蛋白质≈{{v:0.80}}、混合饮食≈{{v:0.85}}。\n• {{d:氧热价}}：糖（最高，约{{v:21.0 kJ/L}}）> 脂肪 > 蛋白质。\n• 食物特殊动力效应：{{d:蛋白质}}最强（约{{v:30%}}）。\n• BMR正常范围：与同性别同年龄均值之差在{{v:±15%}}以内。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第7章 · 书 p198（PDF p221）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_009"
+    ]
+  },
+  {
+    "id": "phy_07_02",
+    "subject": "physio",
+    "chapter": 7,
+    "chapterTitle": "能量代谢与体温",
+    "section": "体温及其调节",
+    "title": "体温正常值、散热方式与调定点",
+    "cardType": "value",
+    "freqTier": "mid",
+    "body": "• 正常体温：口腔{{v:36.3~37.2℃}}，直肠{{v:36.5~37.7℃}}（最高），腋窝{{v:36.0~37.0℃}}。\n• 当环境温度{{d:≥皮肤温度}}时，唯一有效的散热方式是{{d:蒸发}}（发汗）。\n• 体温调节基本中枢位于{{d:下丘脑视前区-前部（PO/AH）}}（含调定点）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第7章 · 书 p207（PDF p230）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_08_01",
+    "subject": "physio",
+    "chapter": 8,
+    "chapterTitle": "尿的生成和排出",
+    "section": "肾小球滤过",
+    "title": "肾小球滤过率（GFR）与有效滤过压",
+    "cardType": "value",
+    "freqTier": "high",
+    "body": "正常成年人双肾GFR约{{v:125 ml/min}}，滤过分数约{{v:19%}}。\n• 有效滤过压 = {{d:肾小球毛细血管血压}} −（{{d:血浆胶体渗透压}} + {{d:肾小囊内压}}）。\n• 输尿管结石梗阻 → {{d:肾小囊内压升高}} → 尿量减少；大量失血 → 血压下降、滤过面积减少 → 尿量减少。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第8章 · 书 p218（PDF p241）",
+    "crossLinks": [
+      {
+        "subject": "surgery",
+        "axis": "kidney",
+        "label": "外科学：尿路结石梗阻与失血性休克"
+      }
+    ],
+    "questionIds": [
+      "2024_118",
+      "2024_119"
+    ]
+  },
+  {
+    "id": "phy_08_02",
+    "subject": "physio",
+    "chapter": 8,
+    "chapterTitle": "尿的生成和排出",
+    "section": "肾小管和集合管转运",
+    "title": "近端小管 vs 髓袢 vs 远端小管重吸收",
+    "cardType": "compare",
+    "freqTier": "high",
+    "body": "肾小管不同节段对水、Na⁺、葡萄糖的通透性和重吸收调控各不相同。",
+    "chainSteps": [],
+    "compareTable": {
+      "headers": [
+        "节段",
+        "重吸收特征",
+        "关键激素/机制"
+      ],
+      "rows": [
+        [
+          "近端小管",
+          "重吸收{{v:65%~70%}}水与Na⁺；{{d:100%}}葡萄糖/氨基酸",
+          "等渗重吸收；球-管平衡"
+        ],
+        [
+          "髓袢降支细段",
+          "仅通透{{d:水}}，不通透NaCl",
+          "尿液逐渐浓缩"
+        ],
+        [
+          "髓袢升支粗段",
+          "主动重吸收{{d:Na⁺-K⁺-2Cl⁻}}，不通透{{d:水}}",
+          "外髓高渗形成（呋塞米靶点）"
+        ],
+        [
+          "远端小管/集合管",
+          "精细调节水、Na⁺、K⁺、H⁺",
+          "{{d:ADH}}（水通道AQP2）、{{d:醛固酮}}（保Na⁺排K⁺）"
+        ]
+      ]
+    },
+    "tip": "肾糖阈正常约{{v:8.9~10.0 mmol/L}}（160~180 mg/dl），超过时出现糖尿及{{d:渗透性利尿}}。",
+    "sourcePage": "第8章 · 书 p213（PDF p236）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "kidney",
+        "label": "内科学：利尿剂作用部位与肾小管酸中毒"
+      }
+    ],
+    "questionIds": [
+      "2024_010"
+    ]
+  },
+  {
+    "id": "phy_08_03",
+    "subject": "physio",
+    "chapter": 8,
+    "chapterTitle": "尿的生成和排出",
+    "section": "尿生成的调节",
+    "title": "抗利尿激素（ADH）与RAAS系统",
+    "cardType": "chain",
+    "freqTier": "high",
+    "body": "使尿量增加的因素包括：{{d:ADH分泌减少}}（如大量饮清水致水利尿）、{{d:肾髓质渗透压下降}}、渗透性利尿。",
+    "chainSteps": [
+      "血浆晶体渗透压{{d:升高}}（最强刺激）或循环血量明显下降",
+      "下丘脑渗透压感受器兴奋 → {{d:神经垂体}}释放{{d:ADH}}",
+      "远曲小管/集合管对水的通透性{{d:增大}}",
+      "水重吸收增多 → 尿液{{d:浓缩}}、尿量{{d:减少}}"
+    ],
+    "compareTable": null,
+    "tip": "剧烈疼痛、应激、激活RAAS均使尿量{{d:减少}}（注意不要和利尿因素混淆）。",
+    "sourcePage": "第8章 · 书 p230（PDF p253）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "kidney",
+        "label": "内科学：高血压RAAS与心衰水钠潴留"
+      }
+    ],
+    "questionIds": [
+      "2026_012",
+      "2026_140",
+      "2024_118",
+      "2024_119"
+    ]
+  },
+  {
+    "id": "phy_09_01",
+    "subject": "physio",
+    "chapter": 9,
+    "chapterTitle": "感觉器官的功能",
+    "section": "视觉器官",
+    "title": "视杆细胞 vs 视锥细胞特征",
+    "cardType": "compare",
+    "freqTier": "mid",
+    "body": "视网膜感光系统分为昼光觉（视锥）与暗光觉（视杆）两套系统。",
+    "chainSteps": [],
+    "compareTable": {
+      "headers": [
+        "对比项",
+        "视杆细胞",
+        "视锥细胞"
+      ],
+      "rows": [
+        [
+          "分布部位",
+          "视网膜{{d:周边部}}",
+          "集中于{{d:中央凹}}"
+        ],
+        [
+          "感光色素",
+          "{{d:视紫红质}}（缺VitA致夜盲）",
+          "视紫蓝质等3种（色觉）"
+        ],
+        [
+          "光敏度 / 分辨力",
+          "光敏度{{d:高}} / 分辨力低",
+          "光敏度低 / 分辨力{{d:高}}"
+        ],
+        [
+          "主要功能",
+          "{{d:暗视觉}}（无色觉）",
+          "{{d:明视觉}}与色觉"
+        ]
+      ]
+    },
+    "tip": "",
+    "sourcePage": "第9章 · 书 p257（PDF p280）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_013"
+    ]
+  },
+  {
+    "id": "phy_09_02",
+    "subject": "physio",
+    "chapter": 9,
+    "chapterTitle": "感觉器官的功能",
+    "section": "听觉与前庭器官",
+    "title": "耳蜗微音器电位 vs 前庭平衡觉",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• 听觉相关：声音经基底膜行波振动，产生{{d:耳蜗微音器电位}}（无潜伏期、无不应期、不适应）。\n• 平衡感觉相关：{{d:半规管}}（感受旋转角加速度）、{{d:椭圆囊与球囊}}（感受直线加速度和头部空间位置）、{{d:毛细胞电位}}、前庭姿势反射。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "高频真题陷阱：**耳蜗微音器电位**属于听觉现象，**不属于**前庭平衡感觉。",
+    "sourcePage": "第9章 · 书 p272（PDF p295）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_139"
+    ]
+  },
+  {
+    "id": "phy_10_01",
+    "subject": "physio",
+    "chapter": 10,
+    "chapterTitle": "神经系统的功能",
+    "section": "突触传递",
+    "title": "EPSP vs IPSP 离子机制",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:兴奋性突触后电位（EPSP）}}：主要是{{d:Na⁺内流}}（伴少量K⁺外流）引起突触后膜去极化。\n• {{d:抑制性突触后电位（IPSP）}}：主要是{{d:Cl⁻内流}}（或K⁺外流）引起突触后膜超极化。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第10章 · 书 p289（PDF p312）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_011"
+    ]
+  },
+  {
+    "id": "phy_10_02",
+    "subject": "physio",
+    "chapter": 10,
+    "chapterTitle": "神经系统的功能",
+    "section": "自主神经系统",
+    "title": "自主神经主要受体与效应",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:N受体}}：N₁在神经节，N₂在{{d:骨骼肌终板膜}}（兴奋引起骨骼肌收缩）。\n• {{d:M受体}}：心率↓、支气管收缩、胃肠平滑肌收缩、腺体分泌↑、瞳孔缩小。\n• {{d:α受体}}：血管收缩、瞳孔散大、{{d:有孕子宫平滑肌收缩}}。\n• {{d:β₁受体}}：心脏正性变力/变时/变传导；{{d:β₂受体}}：支气管舒张、骨骼肌血管舒张、无孕子宫舒张。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "常考细节：α受体兴奋可引起**有孕子宫**平滑肌收缩；骨骼肌收缩通过**N₂受体**介导。",
+    "sourcePage": "第10章 · 书 p321（PDF p344）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_10_03",
+    "subject": "physio",
+    "chapter": 10,
+    "chapterTitle": "神经系统的功能",
+    "section": "神经系统对姿势的调节",
+    "title": "牵张反射与脊休克",
+    "cardType": "concept",
+    "freqTier": "mid",
+    "body": "• 牵张反射感受器：{{d:肌梭}}（感受长度变化）；腱器官感受张力变化（反牵张反射）。\n• 腱反射：单突触、位相性；肌紧张：多突触、持续性（维持姿势的基础）。\n• {{d:脊休克}}：断面以下反射暂时消失，原因是失去了{{d:高位中枢的易化作用}}。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第10章 · 书 p309（PDF p332）",
+    "crossLinks": [],
+    "questionIds": [
+      "2024_012"
+    ]
+  },
+  {
+    "id": "phy_10_04",
+    "subject": "physio",
+    "chapter": 10,
+    "chapterTitle": "神经系统的功能",
+    "section": "觉醒与睡眠",
+    "title": "慢波睡眠 vs 快波睡眠（REM）",
+    "cardType": "concept",
+    "freqTier": "blind",
+    "body": "• {{d:慢波睡眠（NREM）}}：脑电图呈高幅慢波，{{d:生长激素}}分泌增多，利于体力恢复。\n• {{d:快波睡眠（REM）}}：脑电图呈低幅快波（类似清醒），眼球快速运动、做梦、肌张力极低，利于精力/记忆恢复。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第10章 · 书 p329（PDF p352）",
+    "crossLinks": [],
+    "questionIds": []
+  },
+  {
+    "id": "phy_11_01",
+    "subject": "physio",
+    "chapter": 11,
+    "chapterTitle": "内分泌",
+    "section": "激素作用机制",
+    "title": "膜受体 vs 核受体激素分类",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "• {{d:核受体（胞内受体）}}：脂溶性激素，包括{{d:甲状腺激素（T₃/T₄）}}和{{d:类固醇激素}}（糖皮质/盐皮质/性激素、1,25-(OH)₂-D₃）。\n• {{d:膜受体}}：水溶性激素（肽类/蛋白质激素如GH、PTH、胰岛素，以及{{d:肾上腺素/去甲肾上腺素}}）。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "特例记忆：**甲状腺激素**虽是胺类，但与**核受体**结合；**儿茶酚胺**也是胺类，但与**膜受体**结合。",
+    "sourcePage": "第11章 · 书 p340（PDF p363）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_116",
+      "2026_117",
+      "2024_139",
+      "2024_141"
+    ]
+  },
+  {
+    "id": "phy_11_02",
+    "subject": "physio",
+    "chapter": 11,
+    "chapterTitle": "内分泌",
+    "section": "腺垂体激素",
+    "title": "生长激素（GH）与催乳素（PRL）",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "生长激素（GH）与催乳素（PRL）结构同源，{{d:作用存在交叉重叠}}（GH也有微弱催乳作用）。GH在儿童期缺乏致{{d:侏儒症}}（智力正常，区别于呆小症）；过多致巨人症/肢端肥大症。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第11章 · 书 p349（PDF p372）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_116",
+      "2026_117",
+      "2024_139"
+    ]
+  },
+  {
+    "id": "phy_11_03",
+    "subject": "physio",
+    "chapter": 11,
+    "chapterTitle": "内分泌",
+    "section": "甲状腺与肾上腺",
+    "title": "糖皮质激素对血细胞的影响",
+    "cardType": "concept",
+    "freqTier": "high",
+    "body": "糖皮质激素（皮质醇）使外周血：\n• {{d:红细胞 ↑}}、{{d:血小板 ↑}}、{{d:中性粒细胞 ↑}}\n• {{d:嗜酸性粒细胞 ↓}}、{{d:淋巴细胞 ↓}}\n记忆口诀：「{{d:红板中升，酸淋降}}」。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第11章 · 书 p369（PDF p392）",
+    "crossLinks": [
+      {
+        "subject": "intmed",
+        "axis": "general",
+        "label": "内科学：库欣综合征与激素临床应用"
+      }
+    ],
+    "questionIds": [
+      "2026_141"
+    ]
+  },
+  {
+    "id": "phy_11_04",
+    "subject": "physio",
+    "chapter": 11,
+    "chapterTitle": "内分泌",
+    "section": "胰岛素与血糖调节",
+    "title": "主要激素对血糖与代谢的作用对比",
+    "cardType": "compare",
+    "freqTier": "high",
+    "body": "血糖稳态由唯一降糖激素（胰岛素）与多种升糖激素协同调控。",
+    "chainSteps": [],
+    "compareTable": {
+      "headers": [
+        "激素",
+        "血糖变化",
+        "主要代谢作用",
+        "分泌调节核心"
+      ],
+      "rows": [
+        [
+          "胰岛素",
+          "{{d:降低}}（唯一）",
+          "促糖原/脂肪/蛋白合成，抑分解",
+          "血糖↑（最主要）、迷走神经"
+        ],
+        [
+          "胰高血糖素",
+          "{{d:升高}}",
+          "促肝糖原分解与糖异生",
+          "血糖↓、氨基酸、交感神经"
+        ],
+        [
+          "糖皮质激素",
+          "{{d:升高}}",
+          "促糖异生，抑外周利用葡萄糖",
+          "ACTH（应急/昼夜节律）"
+        ],
+        [
+          "甲状腺激素",
+          "升高倾向",
+          "小剂量促蛋白合成，大剂量促分解",
+          "TSH（下丘脑-垂体-甲状腺轴）"
+        ],
+        [
+          "肾上腺素",
+          "{{d:升高}}",
+          "急剧促肝/肌糖原分解",
+          "应激、交感神经兴奋"
+        ]
+      ]
+    },
+    "tip": "",
+    "sourcePage": "第11章 · 书 p339（PDF p362）",
+    "crossLinks": [
+      {
+        "subject": "biochem",
+        "axis": "general",
+        "label": "生物化学：糖异生与血糖来源"
+      }
+    ],
+    "questionIds": [
+      "2026_001",
+      "2024_015"
+    ]
+  },
+  {
+    "id": "phy_12_01",
+    "subject": "physio",
+    "chapter": 12,
+    "chapterTitle": "生殖",
+    "section": "女性生殖",
+    "title": "月经周期与排卵前后LH峰",
+    "cardType": "chain",
+    "freqTier": "mid",
+    "body": "排卵前约{{v:24~36小时}}出现的{{d:LH峰}}是诱发排卵的关键信号（由高水平雌激素对下丘脑/垂体的{{d:正反馈}}引起）。",
+    "chainSteps": [
+      "卵泡发育成熟，分泌大量{{d:雌激素}}（持续≥36~48h高水平）",
+      "触发对下丘脑-腺垂体的{{d:正反馈}}效应",
+      "引发{{d:LH峰}}（伴FSH小峰）",
+      "成熟卵泡破裂 → {{d:排卵}}，随后形成黄体分泌孕激素与雌激素"
+    ],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第12章 · 书 p386（PDF p409）",
+    "crossLinks": [],
+    "questionIds": [
+      "2026_016",
+      "2024_016"
+    ]
+  },
+  {
+    "id": "phy_13_01",
+    "subject": "physio",
+    "chapter": 13,
+    "chapterTitle": "生长发育和衰老",
+    "section": "生长发育和衰老",
+    "title": "衰老的基本特征与端粒学说",
+    "cardType": "concept",
+    "freqTier": "blind",
+    "body": "衰老具有{{d:普遍性、渐进性、内在性、危害性}}特征。细胞每分裂一次{{d:端粒}}逐渐缩短（复制性衰老），器官储备功能逐渐下降。",
+    "chainSteps": [],
+    "compareTable": null,
+    "tip": "",
+    "sourcePage": "第13章 · 书 p405（PDF p428）",
+    "crossLinks": [],
+    "questionIds": []
+  }
+]

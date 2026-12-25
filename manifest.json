@@ -1,0 +1,9 @@
+{
+  "name": "西医综合 306 · 随身背",
+  "short_name": "306随身背",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#1d4ed8",
+  "icons": []
+}

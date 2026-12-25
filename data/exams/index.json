@@ -1,0 +1,34 @@
+[
+  {
+    "year": 2026,
+    "title": "2026年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2026.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 52,
+      "surgery": 37,
+      "humanities": 6
+    },
+    "missing_ans": 0,
+    "missing_opts": 0
+  },
+  {
+    "year": 2024,
+    "title": "2024年西医综合（306）真题",
+    "total": 165,
+    "file": "data/exams/2024.json",
+    "subjects": {
+      "physio": 26,
+      "biochem": 22,
+      "patho": 22,
+      "intmed": 51,
+      "surgery": 37,
+      "humanities": 7
+    },
+    "missing_ans": 0,
+    "missing_opts": 0
+  }
+]

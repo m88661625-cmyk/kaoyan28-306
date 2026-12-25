@@ -1,0 +1,355 @@
+[
+  {
+    "id": "drill_phy_01",
+    "year": 2026,
+    "num": 1,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 1,
+    "stem": "【大纲训练】人体内环境是指",
+    "options": {
+      "A": "细胞内液",
+      "B": "细胞外液",
+      "C": "血液",
+      "D": "消化液"
+    },
+    "answer": "B",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_01_01"
+    ],
+    "sourcePage": "第1章 · 书 p7（PDF p30）",
+    "explanation": "内环境即细胞直接生存的液体环境——细胞外液（约占体重20%），包括血浆和组织液等。"
+  },
+  {
+    "id": "drill_phy_02",
+    "year": 2026,
+    "num": 2,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 1,
+    "stem": "【大纲训练】下列生理过程中，属于正反馈调节的是",
+    "options": {
+      "A": "动脉血压的减压反射",
+      "B": "体温的恒定调节",
+      "C": "排尿反射",
+      "D": "甲状腺激素分泌的反馈调节"
+    },
+    "answer": "C",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_01_03"
+    ],
+    "sourcePage": "第1章 · 书 p11（PDF p34）",
+    "explanation": "排尿、分娩、血液凝固、动作电位Na⁺内流属于典型的正反馈；其余三项均为负反馈。"
+  },
+  {
+    "id": "drill_phy_03",
+    "year": 2026,
+    "num": 3,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 2,
+    "stem": "【大纲训练】Na⁺-K⁺泵每分解1分子ATP，可将",
+    "options": {
+      "A": "2个Na⁺泵出，3个K⁺泵入",
+      "B": "3个Na⁺泵出，2个K⁺泵入",
+      "C": "3个Na⁺泵入，2个K⁺泵出",
+      "D": "2个Na⁺泵入，3个K⁺泵出"
+    },
+    "answer": "B",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_02_01"
+    ],
+    "sourcePage": "第2章 · 书 p18（PDF p41）",
+    "explanation": "钠泵逆浓度差每消耗1分子ATP泵出3个Na⁺、泵入2个K⁺，维持膜内外离子梯度并具生电作用。"
+  },
+  {
+    "id": "drill_phy_04",
+    "year": 2026,
+    "num": 4,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 2,
+    "stem": "【大纲训练】下列关于局部电位的叙述，错误的是",
+    "options": {
+      "A": "呈等级性变化",
+      "B": "可进行时间性总和",
+      "C": "可进行空间性总和",
+      "D": "具有「全或无」特性"
+    },
+    "answer": "D",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_02_04"
+    ],
+    "sourcePage": "第2章 · 书 p28（PDF p51）",
+    "explanation": "「全或无」是动作电位的特性；局部电位无「全或无」、呈衰减性电紧张扩布、可总和。"
+  },
+  {
+    "id": "drill_phy_05",
+    "year": 2026,
+    "num": 5,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 3,
+    "stem": "【大纲训练】维持血浆胶体渗透压最主要的成分是",
+    "options": {
+      "A": "NaCl",
+      "B": "球蛋白",
+      "C": "白蛋白",
+      "D": "纤维蛋白原"
+    },
+    "answer": "C",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_03_01"
+    ],
+    "sourcePage": "第3章 · 书 p54（PDF p77）",
+    "explanation": "白蛋白分子量较小、数量多，占血浆胶体渗透压的绝大部分，负责维持血管内外水平衡。"
+  },
+  {
+    "id": "drill_phy_06",
+    "year": 2026,
+    "num": 6,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 4,
+    "stem": "【大纲训练】心室肌细胞动作电位2期平台期的主要离子机制是",
+    "options": {
+      "A": "Na⁺内流与K⁺外流平衡",
+      "B": "Ca²⁺内流与K⁺外流平衡",
+      "C": "Cl⁻内流与K⁺外流平衡",
+      "D": "单纯Ca²⁺内流"
+    },
+    "answer": "B",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_04_01"
+    ],
+    "sourcePage": "第4章 · 书 p91（PDF p114）",
+    "explanation": "心室肌2期平台期主要由缓慢持久的L型Ca²⁺内流与外向K⁺电流（I_K等）平衡形成。"
+  },
+  {
+    "id": "drill_phy_07",
+    "year": 2026,
+    "num": 7,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 4,
+    "stem": "【大纲训练】正常成年人安静时的射血分数约为",
+    "options": {
+      "A": "25%~35%",
+      "B": "40%~45%",
+      "C": "55%~65%",
+      "D": "75%~85%"
+    },
+    "answer": "C",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_04_02"
+    ],
+    "sourcePage": "第4章 · 书 p82（PDF p105）",
+    "explanation": "射血分数 = 每搏输出量 / 心室舒张末期容积，正常值约为55%~65%。"
+  },
+  {
+    "id": "drill_phy_08",
+    "year": 2026,
+    "num": 8,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 5,
+    "stem": "【大纲训练】分泌肺表面活性物质的细胞是",
+    "options": {
+      "A": "肺泡Ⅰ型细胞",
+      "B": "肺泡Ⅱ型细胞",
+      "C": "杯状细胞",
+      "D": "Clara细胞"
+    },
+    "answer": "B",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_05_01"
+    ],
+    "sourcePage": "第5章 · 书 p141（PDF p164）",
+    "explanation": "肺泡Ⅱ型细胞合成并分泌表面活性物质（主要成分为DPPC），可降低肺泡表面张力。"
+  },
+  {
+    "id": "drill_phy_09",
+    "year": 2026,
+    "num": 9,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 6,
+    "stem": "【大纲训练】胆盐和维生素B₁₂的主要吸收部位是",
+    "options": {
+      "A": "胃",
+      "B": "十二指肠",
+      "C": "空肠",
+      "D": "回肠"
+    },
+    "answer": "D",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_06_03"
+    ],
+    "sourcePage": "第6章 · 书 p188（PDF p211）",
+    "explanation": "胆盐（肠肝循环）及维生素B₁₂特异性在回肠末端被主动吸收。"
+  },
+  {
+    "id": "drill_phy_10",
+    "year": 2026,
+    "num": 10,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 7,
+    "stem": "【大纲训练】当环境温度高于皮肤温度时，机体唯一有效的散热方式是",
+    "options": {
+      "A": "辐射",
+      "B": "传导",
+      "C": "对流",
+      "D": "蒸发"
+    },
+    "answer": "D",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_07_02"
+    ],
+    "sourcePage": "第7章 · 书 p207（PDF p230）",
+    "explanation": "环境温度≥皮肤温度时，辐射、传导、对流不再散热甚至吸热，仅蒸发（发汗）有效。"
+  },
+  {
+    "id": "drill_phy_11",
+    "year": 2026,
+    "num": 11,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 8,
+    "stem": "【大纲训练】抗利尿激素（ADH）主要作用的部位是",
+    "options": {
+      "A": "近端小管",
+      "B": "髓袢降支",
+      "C": "髓袢升支粗段",
+      "D": "远端小管和集合管"
+    },
+    "answer": "D",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_08_02",
+      "phy_08_03"
+    ],
+    "sourcePage": "第8章 · 书 p222（PDF p245）",
+    "explanation": "ADH与远端小管和集合管主细胞基底侧膜V₂受体结合，增加AQP2表达，促进水的重吸收。"
+  },
+  {
+    "id": "drill_phy_12",
+    "year": 2026,
+    "num": 12,
+    "type": "A",
+    "subject": "physio",
+    "chapter": 10,
+    "stem": "【大纲训练】抑制性突触后电位（IPSP）产生的主要离子机制是",
+    "options": {
+      "A": "Na⁺内流",
+      "B": "Ca²⁺内流",
+      "C": "Cl⁻内流",
+      "D": "K⁺内流"
+    },
+    "answer": "C",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_10_01"
+    ],
+    "sourcePage": "第10章 · 书 p289（PDF p312）",
+    "explanation": "IPSP主要由Cl⁻内流引起突触后膜超极化，降低突触后神经元的兴奋性。"
+  },
+  {
+    "id": "drill_phy_13",
+    "year": 2026,
+    "num": 13,
+    "type": "X",
+    "subject": "physio",
+    "chapter": 5,
+    "stem": "【大纲训练·X型】能使氧解离曲线右移的因素有",
+    "options": {
+      "A": "PCO₂升高",
+      "B": "pH降低（H⁺升高）",
+      "C": "温度升高",
+      "D": "红细胞内2,3-DPG增加"
+    },
+    "answer": "ABCD",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_05_02"
+    ],
+    "sourcePage": "第5章 · 书 p154（PDF p177）",
+    "explanation": "PCO₂↑、H⁺↑(pH↓)、温度↑、2,3-DPG↑均使Hb对O₂亲和力下降，氧解离曲线右移。"
+  },
+  {
+    "id": "drill_phy_14",
+    "year": 2026,
+    "num": 14,
+    "type": "X",
+    "subject": "physio",
+    "chapter": 11,
+    "stem": "【大纲训练·X型】下列属于核受体（胞内受体）激素的有",
+    "options": {
+      "A": "甲状腺激素",
+      "B": "糖皮质激素",
+      "C": "雌激素",
+      "D": "胰岛素"
+    },
+    "answer": "ABC",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_11_01"
+    ],
+    "sourcePage": "第11章 · 书 p341（PDF p364）",
+    "explanation": "甲状腺激素与类固醇激素（糖皮质、盐皮质、性激素等）结合胞内/核受体；胰岛素结合膜酪氨酸激酶受体。"
+  },
+  {
+    "id": "drill_phy_15",
+    "year": 2026,
+    "num": 15,
+    "type": "X",
+    "subject": "physio",
+    "chapter": 1,
+    "stem": "【大纲训练·X型】下列属于正反馈特点或实例的有",
+    "options": {
+      "A": "维持内环境稳态的主要机制",
+      "B": "具有放大原有过程的作用",
+      "C": "分娩过程",
+      "D": "血液凝固过程"
+    },
+    "answer": "BCD",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_01_03"
+    ],
+    "sourcePage": "第1章 · 书 p11（PDF p34）",
+    "explanation": "维持稳态的主要机制是负反馈（A错）；正反馈放大并加速完成生理过程，如分娩、凝血、排尿。"
+  },
+  {
+    "id": "drill_phy_16",
+    "year": 2026,
+    "num": 16,
+    "type": "X",
+    "subject": "physio",
+    "chapter": 8,
+    "stem": "【大纲训练·X型】可导致肾小球有效滤过压下降的因素有",
+    "options": {
+      "A": "肾小球毛细血管血压降低",
+      "B": "血浆胶体渗透压升高",
+      "C": "肾小囊内压升高",
+      "D": "入球小动脉舒张"
+    },
+    "answer": "ABC",
+    "source": "textbook_drill",
+    "cardIds": [
+      "phy_08_01"
+    ],
+    "sourcePage": "第8章 · 书 p218（PDF p241）",
+    "explanation": "有效滤过压 = 肾小球毛细血管血压 - (血浆胶体渗透压 + 肾小囊内压)；入球小动脉舒张反而使滤过压升高。"
+  }
+]
