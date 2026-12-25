@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
-<title>西医综合 306 · 随身背（全科讲义版 v0.2）</title>
+<title>西医综合 306 · 随身背（v0.3 教材锚定精讲版）</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1d4ed8">
 <style>
@@ -32,12 +32,12 @@
   button, input, select, textarea { font: inherit; color: inherit; }
   .hidden { display: none !important; }
 
-  .topbar { position: sticky; top: 0; z-index: 40; background: var(--surface); border-bottom: 1px solid var(--border); padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .topbar { position: sticky; top: 0; z-index: 40; background: var(--surface); border-bottom: 1px solid var(--border); padding: 9px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
   .brand { display: flex; align-items: center; gap: 8px; }
-  .brand-title { font-weight: 800; font-size: 16px; }
+  .brand-title { font-weight: 800; font-size: 15.5px; }
   .brand-badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--teal-bg); color: var(--teal); font-weight: 600; }
-  .nav-tabs { display: flex; gap: 4px; background: var(--surface-2); padding: 3px; border-radius: 10px; }
-  .nav-tab { border: none; background: transparent; padding: 6px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; color: var(--muted); }
+  .nav-tabs { display: flex; gap: 3px; background: var(--surface-2); padding: 3px; border-radius: 10px; flex-wrap: wrap; }
+  .nav-tab { border: none; background: transparent; padding: 6px 12px; border-radius: 8px; cursor: pointer; font-weight: 600; color: var(--muted); font-size: 13px; }
   .nav-tab.active { background: var(--surface); color: var(--primary); box-shadow: 0 1px 4px rgba(0,0,0,.08); }
   .top-actions { display: flex; align-items: center; gap: 6px; }
 
@@ -46,21 +46,19 @@
   .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
   .btn-teal { background: var(--teal); color: #fff; border-color: var(--teal); }
   .btn-warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); }
-  .btn-ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
   .btn-bad { background: var(--bad-bg); color: var(--bad); border-color: var(--bad); }
   .btn-sm { padding: 4px 8px; font-size: 12px; }
 
-  .wrap { max-width: 1320px; margin: 0 auto; padding: 14px 16px 86px; }
-  .plan-strip { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; box-shadow: var(--shadow); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  .prog-block { flex: 1; min-width: 220px; }
-  .prog-track { height: 7px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin-top: 5px; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 12px 14px 88px; }
+  .plan-strip { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; box-shadow: var(--shadow); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .prog-block { flex: 1; min-width: 210px; }
+  .prog-track { height: 7px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin-top: 4px; }
   .prog-fill { height: 100%; background: var(--primary); border-radius: 99px; transition: width .25s; }
   .prog-fill.done { background: var(--ok); }
 
   .pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--surface-2); color: var(--muted); }
   .pill-high { background: var(--bad-bg); color: var(--bad); }
   .pill-mid { background: var(--warn-bg); color: var(--warn); }
-  .pill-blind { background: var(--surface-2); color: var(--muted); }
   .pill-blue { background: var(--primary-bg); color: var(--primary); }
   .pill-teal { background: var(--teal-bg); color: var(--teal); }
   .pill-ok { background: var(--ok-bg); color: var(--ok); }
@@ -71,12 +69,10 @@
   .chip.active { background: var(--primary-bg); color: var(--primary); border-color: var(--primary); }
 
   .plan-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; margin-bottom: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .fuse-banner { background: var(--warn-bg); color: var(--warn); border: 1px solid var(--warn); padding: 7px 12px; border-radius: 10px; margin-bottom: 10px; font-size: 12.5px; font-weight: 600; }
-
   .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 9px 12px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .filter-bar select, .filter-bar input[type="text"] { padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font-size: 12.5px; }
 
-  .study-grid { display: grid; grid-template-columns: 264px minmax(0, 1fr); gap: 14px; align-items: start; }
+  .study-grid { display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 14px; align-items: start; }
   .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 13px; box-shadow: var(--shadow); }
   .side-title { font-weight: 700; font-size: 13px; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
 
@@ -90,25 +86,31 @@
   .mb-blue > span { background: var(--primary); }
   .mb-green > span { background: var(--ok); }
 
-  .card-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; box-shadow: var(--shadow); min-height: 280px; }
+  .card-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; box-shadow: var(--shadow); min-height: 240px; }
   .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap; }
   .card-title { font-size: 18px; font-weight: 800; margin: 4px 0 6px; }
-  .card-body { font-size: 14.5px; line-height: 1.78; white-space: pre-line; margin: 10px 0; }
-  .card-body.masked-all { filter: blur(6px); user-select: none; cursor: pointer; }
-  .card-body.masked-all.revealed { filter: none; cursor: text; }
+  .card-body { font-size: 14.5px; line-height: 1.8; white-space: pre-line; margin: 10px 0; }
+  .card-body.masked-all, .lec-sec-body.masked-all { filter: blur(6px); user-select: none; cursor: pointer; }
+  .card-body.masked-all.revealed, .lec-sec-body.masked-all.revealed { filter: none; cursor: text; }
 
-  .cloze { display: inline-block; padding: 0 4px; border-radius: 4px; font-weight: 700; }
-  .cloze.hide { background: var(--primary-bg); color: transparent; border: 1px dashed var(--primary); cursor: pointer; user-select: none; min-width: 36px; text-align: center; }
-  .cloze.shown { background: var(--teal-bg); color: var(--teal); padding: 0 4px; }
+  /* Cloze & PDF color highlight spans */
+  .cloze { display: inline; padding: 0 2px; border-radius: 4px; font-weight: 700; }
+  .cloze-key { color: #b91c1c; }
+  body.dark .cloze-key { color: #f87171; }
+  .cloze-blue { color: var(--primary); font-weight: 600; }
+  .cloze-long { color: #b91c1c; font-weight: 600; }
+  body.dark .cloze-long { color: #fca5a5; }
+  .cloze.hide {
+    display: inline-block; background: var(--primary-bg); color: transparent !important;
+    border: 1px dashed var(--primary); cursor: pointer; user-select: none;
+    min-width: 38px; padding: 0 5px; text-align: center; line-height: 1.45; margin: 0 1px;
+  }
+  .cloze.shown { background: var(--teal-bg); color: var(--teal) !important; padding: 0 4px; border: 1px solid var(--teal); }
 
-  /* Lecture reader */
   .lec-sec { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: var(--surface); }
   .lec-sec-head { font-weight: 700; font-size: 14px; color: var(--primary); margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
-  .lec-sec-body { font-size: 13.8px; line-height: 1.8; white-space: pre-line; }
-  .lec-sec-body.masked-all { filter: blur(6px); user-select: none; cursor: pointer; }
-  .lec-sec-body.masked-all.revealed { filter: none; cursor: text; }
+  .lec-sec-body { font-size: 13.8px; line-height: 1.85; white-space: pre-line; }
 
-  /* Mindmap tree */
   .mm-node { margin-left: 16px; border-left: 2px solid var(--border); padding-left: 10px; margin-top: 4px; }
   .mm-label { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 8px; background: var(--surface-2); font-size: 13px; cursor: pointer; margin: 2px 0; }
   .mm-label.lvl1 { background: var(--primary); color: #fff; font-weight: 800; font-size: 14px; }
@@ -150,6 +152,10 @@
   .elim-btn { border: 1px solid var(--border); background: var(--surface); border-radius: 5px; padding: 1px 6px; font-size: 11px; cursor: pointer; color: var(--muted); }
   .elim-btn.on { background: var(--primary); color: #fff; border-color: var(--primary); }
 
+  .explain-box { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); font-size: 12.8px; line-height: 1.7; }
+  .tb-quote { margin-top: 7px; padding: 8px 10px; border-left: 3px solid var(--teal); background: var(--surface); border-radius: 6px; font-size: 12.5px; color: var(--text); }
+  .tb-quote-src { font-size: 11.5px; color: var(--teal); font-weight: 700; margin-bottom: 3px; }
+
   .sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(36px, 1fr)); gap: 5px; }
   .sheet-num { padding: 5px 0; text-align: center; border-radius: 6px; border: 1px solid var(--border); font-size: 12px; cursor: pointer; background: var(--surface); }
   .sheet-num.done { background: var(--primary-bg); border-color: var(--primary); color: var(--primary); font-weight: 700; }
@@ -179,11 +185,12 @@
 <header class="topbar">
   <div class="brand">
     <span class="brand-title">西医综合 306 · 随身背</span>
-    <span class="brand-badge">全6科讲义融合 · v0.2</span>
+    <span class="brand-badge">v0.3 · 第10版原文锚定</span>
   </div>
   <nav class="nav-tabs">
     <button class="nav-tab active" data-tab="study">背诵</button>
     <button class="nav-tab" data-tab="test">测试</button>
+    <button class="nav-tab" data-tab="exam">真题考试</button>
     <button class="nav-tab" data-tab="wrong">错题与收藏</button>
     <button class="nav-tab" data-tab="settings">同步与设置</button>
   </nav>
@@ -195,7 +202,6 @@
 
 <main class="wrap">
   <section class="plan-strip" id="planStrip"></section>
-  <div id="fuseBanner" class="fuse-banner hidden"></div>
   <section class="plan-panel hidden" id="planPanel"></section>
 
   <!-- TAB 1: 背诵 -->
@@ -211,29 +217,24 @@
       <select id="sLvl1" onchange="onStudyLvl1()"></select>
       <select id="sLvl2" onchange="onStudyLvl2()"></select>
       <select id="sLvl3" onchange="renderStudy()"></select>
-      <input id="lecSearchInp" type="text" placeholder="搜索讲义/卡片…" oninput="renderStudy()" style="width:150px;" />
+      <input id="lecSearchInp" type="text" placeholder="搜索讲义/卡片…" oninput="renderStudy()" style="width:140px;" />
       <div style="margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;" id="clozeChips">
         <button class="chip" data-cloze="none" onclick="setCloze('none')">原样</button>
-        <button class="chip active" data-cloze="value" onclick="setCloze('value')">遮数值</button>
+        <button class="chip active" data-cloze="key" onclick="setCloze('key')">遮讲义重点</button>
+        <button class="chip" data-cloze="value" onclick="setCloze('value')">遮数值</button>
         <button class="chip" data-cloze="dir" onclick="setCloze('dir')">遮方向·词</button>
         <button class="chip" data-cloze="all" onclick="setCloze('all')">全遮正文</button>
       </div>
     </div>
-
     <div class="study-grid">
       <aside class="panel left-col" id="studySidebar"></aside>
       <div id="studyMain"></div>
     </div>
   </section>
 
-  <!-- TAB 2: 测试 -->
+  <!-- TAB 2: 测试（专项刷题） -->
   <section id="tab-test" class="hidden">
     <div class="filter-bar">
-      <div class="chip-group" id="testModeChips">
-        <button class="chip active" data-mode="chapter" onclick="setTestMode('chapter')">按章专项</button>
-        <button class="chip" data-mode="type" onclick="setTestMode('type')">按题型专项</button>
-        <button class="chip" data-mode="exam" onclick="setTestMode('exam')">真题考场</button>
-      </div>
       <select id="tLvl1" onchange="onTestLvl1()"></select>
       <select id="tLvl2" onchange="renderTest()"></select>
       <select id="tLvl3" onchange="renderTest()"></select>
@@ -248,7 +249,27 @@
     <div id="testBody"></div>
   </section>
 
-  <!-- TAB 3: 错题与收藏 -->
+  <!-- TAB 3: 真题考试（独立考场） -->
+  <section id="tab-exam" class="hidden">
+    <div class="filter-bar">
+      <select id="exYearSel" onchange="resetExamRoom()"></select>
+      <select id="exScopeSel" onchange="resetExamRoom()">
+        <option value="all">整卷 165 题（180 分钟 · 300 分制）</option>
+        <option value="physio">仅生理学（30 分钟）</option>
+        <option value="biochem">仅生物化学（30 分钟）</option>
+        <option value="patho">仅病理学（30 分钟）</option>
+        <option value="intmed">仅内科学（45 分钟）</option>
+        <option value="surgery">仅外科学（40 分钟）</option>
+      </select>
+      <span class="pill pill-blue" id="examClock" style="margin-left:auto;">⏱ 180:00</span>
+      <button class="btn btn-sm" id="examTimerBtn" onclick="startExamTimer()">▶ 开始计时</button>
+      <button class="btn btn-sm btn-primary" id="examSubmitBtn" onclick="submitExamRoom()">一键交卷判分</button>
+      <button class="btn btn-sm" onclick="resetExamRoom()">重置重考</button>
+    </div>
+    <div id="examBody"></div>
+  </section>
+
+  <!-- TAB 4: 错题与收藏 -->
   <section id="tab-wrong" class="hidden">
     <div class="filter-bar no-print">
       <div class="chip-group" id="wrongTabChips">
@@ -268,12 +289,11 @@
     <div id="wrongBody"></div>
   </section>
 
-  <!-- TAB 4: 同步与设置 -->
+  <!-- TAB 5: 同步与设置 -->
   <section id="tab-settings" class="hidden">
     <div class="grid-2">
       <div class="panel">
         <div class="side-title">📥 导入个人题库（JSON / CSV）</div>
-        <p style="font-size:12.5px;color:var(--muted);margin-top:0;">导入后自动进入「测试 → 我的题库」，仅存本机浏览器 <code>localStorage</code>。</p>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
           <button class="btn btn-sm" onclick="downloadTemplate('json')">下载 JSON 模板</button>
           <button class="btn btn-sm" onclick="downloadTemplate('csv')">下载 CSV 模板</button>
@@ -321,14 +341,14 @@
 <script>
 const EMBEDDED_DATA = null;
 const SRS_INTERVALS = [1, 3, 7, 15, 30];
-const STORAGE_KEY = "kaoyan306_state_v2";
+const STORAGE_KEY = "kaoyan306_state_v3";
 const SUBJECT_NAMES = { physio:"生理学", biochem:"生物化学", patho:"病理学", intmed:"内科学", surgery:"外科学", humanities:"医学人文" };
 const REASON_LIST = ["概念盲区", "方向·数值记反", "审题粗心", "X型漏选多选"];
 
 let CATALOG = null;
-let CHAPTER_CACHE = {};  // subj -> chapters[]
-let CARD_CACHE = {};     // subj -> cards[]
-let LEC_CACHE = {};      // subj -> { lectures[], errorNotes[] }
+let CHAPTER_CACHE = {};
+let CARD_CACHE = {};
+let LEC_CACHE = {};
 let MINDMAPS = [];
 let DRILLS = [];
 let TTSX_QS = [];
@@ -345,7 +365,7 @@ let state = {
   cloudSync: { workerUrl:"", syncId:"", passcode:"" }
 };
 try {
-  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem("kaoyan306_state_v1") || "{}");
+  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem("kaoyan306_state_v2") || "{}");
   state = Object.assign(state, saved);
   ["dailyLogs","cardSrs","favCards","wrongMap","qStats"].forEach(k => { if (!state[k]) state[k] = {}; });
   if (!Array.isArray(state.userBank)) state.userBank = [];
@@ -361,36 +381,29 @@ function toast(msg) { const el=document.getElementById("toast"); el.textContent=
 function scoreOfQuestion(q) { if (q.num<=40) return 1.5; if (q.num<=115) return 2; if (q.num<=135) return 1.5; return 2; }
 
 let curTab = "study";
-let studyView = "lecture"; // lecture | flash | mindmap | values | compares
-let clozeMode = "value";
+let studyView = "lecture";
+let clozeMode = "key";       // none | key | value | dir | all
 let planPanelOpen = false;
-let cardIdx = 0;
-let lecIdx = 0;
-let revealedChainSteps = 1;
-let revealAllBody = false;
-let mmHideLeaves = false;
+let cardIdx = 0, lecIdx = 0, revealedChainSteps = 1, revealAllBody = false, mmHideLeaves = false;
 
-let testMode = "chapter";
+// Practice Test state (supports instant single-question check)
 let qSource = "all";
-let testDraft = {};
-let testElim = {};
-let testFlags = {};
-let testSubmitted = false;
-let testQuestions = [];
-let examTimer = null;
-let examRemainSec = 0;
+let testDraft = {}, testElim = {}, testChecked = {}, testSubmitted = false, testQuestions = [];
+
+// Embedded lecture MCQ state
+let lecDraft = {}, lecChecked = {};
+
+// Dedicated Exam Room state
+let examDraft = {}, examElim = {}, examFlags = {}, examSubmitted = false, examQuestions = [], examTimer = null, examRemainSec = 10800;
+
 let wrongTab = "active";
 
 async function loadData() {
   if (EMBEDDED_DATA) {
-    CATALOG = EMBEDDED_DATA.catalog;
-    CHAPTER_CACHE = EMBEDDED_DATA.chapters;
-    CARD_CACHE = EMBEDDED_DATA.cards;
-    LEC_CACHE = EMBEDDED_DATA.lectures;
-    MINDMAPS = EMBEDDED_DATA.mindmaps || [];
-    DRILLS = EMBEDDED_DATA.drills || [];
-    TTSX_QS = EMBEDDED_DATA.ttsxQuestions || [];
-    EXAM_INDEX = EMBEDDED_DATA.examIndex || [];
+    CATALOG = EMBEDDED_DATA.catalog; CHAPTER_CACHE = EMBEDDED_DATA.chapters;
+    CARD_CACHE = EMBEDDED_DATA.cards; LEC_CACHE = EMBEDDED_DATA.lectures;
+    MINDMAPS = EMBEDDED_DATA.mindmaps || []; DRILLS = EMBEDDED_DATA.drills || [];
+    TTSX_QS = EMBEDDED_DATA.ttsxQuestions || []; EXAM_INDEX = EMBEDDED_DATA.examIndex || [];
     EXAMS = EMBEDDED_DATA.exams || {};
   } else {
     CATALOG = await (await fetch("data/catalog.json")).json();
@@ -432,25 +445,17 @@ function rebuildIndexes() {
 function recordCardReview(cardId, outcome, fromWrongFlag) {
   const today = todayStr(), log = ensureLog(today), rec = state.cardSrs[cardId];
   if (!rec) {
-    state.cardSrs[cardId] = {
-      firstDate: today, lastDate: today,
-      nextReview: addDays(today, outcome==="easy" ? SRS_INTERVALS[0] : 1),
-      stage: outcome==="easy" ? 1 : 0, wrong: outcome==="hard" ? 1 : 0, fromWrong: !!fromWrongFlag
-    };
+    state.cardSrs[cardId] = { firstDate:today, lastDate:today, nextReview:addDays(today, outcome==="easy"?SRS_INTERVALS[0]:1), stage:outcome==="easy"?1:0, wrong:outcome==="hard"?1:0, fromWrong:!!fromWrongFlag };
     if (!log.newIds.includes(cardId)) log.newIds.push(cardId);
   } else {
     rec.lastDate = today;
     if (outcome === "easy") {
-      const curStage = rec.stage || 0;
-      rec.nextReview = addDays(today, SRS_INTERVALS[Math.min(SRS_INTERVALS.length-1, curStage)]);
-      rec.stage = Math.min(SRS_INTERVALS.length, curStage + 1);
+      const s = rec.stage || 0;
+      rec.nextReview = addDays(today, SRS_INTERVALS[Math.min(SRS_INTERVALS.length-1, s)]);
+      rec.stage = Math.min(SRS_INTERVALS.length, s + 1);
       rec.fromWrong = false;
-    } else if (outcome === "vague") {
-      rec.nextReview = addDays(today, 1);
-    } else {
-      rec.stage = 0; rec.wrong = (rec.wrong||0)+1; rec.nextReview = addDays(today, 1);
-      if (fromWrongFlag) rec.fromWrong = true;
-    }
+    } else if (outcome === "vague") rec.nextReview = addDays(today, 1);
+    else { rec.stage = 0; rec.wrong = (rec.wrong||0)+1; rec.nextReview = addDays(today, 1); if (fromWrongFlag) rec.fromWrong = true; }
     if (rec.firstDate !== today && !log.revIds.includes(cardId)) log.revIds.push(cardId);
     else if (rec.firstDate === today && !log.newIds.includes(cardId)) log.newIds.push(cardId);
   }
@@ -458,13 +463,10 @@ function recordCardReview(cardId, outcome, fromWrongFlag) {
   saveState();
 }
 function getReviewQueue() {
-  const today = todayStr(), doneToday = new Set((state.dailyLogs[today]||{}).revIds||[]);
-  const out = [], seen = new Set();
+  const today = todayStr(), doneToday = new Set((state.dailyLogs[today]||{}).revIds||[]), out=[], seen=new Set();
   Object.keys(state.cardSrs).forEach(cid => {
     const r = state.cardSrs[cid];
-    if (r && r.fromWrong && !doneToday.has(cid) && CARD_MAP[cid]) {
-      seen.add(cid); out.push(Object.assign({}, CARD_MAP[cid], {_tag:"源自错题", _tagCls:"pill-high"}));
-    }
+    if (r && r.fromWrong && !doneToday.has(cid) && CARD_MAP[cid]) { seen.add(cid); out.push(Object.assign({}, CARD_MAP[cid], {_tag:"源自错题", _tagCls:"pill-high"})); }
   });
   if (state.srsEnabled) {
     const due = [];
@@ -473,10 +475,8 @@ function getReviewQueue() {
       const r = state.cardSrs[cid];
       if (r && r.nextReview && r.nextReview <= today && (r.firstDate < today || r.wrong > 0)) due.push({cid, r});
     });
-    due.sort((a,b) => a.r.nextReview < b.r.nextReview ? -1 : a.r.nextReview > b.r.nextReview ? 1 : (b.r.wrong||0)-(a.r.wrong||0));
-    due.slice(0, Math.max(0, state.dailyReviewCap - out.length)).forEach(x => {
-      out.push(Object.assign({}, CARD_MAP[x.cid], {_tag:`间隔复习·第${(x.r.stage||0)+1}档`, _tagCls:"pill-blue"}));
-    });
+    due.sort((a,b)=> a.r.nextReview<b.r.nextReview?-1:a.r.nextReview>b.r.nextReview?1:(b.r.wrong||0)-(a.r.wrong||0));
+    due.slice(0, Math.max(0, state.dailyReviewCap-out.length)).forEach(x => out.push(Object.assign({}, CARD_MAP[x.cid], {_tag:`间隔复习·第${(x.r.stage||0)+1}档`, _tagCls:"pill-blue"})));
   }
   return out;
 }
@@ -488,10 +488,23 @@ function computeStreak() {
   return s;
 }
 
+// ===== Color-Aware Cloze Renderer =====
 function renderClozeText(raw) {
   let html = esc(raw);
-  html = html.replace(/\{\{v:([^}]+)\}\}/g, (_, i) => clozeMode==="value" ? `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>` : `<span class="cloze">${i}</span>`);
-  html = html.replace(/\{\{d:([^}]+)\}\}/g, (_, i) => clozeMode==="dir" ? `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>` : `<span class="cloze">${i}</span>`);
+  html = html.replace(/\{\{k:([^}]+)\}\}/g, (_, i) => {
+    if (clozeMode === "key") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
+    return `<span class="cloze cloze-key">${i}</span>`;
+  });
+  html = html.replace(/\{\{v:([^}]+)\}\}/g, (_, i) => {
+    if (clozeMode === "value") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
+    return `<span class="cloze">${i}</span>`;
+  });
+  html = html.replace(/\{\{d:([^}]+)\}\}/g, (_, i) => {
+    if (clozeMode === "dir") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
+    return `<span class="cloze">${i}</span>`;
+  });
+  html = html.replace(/\{\{b:([^}]+)\}\}/g, (_, i) => `<span class="cloze-blue">${i}</span>`);
+  html = html.replace(/\{\{h:([^}]+)\}\}/g, (_, i) => `<span class="cloze-long">${i}</span>`);
   return html;
 }
 window.revealCloze = el => { el.classList.remove("hide"); el.classList.add("shown"); };
@@ -511,12 +524,6 @@ function renderPlanStrip() {
     <button class="btn ${revQ.length?'btn-warn':''}" onclick="jumpTodayReview()">🔁 今日待复习 ${revQ.length}</button>
     <button class="btn" onclick="planPanelOpen=!planPanelOpen;renderPlanStrip();">${planPanelOpen?'收起计划 ▴':'📅 计划与日历 ▾'}</button>
   `;
-  const fuse = document.getElementById("fuseBanner");
-  if (revQ.length >= state.dailyReviewCap) {
-    fuse.textContent = `⚠️ 防雪崩提醒：今日待复习达上限（${revQ.length}/${state.dailyReviewCap}），建议先清旧卡、暂缓新卡。`;
-    fuse.classList.remove("hidden");
-  } else fuse.classList.add("hidden");
-
   const panel = document.getElementById("planPanel");
   panel.classList.toggle("hidden", !planPanelOpen);
   if (planPanelOpen) {
@@ -543,19 +550,36 @@ function renderPlanStrip() {
 function switchTab(tab) {
   curTab = tab;
   document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.tab===tab));
-  ["study","test","wrong","settings"].forEach(t => document.getElementById(`tab-${t}`).classList.toggle("hidden", t!==tab));
+  ["study","test","exam","wrong","settings"].forEach(t => document.getElementById(`tab-${t}`).classList.toggle("hidden", t!==tab));
   if (tab==="study") renderStudy();
   if (tab==="test") renderTest();
+  if (tab==="exam") renderExamRoom();
   if (tab==="wrong") renderWrong();
   if (tab==="settings") renderSettings();
 }
 document.querySelectorAll(".nav-tab").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
 window.toggleTheme = () => { state.dark=!state.dark; document.body.classList.toggle("dark",state.dark); document.getElementById("themeBtn").textContent=state.dark?"☀️":"🌙"; saveState(); };
 
+// ===== Shared Question Explanation + 10e Textbook Quote =====
+function renderExplainHTML(q) {
+  const ansLine = q.answer ? `<strong>参考答案：${esc(q.answer)}</strong>` : `<strong>参考答案：待核对</strong>`;
+  const expLine = q.explanation ? `<div style="margin-top:4px;">${esc(q.explanation)}</div>` : "";
+  const tbHtml = q.textbookQuote ? `
+    <div class="tb-quote">
+      <div class="tb-quote-src">📖 ${esc(q.sourcePage || "人卫第10版教材原文")}</div>
+      <div>「${esc(q.textbookQuote)}」</div>
+    </div>` : (q.sourcePage ? `<div style="margin-top:4px;font-size:12px;color:var(--muted);">📖 ${esc(q.sourcePage)}</div>` : "");
+  const cardBtns = (q.cardIds||[]).filter(cid=>CARD_MAP[cid]).map(cid=>`<button class="btn btn-sm" onclick="jumpToCard('${cid}')">看考点卡：${esc(CARD_MAP[cid].title)}</button>`).join("");
+  return `<div class="explain-box">
+    <div>${ansLine}</div>${expLine}${tbHtml}
+    <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap;">${cardBtns}<button class="btn btn-sm" onclick="askAi('${q.id}')">🤖 AI 追问</button></div>
+    <div id="aiRes_${q.id}" style="margin-top:5px;white-space:pre-wrap;font-size:12.5px;color:var(--teal);"></div>
+  </div>`;
+}
+
 // ===== STUDY TAB =====
 function initStudySelectors() {
-  const s1 = document.getElementById("sLvl1");
-  s1.innerHTML = [
+  document.getElementById("sLvl1").innerHTML = [
     `<option value="today_review">🔁 今日复习</option>`,
     `<option value="cross_axis">🔗 跨科专题</option>`,
     ...CATALOG.subjects.map(s => `<option value="${s.id}" ${s.id==='physio'?'selected':''}>${s.icon} ${s.name}（${s.lectureCount||0}讲）</option>`)
@@ -584,12 +608,9 @@ window.onStudyLvl1 = async (doRender=true) => {
     s2.innerHTML = `<option value="all">全部章节/专题（${chs.length}）</option>` + chs.map(c => `<option value="${c.chapter}">${c.chapter}. ${esc(c.title)}（${c.cardCount}）</option>`).join("");
     onStudyLvl2(false);
   } else if (v1 === "cross_axis") {
-    s2.classList.remove("hidden");
-    s2.innerHTML = CATALOG.axes.map(a => `<option value="${a.id}">${a.label}</option>`).join("");
+    s2.classList.remove("hidden"); s2.innerHTML = CATALOG.axes.map(a=>`<option value="${a.id}">${a.label}</option>`).join("");
     s3.classList.add("hidden");
-  } else {
-    s2.classList.add("hidden"); s3.classList.add("hidden");
-  }
+  } else { s2.classList.add("hidden"); s3.classList.add("hidden"); }
   if (doRender) renderStudy();
 };
 window.onStudyLvl2 = (doRender=true) => {
@@ -598,8 +619,7 @@ window.onStudyLvl2 = (doRender=true) => {
   if (v2 && v2 !== "all" && CHAPTER_CACHE[v1]) {
     const ch = CHAPTER_CACHE[v1].find(c => String(c.chapter)===String(v2));
     if (ch && ch.sections && ch.sections.length) {
-      s3.classList.remove("hidden");
-      s3.innerHTML = `<option value="">全部小节</option>` + ch.sections.map(sec => `<option value="${esc(sec)}">${esc(sec)}</option>`).join("");
+      s3.classList.remove("hidden"); s3.innerHTML = `<option value="">全部小节</option>` + ch.sections.map(sec=>`<option value="${esc(sec)}">${esc(sec)}</option>`).join("");
     } else s3.classList.add("hidden");
   } else s3.classList.add("hidden");
   if (doRender) renderStudy();
@@ -607,8 +627,46 @@ window.onStudyLvl2 = (doRender=true) => {
 window.jumpTodayReview = () => {
   switchTab("study"); studyView = "flash";
   document.querySelectorAll("#studyViewChips .chip").forEach(c => c.classList.toggle("active", c.dataset.sview==="flash"));
-  document.getElementById("sLvl1").value = "today_review";
-  onStudyLvl1(true);
+  document.getElementById("sLvl1").value = "today_review"; onStudyLvl1(true);
+};
+window.jumpToCard = cid => {
+  const c = CARD_MAP[cid]; if (!c) return;
+  switchTab("study"); studyView = "flash";
+  document.querySelectorAll("#studyViewChips .chip").forEach(x=>x.classList.toggle("active", x.dataset.sview==="flash"));
+  document.getElementById("sLvl1").value = c.subject;
+  onStudyLvl1(false);
+  document.getElementById("sLvl2").value = String(c.chapter);
+  onStudyLvl2(false);
+  const deck = (CARD_CACHE[c.subject]||[]).filter(x => String(x.chapter)===String(c.chapter));
+  const i = deck.findIndex(x=>x.id===cid); cardIdx = i>=0?i:0;
+  renderStudy();
+};
+
+function renderLectureQuestion(q) {
+  const isX = q.type === "X", pick = lecDraft[q.id] || "", done = !!lecChecked[q.id];
+  const opts = ["A","B","C","D","E"].filter(k=>q.options && q.options[k]).map(k => {
+    const p = pick.includes(k), a = (q.answer||"").includes(k);
+    let cls = "";
+    if (!done && p) cls = "selected";
+    if (done && q.answer) { if (a && p) cls = "right"; else if (a && !p) cls = isX?"missed":"right"; else if (!a && p) cls = "wrong"; }
+    return `<div class="q-opt ${cls}" onclick="pickLecQ('${q.id}','${k}',${isX})"><strong>${k}.</strong><span>${esc(q.options[k])}</span></div>`;
+  }).join("");
+  return `<div class="q-card" style="box-shadow:none;margin-bottom:8px;">
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+      <span class="pill pill-blue">${q.year} · #${q.num} · ${q.type}型</span>
+      ${done && q.answer ? (pick===q.answer?`<span class="pill pill-ok">✔ 正确</span>`:`<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`) : ''}
+      <button class="btn btn-sm" style="margin-left:auto;" onclick="lecChecked['${q.id}']=true;renderStudy();">${done?'已显示解析':'查看答案与原文'}</button>
+    </div>
+    <div class="q-stem">${esc(q.stem)}</div>
+    ${opts}
+    ${done ? renderExplainHTML(q) : ''}
+  </div>`;
+}
+window.pickLecQ = (qid, k, isX) => {
+  if (lecChecked[qid]) return;
+  if (isX) { let a=(lecDraft[qid]||"").split("").filter(Boolean); a=a.includes(k)?a.filter(x=>x!==k):a.concat(k); a.sort(); lecDraft[qid]=a.join(""); }
+  else { lecDraft[qid] = k; lecChecked[qid] = true; }
+  renderStudy();
 };
 
 function renderStudy() {
@@ -631,21 +689,30 @@ function renderStudy() {
       </div>`;
 
     const errNotes = pack.errorNotes || [];
-    const errHtml = errNotes.length ? `
-      <details class="lec-sec" style="border-color:var(--warn);background:var(--warn-bg);">
-        <summary style="cursor:pointer;font-weight:700;color:var(--warn);">⚠️ ${esc(SUBJECT_NAMES[subj])} · 易错小结（${errNotes[0].items.length} 条）</summary>
-        <div style="margin-top:8px;font-size:13px;white-space:pre-line;color:var(--text);">
-          ${errNotes[0].items.slice(0,15).map(it => `<div style="padding:6px 0;border-bottom:1px dashed var(--border);">${esc(it)}</div>`).join("")}
-        </div>
-      </details>` : "";
+    const errHtml = errNotes.length ? `<details class="lec-sec" style="border-color:var(--warn);background:var(--warn-bg);">
+      <summary style="cursor:pointer;font-weight:700;color:var(--warn);">⚠️ ${esc(SUBJECT_NAMES[subj])} · 易错小结（${errNotes[0].items.length} 条）</summary>
+      <div style="margin-top:8px;font-size:13px;white-space:pre-line;color:var(--text);">
+        ${errNotes[0].items.slice(0,15).map(it => `<div style="padding:6px 0;border-bottom:1px dashed var(--border);">${esc(it)}</div>`).join("")}
+      </div></details>` : "";
 
     if (!lecs.length) { main.innerHTML = `<div class="panel">暂无讲义数据。</div>` + errHtml; return; }
     const lec = lecs[lecIdx];
+    const overviewHtml = lec.overview ? `<details class="lec-sec" style="background:var(--surface-2);">
+      <summary style="cursor:pointer;font-weight:700;font-size:12.5px;color:var(--muted);">📊 考情概览（分值分布与目录，默认折叠不挖空）</summary>
+      <div style="margin-top:6px;font-size:12.5px;white-space:pre-line;color:var(--muted);">${esc(lec.overview)}</div>
+    </details>` : "";
+
+    const lecQsHtml = (lec.questions||[]).length ? `
+      <div class="card-box" style="margin-top:12px;">
+        <div class="side-title"><span>📝 本讲配套真题（可交互 · ${lec.questions.length} 题）</span><span class="pill pill-teal">点选项即作答</span></div>
+        ${lec.questions.map(renderLectureQuestion).join("")}
+      </div>` : "";
+
     main.innerHTML = `
       <div class="card-box">
         <div class="card-head">
           <div>
-            <span class="pill pill-teal">27天天师兄电子讲义</span>
+            <span class="pill pill-teal">讲义重点挖空已对齐原PDF红/粗标记</span>
             <span class="pill">${SUBJECT_NAMES[subj]} · 共 ${lec.pageCount} 页</span>
             <div class="card-title">${esc(lec.title)}</div>
           </div>
@@ -656,22 +723,24 @@ function renderStudy() {
           </div>
         </div>
         <div style="margin-top:10px;">
+          ${overviewHtml}
           ${(lec.sections||[]).map(sec => `
             <div class="lec-sec">
-              <div class="lec-sec-head"><span>${esc(sec.heading)}</span></div>
+              <div class="lec-sec-head"><span>${esc(sec.heading)}</span><span class="pill" style="font-size:11px;">重点空 ${sec.keyCount||0}</span></div>
               <div class="lec-sec-body ${clozeMode==='all'?'masked-all':''}" onclick="if(clozeMode==='all')this.classList.toggle('revealed');">${renderClozeText(sec.clozeContent||sec.content)}</div>
             </div>`).join("")}
         </div>
       </div>
+      ${lecQsHtml}
       <div style="margin-top:12px;">${errHtml}</div>`;
     return;
   }
 
   if (studyView === "mindmap") {
-    const targetSubj = (v1==="patho") ? "patho" : "physio";
-    const mm = MINDMAPS.find(m => m.subject===targetSubj) || MINDMAPS[0];
+    const targetSubj = CATALOG.subjects.some(s=>s.id===v1) ? v1 : "physio";
+    const mm = MINDMAPS.find(m=>m.subject===targetSubj) || MINDMAPS[0];
     sb.innerHTML = `<div class="side-title"><span>思维导图（书签树）</span></div>
-      ${MINDMAPS.map(m => `<button class="btn btn-sm ${mm&&mm.id===m.id?'btn-primary':''}" style="width:100%;margin-bottom:6px;text-align:left;" onclick="document.getElementById('sLvl1').value='${m.subject}';renderStudy();">🧠 ${esc(m.title)}（${m.nodeCount}）</button>`).join("")}
+      ${MINDMAPS.map(m=>`<button class="btn btn-sm ${mm&&mm.id===m.id?'btn-primary':''}" style="width:100%;margin-bottom:6px;text-align:left;" onclick="document.getElementById('sLvl1').value='${m.subject}';renderStudy();">🧠 ${esc(m.title)}（${m.nodeCount}）</button>`).join("")}
       <label style="display:flex;align-items:center;gap:6px;margin-top:8px;font-size:12.5px;cursor:pointer;">
         <input type="checkbox" ${mmHideLeaves?'checked':''} onchange="mmHideLeaves=!mmHideLeaves;renderStudy();"> 隐藏末级节点自测
       </label>`;
@@ -681,206 +750,210 @@ function renderStudy() {
       if (q && !n.title.toLowerCase().includes(q) && !hasKids) return "";
       const cls = n.level===1 ? "lvl1" : (n.level===2 ? "lvl2" : (mmHideLeaves ? "leaf-hide" : ""));
       const clickAttr = mmHideLeaves && !hasKids ? `onclick="this.classList.toggle('shown')"` : "";
-      return `<div class="mm-node">
-        <span class="mm-label ${cls}" ${clickAttr}>${esc(n.title)} <span style="opacity:.65;font-size:11px;">p${n.page}</span></span>
-        ${hasKids ? n.children.map(renderNode).join("") : ""}
-      </div>`;
+      return `<div class="mm-node"><span class="mm-label ${cls}" ${clickAttr}>${esc(n.title)} <span style="opacity:.65;font-size:11px;">p${n.page}</span></span>${hasKids?n.children.map(renderNode).join(""):""}</div>`;
     };
-    main.innerHTML = `<div class="card-box">
-      <div class="card-head"><div><div class="card-title">${esc(mm.title)}</div><span class="pill pill-blue">共 ${mm.pageCount} 页 · ${mm.nodeCount} 个知识节点</span></div></div>
-      <div style="margin-top:10px;">${mm.tree.map(renderNode).join("")}</div>
-    </div>`;
+    main.innerHTML = `<div class="card-box"><div class="card-head"><div><div class="card-title">${esc(mm.title)}</div><span class="pill pill-blue">共 ${mm.pageCount} 页 · ${mm.nodeCount} 个知识节点</span></div></div><div style="margin-top:10px;">${mm.tree.map(renderNode).join("")}</div></div>`;
     return;
   }
 
   // Flashcards / values / compares
-  const subj = CATALOG.subjects.some(s => s.id===v1) ? v1 : "physio";
+  const subj = CATALOG.subjects.some(s=>s.id===v1) ? v1 : "physio";
   let deck = [];
-  if (studyView === "values") deck = (CARD_CACHE[subj]||[]).filter(c => c.cardType==="value" || /\{\{v:/.test(c.body));
-  else if (studyView === "compares") deck = (CARD_CACHE[subj]||[]).filter(c => c.cardType==="compare");
+  if (studyView === "values") deck = (CARD_CACHE[subj]||[]).filter(c=>c.cardType==="value"||/\{\{v:/.test(c.body));
+  else if (studyView === "compares") deck = (CARD_CACHE[subj]||[]).filter(c=>c.cardType==="compare");
   else if (v1 === "today_review") deck = getReviewQueue();
-  else if (v1 === "cross_axis") {
-    const ax = document.getElementById("sLvl2").value;
-    deck = Object.values(CARD_CACHE).flat().filter(c => (c.crossLinks||[]).some(l => l.axis===ax));
-  } else {
+  else if (v1 === "cross_axis") { const ax=document.getElementById("sLvl2").value; deck=Object.values(CARD_CACHE).flat().filter(c=>(c.crossLinks||[]).some(l=>l.axis===ax)); }
+  else {
     deck = (CARD_CACHE[subj]||[]).slice();
-    const v2 = document.getElementById("sLvl2").value, v3 = document.getElementById("sLvl3").value;
-    if (v2 && v2 !== "all") deck = deck.filter(c => String(c.chapter)===String(v2));
-    if (v3) deck = deck.filter(c => c.section===v3);
+    const v2=document.getElementById("sLvl2").value, v3=document.getElementById("sLvl3").value;
+    if (v2 && v2!=="all") deck = deck.filter(c=>String(c.chapter)===String(v2));
+    if (v3) deck = deck.filter(c=>c.section===v3);
   }
-  if (q) deck = deck.filter(c => (c.title+" "+c.body).toLowerCase().includes(q));
+  if (q) deck = deck.filter(c=>(c.title+" "+c.body).toLowerCase().includes(q));
 
   const chs = CHAPTER_CACHE[subj] || [];
   sb.innerHTML = `<div class="side-title"><span>${SUBJECT_NAMES[subj]||subj} 章节</span><span class="pill">${(CARD_CACHE[subj]||[]).length}卡</span></div>
-    <div style="max-height:580px;overflow-y:auto;">
-      ${chs.map(c => {
-        const chCards = (CARD_CACHE[subj]||[]).filter(x => x.chapter===c.chapter);
-        const done = chCards.filter(x => state.cardSrs[x.id] && state.cardSrs[x.id].stage>=1).length;
-        const pct = chCards.length ? Math.round(done/chCards.length*100) : 0;
-        return `<div class="ch-item ${String(document.getElementById('sLvl2').value)===String(c.chapter)?'active':''}" onclick="document.getElementById('sLvl2').value='${c.chapter}';studyView='flash';onStudyLvl2(true);">
-          <div class="ch-name"><span>${c.chapter}. ${esc(c.title)}</span><span style="font-size:11px;color:var(--muted)">${c.cardCount}</span></div>
-          <div class="dual-bars"><div class="mini-bar mb-blue"><span style="width:${pct}%"></span></div></div>
-        </div>`;
-      }).join("")}
-    </div>`;
+    <div style="max-height:580px;overflow-y:auto;">${chs.map(c=>{
+      const cc=(CARD_CACHE[subj]||[]).filter(x=>x.chapter===c.chapter);
+      const done=cc.filter(x=>state.cardSrs[x.id]&&state.cardSrs[x.id].stage>=1).length;
+      return `<div class="ch-item ${String(document.getElementById('sLvl2').value)===String(c.chapter)?'active':''}" onclick="document.getElementById('sLvl2').value='${c.chapter}';studyView='flash';onStudyLvl2(true);">
+        <div class="ch-name"><span>${c.chapter}. ${esc(c.title)}</span><span style="font-size:11px;color:var(--muted)">${c.cardCount}</span></div>
+        <div class="dual-bars"><div class="mini-bar mb-blue"><span style="width:${cc.length?Math.round(done/cc.length*100):0}%"></span></div></div></div>`;
+    }).join("")}</div>`;
 
-  if (!deck.length) {
-    main.innerHTML = `<div class="card-box" style="display:flex;align-items:center;justify-content:center;color:var(--muted);">${v1==='today_review'?'🎉 今日待复习已清空！':'当前筛选下暂无卡片，可切换「📖 电子讲义」浏览完整内容。'}</div>`;
-    return;
-  }
-  if (cardIdx >= deck.length) cardIdx = 0;
-  if (cardIdx < 0) cardIdx = deck.length - 1;
-  const c = deck[cardIdx], srs = state.cardSrs[c.id], isFav = !!state.favCards[c.id];
-  const nextStage = srs ? Math.min(SRS_INTERVALS.length-1, srs.stage||0) : 0;
-  const chainHtml = (c.chainSteps||[]).length ? `<div class="chain-wrap">${c.chainSteps.map((st,idx) =>
-    (idx<revealedChainSteps||clozeMode!=="all") ? `${idx>0?'<div class="chain-arrow">↓</div>':''}<div class="chain-step">${idx+1}. ${renderClozeText(st)}</div>`
-    : `${idx>0?'<div class="chain-arrow">↓</div>':''}<div class="chain-step locked" onclick="revealedChainSteps++;renderStudy();">点击展开第 ${idx+1} 步</div>`).join("")}</div>` : "";
-  const tableHtml = c.compareTable ? `<div style="overflow-x:auto;"><table class="cmp-table"><thead><tr>${c.compareTable.headers.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${c.compareTable.rows.map(r=>`<tr>${r.map(cell=>`<td>${renderClozeText(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
-
-  main.innerHTML = `
-    <div class="card-box">
-      <div class="card-head">
-        <div style="display:flex;gap:5px;flex-wrap:wrap;">
-          ${c._tag?`<span class="pill ${c._tagCls}">${esc(c._tag)}</span>`:''}
-          <span class="pill pill-blue">${SUBJECT_NAMES[c.subject]||c.subject}</span>
-          <span class="pill">${esc(c.chapterTitle||('第'+c.chapter+'章'))}</span>
-        </div>
-        <span style="font-size:12px;color:var(--muted)">${cardIdx+1} / ${deck.length}</span>
-      </div>
-      <div class="card-title">${esc(c.title)}</div>
-      <div class="card-body ${clozeMode==='all'&&!revealAllBody?'masked-all':''}" onclick="if(clozeMode==='all'){revealAllBody=!revealAllBody;renderStudy();}">${renderClozeText(c.body)}</div>
-      ${chainHtml}${tableHtml}
-      ${c.tip?`<div class="card-tip">💡 ${renderClozeText(c.tip)}</div>`:''}
-      <div class="card-foot">
-        <span>📖 ${esc(c.sourcePage||"")}</span>
-        <div style="display:flex;gap:6px;">
-          <button class="btn btn-sm" onclick="cardIdx--;revealedChainSteps=1;revealAllBody=false;renderStudy();">‹ 上一张</button>
-          <button class="btn btn-sm" onclick="cardIdx++;revealedChainSteps=1;revealAllBody=false;renderStudy();">下一张 ›</button>
-          <button class="btn btn-sm" onclick="setStudyView('lecture')">📖 看讲义</button>
-        </div>
-      </div>
-    </div>
-    <div class="srs-bar">
-      <button class="srs-btn srs-hard" onclick="rateCard('${c.id}','hard')">不熟 (明天)</button>
-      <button class="srs-btn srs-vague" onclick="rateCard('${c.id}','vague')">模糊 (1天)</button>
-      <button class="srs-btn srs-easy" onclick="rateCard('${c.id}','easy')">掌握 (${SRS_INTERVALS[nextStage]}天)</button>
-      <button class="srs-btn" onclick="if(state.favCards['${c.id}'])delete state.favCards['${c.id}'];else state.favCards['${c.id}']=1;saveState();renderStudy();">${isFav?'★ 已收藏':'☆ 收藏'}</button>
-    </div>`;
+  if (!deck.length) { main.innerHTML = `<div class="card-box" style="display:flex;align-items:center;justify-content:center;color:var(--muted);">${v1==='today_review'?'🎉 今日待复习已清空！':'当前筛选下暂无卡片。'}</div>`; return; }
+  if (cardIdx>=deck.length) cardIdx=0; if (cardIdx<0) cardIdx=deck.length-1;
+  const c=deck[cardIdx], srs=state.cardSrs[c.id], isFav=!!state.favCards[c.id], nextStage=srs?Math.min(SRS_INTERVALS.length-1,srs.stage||0):0;
+  const chainHtml=(c.chainSteps||[]).length?`<div class="chain-wrap">${c.chainSteps.map((st,idx)=>(idx<revealedChainSteps||clozeMode!=="all")?`${idx>0?'<div class="chain-arrow">↓</div>':''}<div class="chain-step">${idx+1}. ${renderClozeText(st)}</div>`:`${idx>0?'<div class="chain-arrow">↓</div>':''}<div class="chain-step locked" onclick="revealedChainSteps++;renderStudy();">点击展开第 ${idx+1} 步</div>`).join("")}</div>`:"";
+  const tableHtml=c.compareTable?`<div style="overflow-x:auto;"><table class="cmp-table"><thead><tr>${c.compareTable.headers.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${c.compareTable.rows.map(r=>`<tr>${r.map(cell=>`<td>${renderClozeText(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:"";
+  main.innerHTML = `<div class="card-box">
+    <div class="card-head"><div style="display:flex;gap:5px;flex-wrap:wrap;">${c._tag?`<span class="pill ${c._tagCls}">${esc(c._tag)}</span>`:''}<span class="pill pill-blue">${SUBJECT_NAMES[c.subject]||c.subject}</span><span class="pill">${esc(c.chapterTitle||('第'+c.chapter+'章'))}</span></div><span style="font-size:12px;color:var(--muted)">${cardIdx+1} / ${deck.length}</span></div>
+    <div class="card-title">${esc(c.title)}</div>
+    <div class="card-body ${clozeMode==='all'&&!revealAllBody?'masked-all':''}" onclick="if(clozeMode==='all'){revealAllBody=!revealAllBody;renderStudy();}">${renderClozeText(c.body)}</div>
+    ${chainHtml}${tableHtml}${c.tip?`<div class="card-tip">💡 ${renderClozeText(c.tip)}</div>`:''}
+    <div class="card-foot"><span>📖 ${esc(c.sourcePage||"")}</span><div style="display:flex;gap:6px;"><button class="btn btn-sm" onclick="cardIdx--;revealedChainSteps=1;revealAllBody=false;renderStudy();">‹ 上一张</button><button class="btn btn-sm" onclick="cardIdx++;revealedChainSteps=1;revealAllBody=false;renderStudy();">下一张 ›</button><button class="btn btn-sm" onclick="setStudyView('lecture')">📖 看讲义</button></div></div>
+  </div>
+  <div class="srs-bar">
+    <button class="srs-btn srs-hard" onclick="rateCard('${c.id}','hard')">不熟 (明天)</button>
+    <button class="srs-btn srs-vague" onclick="rateCard('${c.id}','vague')">模糊 (1天)</button>
+    <button class="srs-btn srs-easy" onclick="rateCard('${c.id}','easy')">掌握 (${SRS_INTERVALS[nextStage]}天)</button>
+    <button class="srs-btn" onclick="if(state.favCards['${c.id}'])delete state.favCards['${c.id}'];else state.favCards['${c.id}']=1;saveState();renderStudy();">${isFav?'★ 已收藏':'☆ 收藏'}</button>
+  </div>`;
 }
 window.rateCard = (cid, g) => {
   recordCardReview(cid, g, false); revealedChainSteps=1; revealAllBody=false;
-  if (document.getElementById("sLvl1").value==="today_review") cardIdx = Math.min(cardIdx, Math.max(0, getReviewQueue().length-1));
-  else cardIdx++;
+  if (document.getElementById("sLvl1").value==="today_review") cardIdx=Math.min(cardIdx,Math.max(0,getReviewQueue().length-1)); else cardIdx++;
   renderPlanStrip(); renderStudy();
 };
 
-// ===== TEST TAB =====
+// ===== TAB 2: PRACTICE TEST (instant single check + batch submit) =====
 function initTestSelectors() {
-  document.getElementById("tLvl1").innerHTML = [`<option value="all_306">📝 全真套卷 (306)</option>`]
-    .concat(CATALOG.subjects.map(s => `<option value="${s.id}" ${s.id==='physio'?'selected':''}>${s.icon} ${s.name}</option>`)).join("");
+  document.getElementById("tLvl1").innerHTML = [`<option value="all">全部科目</option>`]
+    .concat(CATALOG.subjects.map(s=>`<option value="${s.id}" ${s.id==='physio'?'selected':''}>${s.icon} ${s.name}</option>`)).join("");
+  document.getElementById("exYearSel").innerHTML = EXAM_INDEX.map(e=>`<option value="${e.year}">${e.year} 年 306 真题（${e.total}题）</option>`).join("");
   onTestLvl1(false);
 }
-window.setTestMode = (m, doR=true) => {
-  testMode=m; testSubmitted=false; testDraft={}; testFlags={}; clearInterval(examTimer);
-  document.querySelectorAll("#testModeChips .chip").forEach(c => c.classList.toggle("active", c.dataset.mode===m));
-  if (m==="exam") document.getElementById("tLvl1").value="all_306";
-  else if (document.getElementById("tLvl1").value==="all_306") document.getElementById("tLvl1").value="physio";
-  onTestLvl1(doR);
-};
-window.setQSource = s => { qSource=s; testSubmitted=false; document.querySelectorAll("#srcChips .chip").forEach(c=>c.classList.toggle("active",c.dataset.src===s)); renderTest(); };
+window.setQSource = s => { qSource=s; testSubmitted=false; testChecked={}; document.querySelectorAll("#srcChips .chip").forEach(c=>c.classList.toggle("active",c.dataset.src===s)); renderTest(); };
 window.onTestLvl1 = (doR=true) => {
   const v1=document.getElementById("tLvl1").value, t2=document.getElementById("tLvl2"), t3=document.getElementById("tLvl3");
-  if (testMode==="exam") {
-    t2.classList.remove("hidden"); t2.innerHTML = EXAM_INDEX.map(e=>`<option value="${e.year}">${e.year}年 306真题（${e.total}题）</option>`).join("");
-    t3.classList.remove("hidden"); t3.innerHTML = `<option value="all">整卷165题（180分钟）</option><option value="physio">仅生理学（30分钟）</option>`;
-  } else {
-    t2.classList.add("hidden"); t3.classList.remove("hidden");
-    t3.innerHTML = `<option value="all">全部题型</option><option value="A">A型单选</option><option value="B">B型配伍</option><option value="X">X型多选</option>`;
-  }
+  if (v1==="physio" && CHAPTER_CACHE.physio) {
+    t2.classList.remove("hidden"); t2.innerHTML = `<option value="all">全部章节</option>` + CHAPTER_CACHE.physio.map(c=>`<option value="${c.chapter}">第${c.chapter}章 ${esc(c.title)}</option>`).join("");
+  } else t2.classList.add("hidden");
+  t3.innerHTML = `<option value="all">全部题型</option><option value="A">A型单选</option><option value="B">B型配伍</option><option value="X">X型多选</option>`;
   if (doR) renderTest();
 };
-function getFilteredQuestions() {
-  if (testMode==="exam") {
-    const yr=Number(document.getElementById("tLvl2").value)||2026, scope=document.getElementById("tLvl3").value;
-    const ex=EXAMS[yr]; if (!ex) return [];
-    return scope==="physio" ? ex.questions.filter(q=>q.subject==="physio") : ex.questions;
-  }
-  const v1=document.getElementById("tLvl1").value, v3=document.getElementById("tLvl3").value;
+function renderTest() {
+  const v1=document.getElementById("tLvl1").value, v2=document.getElementById("tLvl2").value, v3=document.getElementById("tLvl3").value;
   let qs = ALL_QUESTIONS.slice();
-  if (v1!=="all_306") qs = qs.filter(q=>q.subject===v1);
+  if (v1!=="all") qs = qs.filter(q=>q.subject===v1);
+  if (v1==="physio" && v2 && v2!=="all") qs = qs.filter(q=>String(q.chapter)===String(v2));
   if (v3 && v3!=="all") qs = qs.filter(q=>q.type===v3);
   if (qSource!=="all") qs = qs.filter(q=>q.source===qSource);
-  return qs;
-}
-function renderTest() {
-  testQuestions = getFilteredQuestions();
+  testQuestions = qs;
   const body = document.getElementById("testBody");
-  if (!testQuestions.length) { body.innerHTML=`<div class="panel" style="text-align:center;color:var(--muted);padding:28px;">当前筛选下暂无题目。</div>`; return; }
-  let hdr = `<div class="panel no-print" style="margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
-    <div><strong>共 ${testQuestions.length} 题</strong>${testMode==="exam"?` <span class="pill pill-blue" id="examClock">⏱ ${formatClock(examRemainSec||10800)}</span>`:''}</div>
+  if (!qs.length) { body.innerHTML=`<div class="panel" style="text-align:center;color:var(--muted);padding:28px;">当前筛选下暂无题目。</div>`; return; }
+  const hdr = `<div class="panel no-print" style="margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+    <strong>共 ${qs.length} 题（展示前 60 题，点选项即可作答并查看教材原文）</strong>
     <div style="display:flex;gap:6px;">
-      ${testMode==="exam"&&!testSubmitted?`<button class="btn btn-sm" onclick="startExamTimer()">开始计时</button>`:''}
-      ${!testSubmitted?`<button class="btn btn-sm btn-primary" onclick="submitTest()">一键交卷判分</button>`:`<button class="btn btn-sm" onclick="testSubmitted=false;testDraft={};renderTest();">重做本组</button>`}
+      <button class="btn btn-sm btn-primary" onclick="submitPractice()">批量判分</button>
+      <button class="btn btn-sm" onclick="testSubmitted=false;testDraft={};testChecked={};renderTest();">重置</button>
     </div></div>`;
-  if (testSubmitted) {
+  body.innerHTML = hdr + qs.slice(0, 60).map(q => renderInteractiveQ(q, "test")).join("");
+}
+function renderInteractiveQ(q, scope) {
+  const isX = q.type==="X";
+  const draft = scope==="exam" ? examDraft : testDraft;
+  const elimMap = scope==="exam" ? examElim : testElim;
+  const done = scope==="exam" ? examSubmitted : (testSubmitted || !!testChecked[q.id]);
+  const pick = draft[q.id] || "", elim = elimMap[q.id] || {};
+  const srcLbl = { past_paper:"历年真题", textbook_drill:"大纲训练", ttsx_bank:"讲义配套题", user_import:"我的题库" }[q.source] || q.source;
+  const optsHtml = ["A","B","C","D","E"].filter(k=>q.options&&q.options[k]).map(k=>{
+    const p=pick.includes(k), a=(q.answer||"").includes(k);
+    let cls=""; if(!done&&p)cls="selected"; if(done){if(a&&p)cls="right";else if(a&&!p)cls=isX?"missed":"right";else if(!a&&p)cls="wrong";}
+    const mk=(!done&&isX)?`<span class="elim-group" onclick="event.stopPropagation()">${["✓","✗","?"].map(m=>`<button class="elim-btn ${elim[k]===m?'on':''}" onclick="toggleElim('${scope}','${q.id}','${k}','${m}')">${m}</button>`).join("")}</span>`:"";
+    return `<div class="q-opt ${cls}" onclick="pickQ('${scope}','${q.id}','${k}',${isX})"><strong>${k}.</strong><span>${esc(q.options[k])}</span>${mk}</div>`;
+  }).join("");
+  const status = done ? (pick===q.answer?`<span class="pill pill-ok">✔ 正确</span>`:(isX&&pick&&pick.split("").every(ch=>q.answer.includes(ch))?`<span class="pill pill-warn">⚠ 漏选</span>`:`<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`)) : "";
+  return `<div class="q-card" id="${scope}_q_${q.id}">
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+      <span class="pill pill-blue">${q.year}·#${q.num}·${q.type}型</span>
+      <span class="pill">${SUBJECT_NAMES[q.subject]||q.subject}</span>
+      <span class="pill pill-teal">${srcLbl}</span>${status}
+      ${!done && scope==="test" ? `<button class="btn btn-sm" style="margin-left:auto;" onclick="checkSingleQ('${q.id}')">查看答案与解析</button>` : ''}
+      ${!done && scope==="exam" ? `<button class="btn btn-sm" style="margin-left:auto;" onclick="examFlags['${q.id}']=!examFlags['${q.id}'];renderExamRoom();">${examFlags[q.id]?'🚩 已标待查':'标记待查'}</button>` : ''}
+    </div>
+    <div class="q-stem">${esc(q.stem)}</div>
+    ${optsHtml}
+    ${done ? renderExplainHTML(q) : ''}
+  </div>`;
+}
+window.pickQ = (scope, qid, k, isX) => {
+  const draft = scope==="exam" ? examDraft : testDraft;
+  if (scope==="exam" && examSubmitted) return;
+  if (scope==="test" && (testSubmitted || testChecked[qid])) return;
+  if (isX) { let a=(draft[qid]||"").split("").filter(Boolean); a=a.includes(k)?a.filter(x=>x!==k):a.concat(k); a.sort(); draft[qid]=a.join(""); }
+  else { draft[qid]=k; if(scope==="test") checkSingleQ(qid); }
+  scope==="exam" ? renderExamRoom() : renderTest();
+};
+window.toggleElim = (scope, qid, k, m) => {
+  const em = scope==="exam" ? examElim : testElim;
+  if (!em[qid]) em[qid] = {}; em[qid][k] = em[qid][k]===m ? "" : m;
+  scope==="exam" ? renderExamRoom() : renderTest();
+};
+window.checkSingleQ = qid => {
+  testChecked[qid] = true;
+  const q = Q_MAP[qid]; if (q) recordAnswerOutcome(q, testDraft[qid]||"");
+  renderTest();
+};
+function recordAnswerOutcome(q, pick) {
+  const today = todayStr(), ok = pick === q.answer;
+  if (!state.qStats[q.id]) state.qStats[q.id] = { attempts:0, correct:0 };
+  state.qStats[q.id].attempts++;
+  if (ok) {
+    state.qStats[q.id].correct++;
+    if (state.wrongMap[q.id] && !state.wrongMap[q.id].cleared) {
+      state.wrongMap[q.id].streak = (state.wrongMap[q.id].streak||0)+1;
+      if (state.wrongMap[q.id].streak >= 3) state.wrongMap[q.id].cleared = true;
+    }
+  } else {
+    const w = state.wrongMap[q.id] || { count:0, streak:0, reason:q.type==='X'?'X型漏选多选':'概念盲区', cleared:false };
+    w.count++; w.streak=0; w.cleared=false; w.lastDate=today; w.myAns=pick||"未答"; state.wrongMap[q.id]=w;
+    (q.cardIds||[]).forEach(cid=>recordCardReview(cid,"hard",true));
+  }
+  saveState();
+}
+window.submitPractice = () => {
+  testSubmitted = true; testQuestions.slice(0,60).forEach(q=>recordAnswerOutcome(q, testDraft[q.id]||""));
+  renderPlanStrip(); renderTest(); toast("已完成判分，错题已自动入错题本");
+};
+
+// ===== TAB 3: DEDICATED 真题考试 ROOM =====
+function formatClock(sec) { return `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`; }
+window.resetExamRoom = () => {
+  clearInterval(examTimer); examSubmitted=false; examDraft={}; examElim={}; examFlags={};
+  const sc = document.getElementById("exScopeSel").value;
+  examRemainSec = sc==="all"?10800:(sc==="intmed"?2700:(sc==="surgery"?2400:1800));
+  document.getElementById("examClock").textContent = "⏱ " + formatClock(examRemainSec);
+  renderExamRoom();
+};
+window.startExamTimer = () => {
+  clearInterval(examTimer);
+  examTimer = setInterval(()=>{ examRemainSec--; document.getElementById("examClock").textContent="⏱ "+formatClock(Math.max(0,examRemainSec)); if(examRemainSec<=0){clearInterval(examTimer);submitExamRoom();} },1000);
+  toast("⏱ 已开始真题模考计时");
+};
+window.submitExamRoom = () => {
+  clearInterval(examTimer); examSubmitted = true;
+  examQuestions.forEach(q=>recordAnswerOutcome(q, examDraft[q.id]||""));
+  renderPlanStrip(); renderExamRoom(); toast("交卷完成！成绩与教材原文解析已生成");
+};
+function renderExamRoom() {
+  const yr = Number(document.getElementById("exYearSel").value) || 2026;
+  const scope = document.getElementById("exScopeSel").value;
+  const ex = EXAMS[yr];
+  const body = document.getElementById("examBody");
+  if (!ex) { body.innerHTML=`<div class="panel">暂无该年份真题。</div>`; return; }
+  examQuestions = scope==="all" ? ex.questions : ex.questions.filter(q=>q.subject===scope);
+
+  let scoreHtml = "";
+  if (examSubmitted) {
     let right=0, tot=0, earn=0; const byS={};
-    testQuestions.forEach(q=>{ const sc=scoreOfQuestion(q); tot+=sc; if(!byS[q.subject])byS[q.subject]={c:0,t:0}; byS[q.subject].t++; if((testDraft[q.id]||"")===q.answer){right++;earn+=sc;byS[q.subject].c++;} });
-    hdr += `<div class="panel" style="margin-bottom:12px;border-color:var(--primary);">
-      <div style="font-size:17px;font-weight:800;color:var(--primary);">得分：${earn} / ${tot}（正确 ${right}/${testQuestions.length}，${Math.round(right/testQuestions.length*100)}%）</div>
+    examQuestions.forEach(q=>{ const sc=scoreOfQuestion(q); tot+=sc; if(!byS[q.subject])byS[q.subject]={c:0,t:0}; byS[q.subject].t++; if((examDraft[q.id]||"")===q.answer){right++;earn+=sc;byS[q.subject].c++;} });
+    scoreHtml = `<div class="panel" style="margin-bottom:12px;border-color:var(--primary);">
+      <div style="font-size:19px;font-weight:800;color:var(--primary);">🏆 ${yr} 年真题成绩：${earn} / ${tot} 分（正确 ${right}/${examQuestions.length}，${Math.round(right/Math.max(1,examQuestions.length)*100)}%）</div>
       <div style="margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;">
         ${Object.keys(byS).map(s=>`<div class="stat-row"><label>${SUBJECT_NAMES[s]||s}</label><div class="mini-bar mb-green"><span style="width:${Math.round(byS[s].c/byS[s].t*100)}%"></span></div><span>${byS[s].c}/${byS[s].t}</span></div>`).join("")}
       </div></div>`;
   }
-  const sheet = testMode==="exam" ? `<div class="panel" style="margin-bottom:12px;"><div class="sheet-grid">${testQuestions.map(q=>{
-    let cls=""; if(testSubmitted)cls=(testDraft[q.id]===q.answer)?"ok":"err"; else if(testFlags[q.id])cls="flag"; else if(testDraft[q.id])cls="done";
-    return `<div class="sheet-num ${cls}" onclick="document.getElementById('qbox_${q.id}').scrollIntoView({behavior:'smooth',block:'center'})">${q.num}</div>`;
-  }).join("")}</div></div>` : "";
-  body.innerHTML = hdr + sheet + testQuestions.slice(0, testMode==="exam"?165:80).map(renderQ).join("");
+  const sheetHtml = `<details class="panel" open style="margin-bottom:12px;">
+    <summary style="cursor:pointer;font-weight:700;font-size:13px;">📋 答题卡（已答 ${Object.keys(examDraft).filter(k=>examDraft[k]).length}/${examQuestions.length} · 点击题号跳转）</summary>
+    <div class="sheet-grid" style="margin-top:8px;">${examQuestions.map(q=>{
+      let cls=""; if(examSubmitted)cls=(examDraft[q.id]===q.answer)?"ok":"err"; else if(examFlags[q.id])cls="flag"; else if(examDraft[q.id])cls="done";
+      return `<div class="sheet-num ${cls}" onclick="document.getElementById('exam_q_${q.id}').scrollIntoView({behavior:'smooth',block:'center'})">${q.num}</div>`;
+    }).join("")}</div></details>`;
+  body.innerHTML = scoreHtml + sheetHtml + examQuestions.map(q=>renderInteractiveQ(q,"exam")).join("");
 }
-function renderQ(q) {
-  const isX = q.type==="X", pick = testDraft[q.id]||"", elim = testElim[q.id]||{};
-  const srcLbl = { past_paper:"历年真题", textbook_drill:"大纲训练", ttsx_bank:"讲义配套题", user_import:"我的题库" }[q.source] || q.source;
-  return `<div class="q-card" id="qbox_${q.id}">
-    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-      <span class="pill pill-blue">${q.year}·#${q.num}·${q.type}型</span>
-      <span class="pill">${SUBJECT_NAMES[q.subject]||q.subject}</span>
-      <span class="pill pill-teal">${srcLbl}</span>
-      ${testSubmitted ? (pick===q.answer ? `<span class="pill pill-ok">✔ 正确</span>` : `<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`) : ''}
-    </div>
-    <div class="q-stem">${esc(q.stem)}</div>
-    ${["A","B","C","D","E"].filter(k=>q.options&&q.options[k]).map(k=>{
-      const p=pick.includes(k), a=(q.answer||"").includes(k);
-      let cls=""; if(!testSubmitted&&p)cls="selected"; if(testSubmitted){if(a&&p)cls="right";else if(a&&!p)cls=isX?"missed":"right";else if(!a&&p)cls="wrong";}
-      const mk=(!testSubmitted&&isX)?`<span class="elim-group" onclick="event.stopPropagation()">${["✓","✗","?"].map(m=>`<button class="elim-btn ${elim[k]===m?'on':''}" onclick="if(!testElim['${q.id}'])testElim['${q.id}']={};testElim['${q.id}']['${k}']=testElim['${q.id}']['${k}']==='${m}'?'':'${m}';renderTest();">${m}</button>`).join("")}</span>`:"";
-      return `<div class="q-opt ${cls}" onclick="pickOpt('${q.id}','${k}',${isX})"><strong>${k}.</strong><span>${esc(q.options[k]||"")}</span>${mk}</div>`;
-    }).join("")}
-    ${testSubmitted?`<div style="margin-top:6px;padding:8px 10px;border-radius:8px;background:var(--surface-2);font-size:12.5px;"><strong>答案：${q.answer}</strong> ${q.sourcePage?'· 📖 '+esc(q.sourcePage):''}${q.explanation?'<div style="margin-top:4px;">'+esc(q.explanation)+'</div>':''}</div>`:''}
-  </div>`;
-}
-window.pickOpt = (qid, k, isX) => {
-  if (testSubmitted) return;
-  if (isX) { let a=(testDraft[qid]||"").split("").filter(Boolean); a=a.includes(k)?a.filter(x=>x!==k):a.concat(k); a.sort(); testDraft[qid]=a.join(""); }
-  else testDraft[qid]=k;
-  renderTest();
-};
-function formatClock(sec) { return `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`; }
-window.startExamTimer = () => {
-  clearInterval(examTimer); examRemainSec = document.getElementById("tLvl3").value==="physio"?1800:10800;
-  examTimer = setInterval(()=>{ examRemainSec--; const el=document.getElementById("examClock"); if(el)el.textContent="⏱ "+formatClock(Math.max(0,examRemainSec)); if(examRemainSec<=0){clearInterval(examTimer);submitTest();} },1000);
-};
-window.submitTest = () => {
-  clearInterval(examTimer); testSubmitted=true; const today=todayStr();
-  testQuestions.forEach(q=>{
-    const ok=(testDraft[q.id]||"")===q.answer;
-    if(!state.qStats[q.id])state.qStats[q.id]={attempts:0,correct:0};
-    state.qStats[q.id].attempts++;
-    if(ok){ state.qStats[q.id].correct++; if(state.wrongMap[q.id]&&!state.wrongMap[q.id].cleared){ state.wrongMap[q.id].streak=(state.wrongMap[q.id].streak||0)+1; if(state.wrongMap[q.id].streak>=3)state.wrongMap[q.id].cleared=true; } }
-    else { const w=state.wrongMap[q.id]||{count:0,streak:0,reason:q.type==='X'?'X型漏选多选':'概念盲区',cleared:false}; w.count++; w.streak=0; w.cleared=false; w.lastDate=today; w.myAns=testDraft[q.id]||"未答"; state.wrongMap[q.id]=w; (q.cardIds||[]).forEach(cid=>recordCardReview(cid,"hard",true)); }
-  });
-  saveState(); renderPlanStrip(); renderTest();
-};
 
-// ===== WRONG TAB =====
+// ===== TAB 4: WRONG & FAV =====
 window.setWrongTab = t => { wrongTab=t; document.querySelectorAll("#wrongTabChips .chip").forEach(c=>c.classList.toggle("active",c.dataset.wtab===t)); renderWrong(); };
 function renderWrong() {
   const body = document.getElementById("wrongBody"), rf = document.getElementById("wrongReasonFilter").value;
@@ -895,38 +968,48 @@ function renderWrong() {
     <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;"><span class="pill pill-blue">${q.year}·#${q.num}</span><span class="pill pill-high">错${w.count}次·连对${w.streak||0}/3</span>
     <select style="margin-left:auto;padding:2px 6px;border:1px solid var(--border);border-radius:6px;background:var(--surface);font-size:12px;" onchange="state.wrongMap['${qid}'].reason=this.value;saveState();">${REASON_LIST.map(r=>`<option value="${r}" ${w.reason===r?'selected':''}>${r}</option>`).join("")}</select></div>
     <div class="q-stem">${esc(q.stem)}</div>
-    <div style="font-size:12.5px;color:var(--muted);">我选：<strong style="color:var(--bad)">${esc(w.myAns||"—")}</strong> ｜ 答案：<strong style="color:var(--ok)">${q.answer}</strong></div></div>`; }).join("") : `<div class="panel" style="color:var(--muted);text-align:center;">暂无记录。</div>`;
+    <div style="font-size:12.5px;color:var(--muted);">我选：<strong style="color:var(--bad)">${esc(w.myAns||"—")}</strong></div>
+    ${renderExplainHTML(q)}</div>`; }).join("") : `<div class="panel" style="color:var(--muted);text-align:center;">暂无记录。</div>`;
 }
 
-// ===== SETTINGS =====
+// ===== TAB 5: SETTINGS =====
 function renderSettings() {
   document.getElementById("userBankCount").textContent = `已导入 ${state.userBank.length} 题`;
-  document.getElementById("cfgWorkerUrl").value = state.cloudSync.workerUrl||"";
-  document.getElementById("cfgSyncId").value = state.cloudSync.syncId||"";
-  document.getElementById("cfgPasscode").value = state.cloudSync.passcode||"";
-  document.getElementById("cfgAiBase").value = state.aiConfig.baseUrl||"https://api.deepseek.com/v1";
-  document.getElementById("cfgAiModel").value = state.aiConfig.model||"deepseek-chat";
-  document.getElementById("cfgAiKey").value = state.aiConfig.apiKey||"";
-  const sp = document.getElementById("statsPanel");
-  const totalLec = CATALOG.subjects.reduce((a,s)=>a+(s.lectureCount||0),0);
-  const totalCards = CATALOG.subjects.reduce((a,s)=>a+(s.cardCount||0),0);
-  sp.innerHTML = `<div class="side-title">📌 v0.2 全科融合数据总览</div>
+  cfgWorkerUrl.value=state.cloudSync.workerUrl||""; cfgSyncId.value=state.cloudSync.syncId||""; cfgPasscode.value=state.cloudSync.passcode||"";
+  cfgAiBase.value=state.aiConfig.baseUrl||"https://api.deepseek.com/v1"; cfgAiModel.value=state.aiConfig.model||"deepseek-chat"; cfgAiKey.value=state.aiConfig.apiKey||"";
+  const totalLec=CATALOG.subjects.reduce((a,s)=>a+(s.lectureCount||0),0), totalCards=CATALOG.subjects.reduce((a,s)=>a+(s.cardCount||0),0);
+  const lecQs = Object.values(LEC_CACHE).reduce((a,p)=>a+(p.lectures||[]).reduce((b,l)=>b+(l.questions||[]).length,0),0);
+  statsPanel.innerHTML = `<div class="side-title">📌 v0.3 全科教材锚定版数据总览</div>
     <ul style="font-size:12.5px;color:var(--muted);padding-left:18px;margin:4px 0;">
-      <li><strong>6 科电子讲义</strong>：共 <strong>${totalLec}</strong> 份（含生理/生化/病理/内科含诊断/外科/人文 + 5 科易错小结）</li>
-      <li><strong>6 科考点闪卡</strong>：共 <strong>${totalCards}</strong> 张（支持 4 档遮罩 + 严格 1/3/7/15/30 天 SRS）</li>
-      <li><strong>思维导图目录</strong>：生理 51 节点 + 病理 38 节点（书签树 + 隐藏叶节点自测）</li>
-      <li><strong>题库总量</strong>：2024/2026 真题 330 题 + 大纲训练 ${DRILLS.length} 题 + 讲义配套题 ${TTSX_QS.length} 题</li>
+      <li><strong>6 科电子讲义</strong>：${totalLec} 份（已按原 PDF 红/加粗标记智能挖空，考情分值已独立折叠不挖空）</li>
+      <li><strong>讲义内嵌真题</strong>：${lecQs} 道（已转为可交互选择题）</li>
+      <li><strong>总题库</strong>：2024/2026 真题 330 题 + 大纲训练 ${DRILLS.length} 题 + 27内部题库 ${TTSX_QS.length} 题</li>
+      <li><strong>考点闪卡</strong>：${totalCards} 张（严格 1/3/7/15/30 天艾宾浩斯）</li>
+      <li><strong>思维导图</strong>：5 科共 229 个三级书签节点</li>
     </ul>`;
 }
+window.askAi = async qid => {
+  const q = Q_MAP[qid]; const out = document.getElementById(`aiRes_${qid}`); if (!out) return;
+  if (!state.aiConfig.apiKey) { out.textContent = "请先在「同步与设置」填写你自己的 API Key。"; return; }
+  out.textContent = "思考中…";
+  try {
+    const res = await fetch(state.aiConfig.baseUrl.replace(/\/$/,"")+"/chat/completions", {
+      method:"POST", headers:{"Content-Type":"application/json","Authorization":"Bearer "+state.aiConfig.apiKey},
+      body: JSON.stringify({ model:state.aiConfig.model, messages:[{role:"user",content:`你是西医综合306辅导老师，请简明解析：\n${q.stem}\n${JSON.stringify(q.options)}\n参考答案：${q.answer}`}] })
+    });
+    const j = await res.json();
+    out.textContent = (j.choices&&j.choices[0]&&j.choices[0].message.content)||JSON.stringify(j);
+  } catch(e) { out.textContent = "请求失败：" + e.message; }
+};
 window.saveCloudCfg = () => { state.cloudSync={workerUrl:cfgWorkerUrl.value.trim(),syncId:cfgSyncId.value.trim(),passcode:cfgPasscode.value.trim()}; saveState(); toast("云同步配置已保存"); };
 window.saveAiCfg = () => { state.aiConfig={baseUrl:cfgAiBase.value.trim(),model:cfgAiModel.value.trim(),apiKey:cfgAiKey.value.trim()}; saveState(); toast("AI 设置已保存"); };
 window.downloadTemplate = fmt => {
-  const c = fmt==="json" ? JSON.stringify([{subject:"physio",chapter:1,type:"A",stem:"示例题干",options:{A:"A",B:"B",C:"C",D:"D"},answer:"B"}],null,2) : "subject,chapter,type,stem,A,B,C,D,answer\nphysio,1,A,示例,A,B,C,D,B";
+  const c = fmt==="json" ? JSON.stringify([{subject:"physio",chapter:1,type:"A",stem:"示例",options:{A:"A",B:"B",C:"C",D:"D"},answer:"B"}],null,2) : "subject,chapter,type,stem,A,B,C,D,answer\nphysio,1,A,示例,A,B,C,D,B";
   const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([c],{type:"text/plain"})); a.download=`306_模板.${fmt}`; a.click();
 };
-function normImp(arr) { return arr.map((x,i)=>({id:x.id||`imp_${Date.now()}_${i}`,year:Number(x.year)||2026,num:i+1,type:(x.type||"A").toUpperCase(),subject:x.subject||"physio",chapter:Number(x.chapter)||1,stem:x.stem||"",options:x.options||{A:x.A||"",B:x.B||"",C:x.C||"",D:x.D||""},answer:String(x.answer||"").toUpperCase().replace(/[^A-D]/g,""),source:"user_import",explanation:x.explanation||"",cardIds:[]})).filter(q=>q.stem&&q.answer); }
-window.importUserBankFile = ev => { const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>{ try { const txt=r.result.trim(); const arr=f.name.endsWith(".json")?JSON.parse(txt):txt.split(/\r?\n/).slice(1).map(ln=>{const c=ln.split(",");const h=txt.split(/\r?\n/)[0].split(",");const o={};h.forEach((k,i)=>o[k.trim()]=(c[i]||"").trim());return o;}); const n=normImp(arr); state.userBank=state.userBank.concat(n); saveState(); rebuildIndexes(); renderSettings(); toast(`已导入 ${n.length} 题`); } catch(e){toast("失败："+e.message);} }; r.readAsText(f,"utf-8"); };
-window.importUserBankPaste = () => { try { const n=normImp(JSON.parse(pasteBankInp.value.trim())); state.userBank=state.userBank.concat(n); saveState(); rebuildIndexes(); renderSettings(); toast(`已导入 ${n.length} 题`); } catch(e){toast("格式错误："+e.message);} };
+function normImp(arr) { return arr.map((x,i)=>({id:x.id||`imp_${Date.now()}_${i}`,year:Number(x.year)||2026,num:i+1,type:(x.type||"A").toUpperCase(),subject:x.subject||"physio",chapter:Number(x.chapter)||1,stem:x.stem||"",options:x.options||{A:x.A||"",B:x.B||"",C:x.C||"",D:x.D||""},answer:String(x.answer||"").toUpperCase().replace(/[^A-E]/g,""),source:"user_import",explanation:x.explanation||"",cardIds:[]})).filter(q=>q.stem&&q.answer); }
+window.importUserBankFile = ev => { const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>{ try{const txt=r.result.trim(); const arr=f.name.endsWith(".json")?JSON.parse(txt):txt.split(/\r?\n/).slice(1).map(ln=>{const c=ln.split(",");const h=txt.split(/\r?\n/)[0].split(",");const o={};h.forEach((k,i)=>o[k.trim()]=(c[i]||"").trim());return o;}); const n=normImp(arr); state.userBank=state.userBank.concat(n); saveState(); rebuildIndexes(); renderSettings(); toast(`已导入 ${n.length} 题`);}catch(e){toast("失败："+e.message);} }; r.readAsText(f,"utf-8"); };
+window.importUserBankPaste = () => { try{const n=normImp(JSON.parse(pasteBankInp.value.trim())); state.userBank=state.userBank.concat(n); saveState(); rebuildIndexes(); renderSettings(); toast(`已导入 ${n.length} 题`);}catch(e){toast("格式错误："+e.message);} };
 window.clearUserBank = () => { if(!confirm("确定清空我的题库？"))return; state.userBank=[]; saveState(); rebuildIndexes(); renderSettings(); };
 window.exportProgress = () => { const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"})); a.download=`kaoyan306_progress_${todayStr()}.json`; a.click(); };
 window.importProgress = ev => { const f=ev.target.files[0]; if(!f)return; const r=new FileReader(); r.onload=()=>{ try{state=Object.assign(state,JSON.parse(r.result));saveState();rebuildIndexes();renderPlanStrip();renderStudy();renderSettings();toast("进度已恢复");}catch(e){toast("失败："+e.message);} }; r.readAsText(f,"utf-8"); };

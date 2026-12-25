@@ -20,12 +20,13 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "第1章 · 书 p10（PDF p33）",
+      "sourcePage": "《生理学》第10版 第1章《绪论》· 书 p10（PDF p33）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：C. 反馈信息",
       "cardIds": [
         "phy_01_03"
-      ]
+      ],
+      "textbookQuote": "这样，在控 制部分和受控部分之间形成一种反馈控制系统的闭环联系。机体的控制系统也类似这样一个自动控 制的闭环系统，如神经中枢就好比控制部分，效应器就好比受控部分，效应器的活动状态可被各式各 样的感受器即监测装置所监测。受控部分通过监测装置发出的信息反过来影响控制部分的活动称为 反馈（feedback）。"
     },
     {
       "id": "2024_002",
@@ -43,13 +44,14 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第2章 · 书 p28（PDF p51）",
+      "sourcePage": "《生理学》第10版 第2章《细胞的基本功能》· 书 p39（PDF p62）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. ≥绝对不应期",
       "cardIds": [
         "phy_02_04",
         "phy_02_03"
-      ]
+      ],
+      "textbookQuote": "但在心肌细胞， 由于动作电位的时程较长，可在相对不应 期后出现超常期。（1） 绝对不应期：相当于动作电位的锋 电位或其主体部分。这段时间，无论施加多强的刺激也不能使细胞再次兴奋，称为绝对不应期（absolute refractory period，ARP）。"
     },
     {
       "id": "2024_003",
@@ -67,12 +69,13 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "第2章 · 书 p48（PDF p71）",
+      "sourcePage": "《生理学》第10版 第2章《细胞的基本功能》· 书 p48（PDF p71）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：B. 收缩产生的张力减小",
       "cardIds": [
         "phy_02_06"
-      ]
+      ],
+      "textbookQuote": "后负荷在理论上为零时肌肉缩短速度最大，称为最大缩短速度（Vmax），表现为等张收缩；随着后负荷的增大，表现为先等长收缩后等张收缩；当后负荷增加到使肌肉不能缩短时，肌肉产生的 张力达到最大，称为最大收缩张力（P0），表现为等长收缩。"
     },
     {
       "id": "2024_004",
@@ -90,12 +93,13 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第3章 · 书 p68（PDF p91）",
+      "sourcePage": "《生理学》第10版 第3章《血液》· 书 p71（PDF p94）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. 灭活FⅧa 和FⅤa",
       "cardIds": [
         "phy_03_03"
-      ]
+      ],
+      "textbookQuote": "但在生理性止血时， 每1ml 血浆所表现出的凝血酶活性很少超过8～10 个单位，这表明正常人体内有很强的抗凝血酶活 性。体内的生理性抗凝物质可分为丝氨酸蛋白酶抑制物、蛋白质C 系统和组织因子途径抑制物三类， 分别抑制激活的维生素K 依赖性凝血因子（FⅦa 除外）、激活的辅因子FⅤa 和FⅧa，以及外源性凝 血途径。"
     },
     {
       "id": "2024_005",
@@ -113,12 +117,13 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "第4章 · 书 p110（PDF p133）",
+      "sourcePage": "《生理学》第10版 第4章《血液循环》· 书 p116（PDF p139）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：D. 局部代谢产物",
       "cardIds": [
         "phy_04_04"
-      ]
+      ],
+      "textbookQuote": "当它们 收缩时，毛细血管关闭，导致毛细血管周围组织代谢产物积聚、O2 分压降低。而积聚的代谢产物和 低氧状态，尤其是后者可反过来引起局部后微动脉和毛细血管前括约肌舒张，于是毛细血管开放， 局部组织积聚的代谢产物被血流清除。接着后微动脉和毛细血管前括约肌又收缩，使毛细血管关 闭，如此周而复始。可见，血管舒缩活动主要与局部组织的代谢活动有关。"
     },
     {
       "id": "2024_006",
@@ -136,13 +141,14 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第4章 · 书 p94（PDF p117）",
+      "sourcePage": "《生理学》第10版 第4章《血液循环》· 书 p120（PDF p143）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. 心室肌收缩力减弱",
       "cardIds": [
         "phy_04_01",
         "phy_04_03"
-      ]
+      ],
+      "textbookQuote": "心迷走神经节后纤维末梢也释放ACh，作用于心肌细胞膜的M 型胆碱能受体（M 受体），引起心房肌收缩力减弱、心率减慢和房室传导速度减慢，即具有负性变力、负 性变时和负性变传导作用。由于心迷走神经纤维对心室肌的支配密度远低于其对心房肌的支配，故 刺激心迷走神经引起的心房肌收缩力减弱效应比心室肌明显得多。"
     },
     {
       "id": "2024_007",
@@ -160,12 +166,13 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "第5章 · 书 p153（PDF p176）",
+      "sourcePage": "《生理学》第10版 第5章《呼吸》· 书 p154（PDF p177）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：D. 红细胞糖酵解加强",
       "cardIds": [
         "phy_05_02"
-      ]
+      ],
+      "textbookQuote": "这种作用可能与2,3-DPG 与Hb 的β 链形成盐键，促使Hb 向T 型转变，以及 提高了细胞内H + 浓度，通过波尔效应降低Hb 对O2 的亲和力有关。慢性缺氧、贫血、高海拔低氧等 情况下，糖酵解加强，红细胞内2,3-DPG 增加，氧解离曲线右移，有利于HbO2 释放较多的O2，改善组 织的缺氧状态；"
     },
     {
       "id": "2024_008",
@@ -183,13 +190,14 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第6章 · 书 p168（PDF p191）",
+      "sourcePage": "《生理学》第10版 第6章《消化和吸收》· 书 p181（PDF p204）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. 促胰液素",
       "cardIds": [
         "phy_06_02",
         "phy_06_01"
-      ]
+      ],
+      "textbookQuote": "第六章 消化和吸收 181 （1） 促胰液素：促胰液素是历史上第一个被发现的激素，当酸性食糜进入小肠后，可刺激小肠黏 膜释放促胰液素。小肠上段黏膜含促胰液素较多，距幽门越远，含量越小。产生促胰液素的细胞为S 细胞。"
     },
     {
       "id": "2024_009",
@@ -207,12 +215,13 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "第7章 · 书 p198（PDF p221）",
+      "sourcePage": "《生理学》第10版 第7章《能量代谢与体温》· 书 p203（PDF p226）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：C. 200KJ/（㎡·h）",
       "cardIds": [
         "phy_07_01"
-      ]
+      ],
+      "textbookQuote": "例如：某受试者，男性， 20 岁，在基础状态下1 小时的耗氧量为14L，测算的体表面积为1.6m 2，其BMR 为 20.20kJ/L×14L/h÷1.6m 2=176.75kJ/（m 2·h） 临床上在评价基础代谢水平时，通常将实测值和表7-4 中对应的正常平均值进行比较，采用相对 值来表示，即： （7-4） 图7-2 体表面积测算图"
     },
     {
       "id": "2024_010",
@@ -230,12 +239,13 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第8章 · 书 p213（PDF p236）",
+      "sourcePage": "《生理学》第10版 第8章《尿的生成和排出》· 书 p230（PDF p253）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. 髓袢升支粗段",
       "cardIds": [
         "phy_08_02"
-      ]
+      ],
+      "textbookQuote": "此外，尿生成的全过程，包括肾小球的滤过、肾小管和集合管的重吸收和分泌，都受 神经和体液因素的调节。一、 神经调节 肾交感神经在肾脏内不仅支配肾血管，还支配肾小管上皮细胞和球旁细胞，对肾小管的支配以近 端小管、髓袢升支粗段和远曲小管为主。"
     },
     {
       "id": "2024_011",
@@ -253,12 +263,13 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第10章 · 书 p289（PDF p312）",
+      "sourcePage": "《生理学》第10版 第9章《感觉器官的功能》· 书 p245（PDF p268）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. 侧向抑制",
       "cardIds": [
         "phy_10_01"
-      ]
+      ],
+      "textbookQuote": "可见，侧向抑制能 加大刺激中心区和周边区之间神经元兴奋程度的差别、增 强感觉系统的分辨能力。它也是空间（两点）辨别的基础。四、 感觉系统的神经通路 机体内、外环境中的各种刺激由感受器感受并被转换成传入神经上的动作电位，然后通过特定的 神经通路传向特定的大脑皮层感觉区，进行整合处理和加工分析而形成某种感觉。"
     },
     {
       "id": "2024_012",
@@ -276,12 +287,13 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "第10章 · 书 p309（PDF p332）",
+      "sourcePage": "《生理学》第10版 第10章《神经系统的功能》· 书 p311（PDF p334）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：B. α传出冲动增加时，肌梭传入冲动增加",
       "cardIds": [
         "phy_10_03"
-      ]
+      ],
+      "textbookQuote": "而腱反射和肌紧张亢进则提示高位中枢有病变，因为牵张反射受高位中枢 的调控。（3） 腱器官及反牵张反射：如前述，肌梭是一种感受肌肉长度的感受器，其传入冲动对同一肌肉 的α 运动神经元起兴奋作用。除肌梭外，骨骼肌中还有一种能感受肌肉张力的感受器，称为腱器官 （tendon organ）。"
     },
     {
       "id": "2024_013",
@@ -299,10 +311,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生理学》第10版 第10章《神经系统的功能》· 书 p324（PDF p347）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 外侧区",
+      "cardIds": [],
+      "textbookQuote": "（一） 本能行为 1. 摄食行为 摄食行为是动物维持个体生存的基本活动。用埋藏电极刺激下丘脑外侧区可引 起动物多食，毁损该区则导致拒食，提示该区内存在摄食中枢（feeding center）；刺激下丘脑腹内侧核 可引起动物拒食，毁损此核则导致动物食欲和体重均增加，提示该区内存在饱中枢（satiety center）。"
     },
     {
       "id": "2024_014",
@@ -320,10 +333,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生理学》第10版 第11章《内分泌》· 书 p364（PDF p387）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. PTH",
+      "cardIds": [],
+      "textbookQuote": "PTH对肾脏的另一作用是可以激活肾脏1α- 羟化酶，催化25- 羟维生素D3 转变为活性更高的 1，25- 二羟维生素D3，间接调节钙、磷代谢。2. 对骨的作用 PTH可直接或间接作用于各种骨细胞，既促进骨形成（bone formation），又促 进骨吸收（bone resorption）。"
     },
     {
       "id": "2024_015",
@@ -341,12 +355,13 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "第11章 · 书 p339（PDF p362）",
+      "sourcePage": "《生理学》第10版 第11章《内分泌》· 书 p370（PDF p393）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：D. 反馈抑制ACTH 释放而导致肾上腺皮质萎缩",
       "cardIds": [
         "phy_11_04"
-      ]
+      ],
+      "textbookQuote": "临床上长期大剂量应用GC，可通过长反馈抑制下丘脑CRH 神经元及腺垂体ACTH 细胞，使 CRH 与ACTH 的合成和分泌减少，导致患者肾上腺皮质束状带和网状带的萎缩，分泌功能减退或停"
     },
     {
       "id": "2024_016",
@@ -364,12 +379,13 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "第12章 · 书 p386（PDF p409）",
+      "sourcePage": "《生理学》第10版 第12章《生殖》· 书 p390（PDF p413）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：C. 有排卵，有月经",
       "cardIds": [
         "phy_12_01"
-      ]
+      ],
+      "textbookQuote": "第十二章 生殖 390 5） 其他作用：促进钠、水排出，降低血管和消化道肌张力。因此，妊娠期妇女因体内孕激素水平 高易发生静脉曲张、痔疮、便秘、输卵管积液等。二、 月经周期及调控 （一） 月经及月经周期的概念 月经（menstruation）是指成年女性子宫内膜受卵巢周期性分泌激素的影响而发生周期性剥脱、 出血的现象。"
     },
     {
       "id": "2024_017",
@@ -389,8 +405,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. α-螺旋",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_018",
@@ -408,10 +425,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第3章《核酸的结构与功能》· 书 p71（PDF p100）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. lncRNA",
+      "cardIds": [],
+      "textbookQuote": "piRNA 主要存在哺乳动物生殖细胞和 干细胞中，通过与PIWI 蛋白家族成员结合形成piwi 复合物来调控基因沉默。2. 长非编码RNA（long non-coding RNA，lncRNA） 长非编码RNA 是一类长度为200～100 000 个核苷酸的RNA 分子。它们不编码任何蛋白质。"
     },
     {
       "id": "2024_019",
@@ -429,10 +447,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第6章《维生素》· 书 p104（PDF p133）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 泛酸",
+      "cardIds": [],
+      "textbookQuote": "维生素PP 的活 性形式为NAD + 和NADP +，两者是不需氧脱氢酶的辅因子；其缺乏可引起糙皮病。泛酸的活性形式是 辅酶A 及酰基载体蛋白质，是酰基转移酶的辅因子。生物素是天然的活性形式，是羧化酶的辅因子。维生素B6 的活性形式为磷酸吡哆醛，是氨基转移酶、氨基酸脱羧酶以及ALA 合酶的辅因子；"
     },
     {
       "id": "2024_020",
@@ -450,10 +469,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第17章《基因表达调控》· 书 p325（PDF p354）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 酶的泛素化修饰调节",
+      "cardIds": [],
+      "textbookQuote": "组蛋白的磷酸化修饰在细胞有丝分裂和减数分裂期间染色体 浓缩以及基因转录激活过程中发挥重要的调节作用。组蛋白乙酰化、磷酸化和甲基化修饰对染色质结构和功能的影响总结于表17-1。此外，组蛋白修饰 还包括泛素化修饰和ADP- 核糖基化等。各种不同修饰的效应可能是协同的，也可能是相反的；可能是同 时发生，也可能是在不同时刻；"
     },
     {
       "id": "2024_021",
@@ -471,10 +491,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第7章《糖代谢》· 书 p115（PDF p144）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 异柠檬酸脱氢酶",
+      "cardIds": [],
+      "textbookQuote": "由异柠檬酸脱 氢酶（isocitrate dehydrogenase）催化异柠檬酸氧化脱羧，生成α- 酮戊二酸（α-ketoglutarate）及CO2，脱 下的氢由NAD + 接受而形成NADH+H +。异柠檬酸脱氢酶是三羧酸循环的第二个关键酶，催化第一次 氧化脱羧反应，释出的CO2 可被视作乙酰CoA 的1 个碳原子氧化产物。"
     },
     {
       "id": "2024_022",
@@ -492,10 +513,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第8章《脂质代谢》· 书 p169（PDF p198）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 脂肪酸β氧化",
+      "cardIds": [],
+      "textbookQuote": "脂肪酸活化后进入线粒体，经脱氢、加水、再脱氢及硫解4 步反应的重复循环完成β- 氧化，生成 乙酰CoA，并最终彻底氧化，释放大量能量。肝β- 氧化生成的乙酰CoA 还能转化成酮体，经血液运输 至肝外组织利用。人体脂肪酸合成的主要场所是肝，基本原料乙酰CoA 需先羧化为丙二酸单酰CoA。"
     },
     {
       "id": "2024_023",
@@ -513,10 +535,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第10章《生物氧化》· 书 p206（PDF p235）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 天冬氨酸",
+      "cardIds": [],
+      "textbookQuote": "第二篇 代谢及其调节 206 制是FADH2 将NADH 携带的一对电子从内膜的细胞质侧直接传递给Q 进行氧化磷酸化，因此1 分 子的NADH 经此穿梭能产生1.5 分子ATP。图10-13 甘油-3- 磷酸穿梭 （2） 苹果酸- 天冬氨酸穿梭：肝、肾及心肌细胞中主要采用此机制将细胞质NADH 转运至线粒体呼 吸链。"
     },
     {
       "id": "2024_024",
@@ -534,10 +557,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第24章《基因诊断和基因治疗》· 书 p457（PDF p486）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 苯丙氨酸羟化酶缺陷",
+      "cardIds": [],
+      "textbookQuote": "苯丙酮尿症（phenylketonuria，PKU）主要是由于苯丙氨酸 羟化酶（phenylalanine hydroxylase，PAH）基因突变导致肝内苯丙氨酸羟化酶缺乏，进而使苯丙氨酸不能 转变为酪氨酸而产生的疾病。"
     },
     {
       "id": "2024_025",
@@ -555,10 +579,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第11章《核苷酸代谢》· 书 p220（PDF p249）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 腺苷酸代琥珀酸",
+      "cardIds": [],
+      "textbookQuote": "（2） IMP 转变生成AMP 和GMP：IMP 虽然不是核酸分子的主要组成单位，但它是嘌呤核苷酸合 成的前体或重要中间产物，IMP 可以分别转变成AMP 和GMP（图11-4）。IMP 转变为AMP 需要天冬 氨酸提供氨基，反应由GTP 提供能量；"
     },
     {
       "id": "2024_026",
@@ -576,10 +601,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第14章《DNA的合成》· 书 p269（PDF p298）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. DNA 聚合酶γ",
+      "cardIds": [],
+      "textbookQuote": "复制中呈 字母D 形状而得名。D 环复制的特点是复制起点不在双 链DNA 同一位点，内、外环复制有时序差别。真核生物的DNA pol γ 是线粒体催化DNA 复制的 DNA 聚合酶。20 世纪50 年代以前，只知道DNA 存在于 细胞核染色体中。"
     },
     {
       "id": "2024_027",
@@ -597,10 +623,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第17章《基因表达调控》· 书 p333（PDF p362）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 前体mRNA 的选择性剪接",
+      "cardIds": [],
+      "textbookQuote": "但是，参与拼 接的外显子可以不按照其在基因组内的线性分布次序拼接，内含子也可以不完全被切除，由此产生 了选择性剪接（见第十五章）。选择性剪接的结果是由同一条mRNA 前体产生了不同的成熟mRNA， 并由此产生了完全不同的蛋白质。这些蛋白质的功能可以完全不同，显示了基因调控对生物多样性 的决定作用。"
     },
     {
       "id": "2024_028",
@@ -618,10 +645,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第20章《细胞信号转导与疾病》· 书 p394（PDF p423）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. IP₃ /DAG-PKC 途径",
+      "cardIds": [],
+      "textbookQuote": "（一） G 蛋白偶联受体介导的信号转导途径具有相同的基本模式 不同的G 蛋白（不同的αβγ 组合）可与不同的下游分子组成信号转导途径。GPCR 介导的信 号传递可通过不同的途径产生不同的效应，但信号转导途径的基本模式大致相同，主要包括以下 几个步骤或阶段：①细胞外信号分子结合受体，通过别构效应将其激活。"
     },
     {
       "id": "2024_029",
@@ -639,10 +667,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第1章《细胞和组织的适应与损伤》· 书 p6（PDF p31）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 细胞器减少",
+      "cardIds": [],
+      "textbookQuote": "脂褐素是细胞内未被彻底消化的、富含磷脂的膜包被的细胞器残体。萎缩细胞 蛋白质合成减少、分解增加，细胞器大量退化。萎缩细胞、组织和器官的功能大多下降，并通过减少细 胞体积、数量和降低功能代谢，使之与营养、激素、生长因子的刺激及神经递质的调节之间达成新的平 衡。"
     },
     {
       "id": "2024_030",
@@ -660,10 +689,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第11章《消化系统疾病》· 书 p210（PDF p235）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 心肌细胞内串珠状脂滴",
+      "cardIds": [],
+      "textbookQuote": "在胆汁淤积引起的肝硬化，肝细胞内或细小胆管内有明显的胆色素沉积，部分肝细胞肿大，胞质 疏松淡染呈细网状，伴有胆红素沉着，细胞核固缩，称为羽毛状变性肝细胞。门管区增生的纤维组织 侵入肝小叶内，形成不全分割的假小叶，最终发展为肝硬化。不同病因引起的肝硬化，除具有上述相似的基本形态学改变外，还可有与病因有关的一些独特 的组织学表现。"
     },
     {
       "id": "2024_031",
@@ -681,10 +711,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第3章《局部血液循环障碍》· 书 p43（PDF p68）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 巨噬细胞",
+      "cardIds": [],
+      "textbookQuote": "小 叶周边部肝细胞脂肪变性（图3-3）。图3-1 慢性肺淤血 肺泡壁毛细血管扩张、充血，肺泡腔内除有漏出的红细 胞外，还可见吞噬含铁血黄素的巨噬细胞（心衰细胞）。图3-3 慢性肝淤血和肝细胞脂肪变性 镜下见肝小叶中央肝窦高度扩张淤血，肝细胞萎缩；肝 小叶周边部肝细胞脂肪变性，胞质出现脂滴空泡。"
     },
     {
       "id": "2024_032",
@@ -702,10 +733,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第10章《呼吸系统疾病》· 书 p188（PDF p213）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 目前不能确定",
+      "cardIds": [],
+      "textbookQuote": "图10-19 鼻咽未分化性鳞状细胞癌 癌细胞呈片状或不规则巢状，细胞境界不清，合体样， 核空泡状，可见明显核仁，核分裂象少见。2. 腺癌（adenocarcinoma） 少见，主要来自鼻咽黏膜的柱状上皮，也可来自鼻咽部小腺体。高分 化者表现为柱状细胞腺癌或乳头状腺癌。低分化腺癌癌巢不规则，腺样结构不明显，癌细胞小。"
     },
     {
       "id": "2024_033",
@@ -723,10 +755,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第5章《免疫性疾病》· 书 p86（PDF p111）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 辅助性T 淋巴细胞",
+      "cardIds": [],
+      "textbookQuote": "由HIV 直接引 起的疾病有脑膜炎、亚急性脑病及痴呆等，提示除淋巴细胞、巨噬细胞外，神经系统也是HIV 感染的 靶组织。3. 恶性肿瘤 约30% 的患者可发生卡波西肉瘤（Kaposi 肉瘤）。其他常见的伴发肿瘤为淋巴瘤。（三） 临床病理联系 本病潜伏期较长，一般认为可经数月至10 年或更长时间才发展为AIDS。"
     },
     {
       "id": "2024_034",
@@ -744,10 +777,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第9章《心血管系统疾病》· 书 p143（PDF p168）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 泡沫细胞聚集",
+      "cardIds": [],
+      "textbookQuote": "第九章 心血管系统疾病 143 3. 动脉平滑肌细胞的作用 动脉中膜SMC 迁入内膜并增生，是动脉粥样硬化进展期病变的重 要环节。迁移或增生的SMC 发生表型转变，由收缩型转变为合成型。此种SMC 表面亦有脂蛋白受 体，可以结合、摄取LDL 和VLDL，成为肌源性泡沫细胞，是此时期泡沫细胞的主要来源。"
     },
     {
       "id": "2024_035",
@@ -765,10 +799,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第9章《心血管系统疾病》· 书 p155（PDF p180）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 巨噬细胞",
+      "cardIds": [],
+      "textbookQuote": "二、 基本病理变化 风湿病主要病变发生于结缔组织的胶原纤维，全身各器官均可受累，但以心脏、血管和浆膜等处 的病变最为明显。风湿病的特征性病理变化为风湿小体，即阿绍夫小体（Aschoff 小体），对诊断风湿 病有意义（图9-21）。该病的发展过程较长，可分为如下三期。图9-21 风湿性心肌炎 A. 低倍；B. 高倍。"
     },
     {
       "id": "2024_036",
@@ -786,10 +821,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第13章《泌尿系统疾病》· 书 p259（PDF p284）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 肾小管上皮细胞内脂质沉积",
+      "cardIds": [],
+      "textbookQuote": "光镜下肾小球基本正常，肾小管上皮细胞内有脂质沉积，故有脂性肾病 （lipoid nephrosis）之称。肾小球内无免疫复合物沉积，但很多证据表明本病与免疫机制有关。1. 病理变化 肉眼观，肾脏肿胀，颜色苍白。切面肾皮质因肾小管上皮细胞内脂质沉积而出现 黄白色条纹。光镜下肾小球结构基本正常，近曲小管上皮细胞内出现大量脂滴和蛋白小滴。"
     },
     {
       "id": "2024_037",
@@ -807,10 +843,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第12章《淋巴造血系统疾病》· 书 p226（PDF p251）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. B 淋巴细胞",
+      "cardIds": [],
+      "textbookQuote": "患者出现淋巴结肿大，尤其是颈后、腋下和腹股沟淋巴结，组织学上可见增生活跃的淋巴细胞主 要分布在副皮质区，滤泡增大。偶见大细胞形态与霍奇金淋巴瘤的标志性里- 施细胞（R-S 细胞）相 似，此病容易被误诊为淋巴瘤，需参考临床病史或作辅助检查以排除淋巴瘤的可能。大多数病例出现 脾大，脾脏的组织学改变与淋巴结类似，偶可出现脾脏自发破裂。"
     },
     {
       "id": "2024_038",
@@ -828,10 +865,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第11章《消化系统疾病》· 书 p217（PDF p242）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 弥漫浸润型",
+      "cardIds": [],
+      "textbookQuote": "图11-12 中晚期胃癌大体类型 A. 结节蕈伞型；B. 溃疡型；C. 革囊胃。（1） 息肉型或蕈伞型：又称结节蕈伞型，癌组织向黏膜表面生长，呈息肉状或蕈伞状，突入胃腔内。（2） 溃疡型：癌组织坏死脱落形成溃疡，溃疡一般比较大，边界不清，多呈皿状或隆起如火山口 状，底部凹凸不平（表11-5）。"
     },
     {
       "id": "2024_039",
@@ -851,8 +889,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 纤维素性炎",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_040",
@@ -870,10 +909,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第1章《细胞和组织的适应与损伤》· 书 p9（PDF p34）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 肠腺上皮细胞被软骨细胞取代",
+      "cardIds": [],
+      "textbookQuote": "慢性子宫颈炎时，宫颈鳞状上皮被子宫颈管黏膜柱状上皮取代，形成肉眼 所见的子宫颈糜烂。2. 间叶组织的化生 间叶组织中幼稚的成纤维细胞在损伤后，可转变为成骨细胞（骨母细胞）或 成软骨细胞（软骨母细胞），称为骨或软骨化生。这类化生多见于骨化性肌炎等受损软组织，也见于某 些肿瘤的间质。（二） 化生的意义 化生的生物学意义利弊兼有。"
     },
     {
       "id": "2024_041",
@@ -891,10 +931,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第25章《心脏瓣膜病》· 书 p306（PDF p337）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 左侧卧位更明显",
+      "cardIds": [],
+      "textbookQuote": "（二） 体征 重度二尖瓣狭窄病人常常伴有特殊的“二尖瓣面容”，双颧呈绀红色。二尖瓣狭窄的典型体征：心尖区低调的舒张中晚期隆隆样杂音，局限不传导，左侧卧位时心尖部 最明显，常可触及舒张期震颤。若心尖区闻及第一心音（S1）亢进和开瓣音，提示瓣叶柔顺、活动度好。第一心音亢进是由于瓣叶在舒张期位置较低、收缩期快速闭合所致，呈拍击样；"
     },
     {
       "id": "2024_042",
@@ -912,10 +953,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第93章《垂体后叶疾病》· 书 p680（PDF p711）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 轻度昏迷",
+      "cardIds": [],
+      "textbookQuote": "但当病变 累及下丘脑口渴中枢时（如大脑前交通动脉瘤及其手术后），口渴感丧失（又称渴感消失性尿崩症），或 由于手术、麻醉、颅脑外伤等原因，患者处于意识不清状态，如不及时补充大量水分，可出现严重失水， 高钠血症，可表现为肢体极度软弱、发热、精神症状、谵妄甚至死亡。"
     },
     {
       "id": "2024_043",
@@ -933,10 +975,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第4章《支气管哮喘》· 书 p31（PDF p62）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 慢性气道炎症性疾病",
+      "cardIds": [],
+      "textbookQuote": "本章数字资源 31 第四章 支气管哮喘 支气管哮喘（bronchial asthma）简称哮喘，是一种以慢性气道炎症和气道高反应性为特征的异质 性疾病。临床表现为反复发作的喘息、气急、胸闷或咳嗽等症状，常在夜间及凌晨发作或加重，同时伴 有可变的呼气气流受限，其呼吸道症状可随时间变化，且严重程度可变。"
     },
     {
       "id": "2024_044",
@@ -954,10 +997,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第6章《肺部感染性疾病》· 书 p47（PDF p78）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 肺炎链球菌肺炎",
+      "cardIds": [],
+      "textbookQuote": "大多数病人有发热。早期肺部体征无明显异常，重症者可有呼吸频率增快、鼻翼扇动、发绀。肺实变时有典型的体征，如叩诊呈浊音、语颤增强和支气管呼吸音等，也可闻及湿啰音。并发胸腔积 液者，患侧胸部叩诊呈浊音、语颤减弱、呼吸音减弱。【诊断与鉴别诊断】 肺炎的诊断程序如下。"
     },
     {
       "id": "2024_045",
@@ -975,10 +1019,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第5章《支气管扩张症》· 书 p44（PDF p75）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 肺结核",
+      "cardIds": [],
+      "textbookQuote": "3. 肺结核 常有低热、盗汗、乏力、消瘦等结核毒性症状，干、湿啰音多局限于上肺，X 线胸片和 痰结核菌检查可作出诊断。4. 先天性肺囊肿 X 线检查可见多个边界纤细的圆形或椭圆形阴影，壁较薄，周围组织无炎症 浸润。胸部CT 和支气管造影可协助诊断。5. 弥漫性泛细支气管炎 有慢性咳嗽、咳痰、活动时呼吸困难及慢性鼻窦炎。"
     },
     {
       "id": "2024_046",
@@ -996,10 +1041,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第21章《动脉粥样硬化和冠状动脉粥样硬化性心脏病》· 书 p251（PDF p282）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 即刻在置入IABP 同时行冠脉介入治疗",
+      "cardIds": [],
+      "textbookQuote": "表3-4-4 ST 段抬高型心肌梗死的心电图定位诊断 导联 前间隔 局限前壁 前侧壁 广泛前壁 下壁 ① 下间壁 下侧壁 高侧壁 ② 正后壁 ③ V1 + + + V2 + + + V3 + + + + V4 + + V5 + + + + V6 + + V7 + + + V8 + aVR aVL ± + ± - - - + aVF + +"
     },
     {
       "id": "2024_047",
@@ -1017,10 +1063,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第21章《动脉粥样硬化和冠状动脉粥样硬化性心脏病》· 书 p244（PDF p275）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 心电图出现ST-T 动态改变",
+      "cardIds": [],
+      "textbookQuote": "UA 的诊断主要依靠临床表现以及发作时心电图ST-T 的动态改变，如cTn 阳性意味该病人 已发生少量心肌损伤，相比cTn 阴性的病人其预后较差。5. 其他检查 胸部X 线、超声心动图和放射性核素检查的结果和稳定型心绞痛病人的结果相 似，但阳性发现率会更高。"
     },
     {
       "id": "2024_048",
@@ -1038,10 +1085,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第20章《心律失常》· 书 p199（PDF p230）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 植入永久心脏起搏器",
+      "cardIds": [],
+      "textbookQuote": "症状发作可呈短暂、间歇或持续发生。当房 室传导比例发生变动时，听诊心律不恒定，第一心音强度发生变化。【心电图特征】 局灶性房速心电图特征包括：①心房率通常为150～200 次 / 分；②P 波形态与窦 性P 波不同；③当心房率加快时可出现二度Ⅰ型或Ⅱ型房室传导阻滞，呈现2∶1 房室传导亦属常见， 但心动过速不受影响；"
     },
     {
       "id": "2024_049",
@@ -1059,10 +1107,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第22章《高血压》· 书 p272（PDF p303）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 延缓疾病进展",
+      "cardIds": [],
+      "textbookQuote": "对老年病人、双侧或颅内动脉严重 狭窄者及严重直立性低血压病人，应该慎重进行降压治疗，降压过程应缓慢、平稳，最好不减少脑血 流量。对于心肌梗死和心力衰竭病人合并高血压，首先考虑选择ACEI 或ARB 和β受体拮抗剂。慢 性肾功能不全合并高血压者，降压治疗的目的主要是延缓肾功能恶化，预防心、脑血管病发生。"
     },
     {
       "id": "2024_050",
@@ -1080,10 +1129,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第3章《慢性阻塞性肺疾病》· 书 p27（PDF p58）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 外周血白细胞计数",
+      "cardIds": [],
+      "textbookQuote": "5. 其他 慢阻肺病合并细菌感染时，外周血白细胞计数增高，核左移。痰培养可用于病原菌检测。【诊断与稳定期病情严重程度评估】 （一） 诊断 根据吸烟等高危因素史、临床症状和体征等资料，临床可以怀疑慢阻肺病。"
     },
     {
       "id": "2024_051",
@@ -1101,10 +1151,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第39章《肠结核和结核性腹膜炎》· 书 p383（PDF p414）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 肠结核",
+      "cardIds": [],
+      "textbookQuote": "结核菌素试验呈强阳性或γ- 干扰素释放试验阳性均有助于本病的诊断。2. 影像学检查 CT/MRI 肠道显像见病变部位通常在回盲部附近，很少累及空肠，可见腹腔淋巴 结中央坏死或钙化等改变。溃疡型肠结核，X 线钡剂灌肠可见钡剂于病变肠段排空增快，充盈不佳，"
     },
     {
       "id": "2024_052",
@@ -1122,10 +1173,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第47章《肝硬化》· 书 p419（PDF p450）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 脾大",
+      "cardIds": [],
+      "textbookQuote": "此外，肠道抗原物质经门 体侧支循环进入体循环，被脾脏摄取，抗原刺激脾脏单核巨噬细胞增生，脾功能亢进，外周血呈不同程 度血小板及白细胞减少，增生性贫血，易并发感染及出血。血吸虫性肝硬化脾大常较突出。（3） 腹腔积液（ascites）：系肝功能减退和门静脉高压的共同结果，是肝硬化失代偿期门静脉循环 与体循环失衡的突出的临床表现之一。"
     },
     {
       "id": "2024_053",
@@ -1143,10 +1195,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第62章《尿路感染》· 书 p502（PDF p533）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 尿沉渣镜检可见白细胞管型",
+      "cardIds": [],
+      "textbookQuote": "②尿沉渣镜检有白细胞管型，并排除间质性肾炎、狼疮性肾炎等疾病；③肾小管功能受损的 表现；④血液检查：血白细胞和中性粒细胞升高，C 反应蛋白升高，血液细菌培养阳性。2. 慢性肾盂肾炎的诊断 判断是急性还是慢性肾盂肾炎，除反复发作的尿路感染病史之外，尚 需结合影像学及肾脏功能检查：①肾外形凹凸不平且双肾大小不等；"
     },
     {
       "id": "2024_054",
@@ -1164,10 +1217,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第69章《总论》· 书 p541（PDF p572）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 阵发性睡眠性血红蛋白尿症",
+      "cardIds": [],
+      "textbookQuote": "5. 造血干细胞疾病 如再生障碍性贫血、阵发性睡眠性血红蛋白尿症、骨髓增生异常性肿瘤 （MDS）、骨髓增殖性肿瘤（MPN）以及急性髓系白血病（AML）等。6. 脾功能亢进 7. 出血性及血栓性疾病 如血管性紫癜、血小板减少性紫癜、凝血障碍性疾病、弥散性血管内凝 血以及血栓性疾病等。"
     },
     {
       "id": "2024_055",
@@ -1185,10 +1239,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第22章《高血压》· 书 p273（PDF p304）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 血浆醛固酮/血浆肾素活性比值＞50",
+      "cardIds": [],
+      "textbookQuote": "由于 电解质代谢障碍，本症可有肌无力、烦渴、多尿等症状。血压大多为轻、中度升高，约1/3 表现为顽固 性高血压。实验室检查有低血钾、血钠偏高、代谢性碱中毒、血浆肾素活性降低、血浆和尿醛固酮增 多。血浆醛固酮 / 血浆肾素活性比值增大有较高诊断敏感性和特异性。肾上腺超声、CT 等可发现肾 上腺占位或增生。"
     },
     {
       "id": "2024_056",
@@ -1206,10 +1261,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第60章《继发性肾病》· 书 p495（PDF p526）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 第一跖趾关节",
+      "cardIds": [],
+      "textbookQuote": "慢性高尿酸血症性肾病病人通常存在长期的高尿酸血症，反复发作痛风。肾损害早期表现隐匿， 多为尿浓缩功能下降，尿沉渣无有形成分，尿蛋白阴性或微量，后逐渐出现慢性肾脏病。肾小球滤过 功能正常时，尿酸排泄分数增加。尿酸肾结石常见的症状是肾绞痛和血尿，也常在体检发现。查体可发现痛风石或痛风性关节炎。"
     },
     {
       "id": "2024_057",
@@ -1227,10 +1283,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第37章《消化性溃疡》· 书 p375（PDF p406）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 低氯、低钾碱中毒",
+      "cardIds": [],
+      "textbookQuote": "3. 穿破入空腔器官形成瘘管 DU 可以穿破胆总管，形成胆瘘；GU 可穿破入十二指肠或横结肠， 形成肠瘘。（三） 幽门梗阻 根据梗阻程度，包括不全梗阻和完全梗阻。临床症状表现为上腹胀痛，餐后加 重，呕吐后腹痛可有缓解，呕吐物可为宿食；严重呕吐可致失水，低氯、低钾性碱中毒；体重下降、营养 不良。体检可见胃蠕动波及闻及振水声等。"
     },
     {
       "id": "2024_058",
@@ -1248,10 +1305,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第13章《胸膜疾病》· 书 p137（PDF p168）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 400mg",
+      "cardIds": [],
+      "textbookQuote": "为避免药物引起的局部剧痛，先注入适量利多卡因，让病人转动 体位，充分麻醉胸膜，15～20 分钟后注入硬化剂。若一次无效，可重复注药。注药后观察1～3 天，经 X 线胸片证实气胸已吸收，可拔除引流管。此法主要不良反应为胸痛、发热，滑石粉可引起急性呼吸 窘迫综合征，应用时应予注意。"
     },
     {
       "id": "2024_059",
@@ -1271,8 +1329,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 可出现尿潴留",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_060",
@@ -1290,10 +1349,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第94章《甲状腺疾病》· 书 p701（PDF p732）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 起源于甲状腺滤泡上皮细胞",
+      "cardIds": [],
+      "textbookQuote": "根据组织学特征，源于甲状 腺滤泡上皮的恶性肿瘤主要分为分化型甲状腺癌（differentiated thyroid carcinoma，DTC）、甲状腺低分 化癌（poorly differentiated thyroid carcinoma，PDTC）和甲状腺未分化癌（anaplastic thyroid carcinoma， ATC）"
     },
     {
       "id": "2024_061",
@@ -1311,10 +1371,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第33章《总论》· 书 p360（PDF p391）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 乳管内乳头状瘤",
+      "cardIds": [],
+      "textbookQuote": "（四） 经内镜逆行胆胰管造影术（endoscopic retrograde cholangiopancreatography，ERCP） 是在十二指肠镜直视下，经十二指肠乳头向胆总管或胰管内插入造影导管，逆行注入造影剂后，在X 线下显示胆系和胰管形态的诊断方法（图4-1-2）。"
     },
     {
       "id": "2024_062",
@@ -1332,10 +1393,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第27章《胸部损伤》· 书 p260（PDF p299）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 胸膜腔穿刺减压",
+      "cardIds": [],
+      "textbookQuote": "260 第五篇 胸部外科疾病 张力性气胸是可迅速致死的危急重症。入院前或院内急救需迅速使用粗针头穿刺胸膜腔减压， 并外接单向活瓣装置；在紧急时可在针柄部外接剪有小口的外科手套、柔软塑料袋或气球等，使胸腔 内高压气体易于排出，而外界空气不能进入胸腔。进一步处理为安置胸腔闭式引流，使用抗生素预防 感染。"
     },
     {
       "id": "2024_063",
@@ -1353,10 +1415,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第9章《肺癌》· 书 p91（PDF p122）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 中央型肺癌",
+      "cardIds": [],
+      "textbookQuote": "第九章 肺癌 91 病灶，对早期肺癌的检出有一定的局限性。肺癌X 线胸片常见特征如下。（1） 中央型肺癌：肿瘤生长在主支气管、叶或段支气管。①直接征象：向管腔内生长可引起支气管 阻塞征象。多为一侧肺门类圆形阴影，边缘毛糙，可有分叶或切迹，与肺不张或阻塞性肺炎并存时，下缘 可表现为倒S 状影像，是右上叶中央型肺癌的典型征象（图2-9-1）。"
     },
     {
       "id": "2024_064",
@@ -1374,10 +1437,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第35章《腹外疝》· 书 p342（PDF p381）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 滑动性疝",
+      "cardIds": [],
+      "textbookQuote": "少数病程较长的疝，因内容物进入疝囊时产生的下坠力量将疝囊颈上方的腹膜逐渐推 向疝囊，尤其是髂窝区后腹膜与后腹壁结合得极为松弛，更易被推移，以致盲肠（包括阑尾）、乙状结肠 或膀胱随之下移而成为疝囊壁的一部分（图35-1）。这种疝称为滑动疝，也属难复性疝。与易复性疝 一样，难复性疝的内容物并无血运障碍，也无严重的临床症状。"
     },
     {
       "id": "2024_065",
@@ -1395,10 +1459,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第66章《周围神经损伤》· 书 p695（PDF p734）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 伸指，伸腕",
+      "cardIds": [],
+      "textbookQuote": "桡神经在上臂分支支配肱三头肌，在肘部支配肱桡肌、桡侧腕长伸肌，其深支支 配桡侧腕短伸肌、旋后肌、尺侧腕伸肌、指总伸肌、示指和小指固有伸肌、拇长展肌和拇长、短伸肌。桡神经在肱骨中、下1/3 交界处紧贴骨面，该处骨折时容易引起桡神经损伤，表现为伸腕、伸拇、 伸指、前臂旋后障碍及手背桡侧（虎口区）感觉异常。典型的畸形是垂腕。"
     },
     {
       "id": "2024_066",
@@ -1416,10 +1481,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第73章《骨肿瘤》· 书 p762（PDF p801）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 胫骨",
+      "cardIds": [],
+      "textbookQuote": "第二节 | 良性骨肿瘤 一、 骨样骨瘤 骨样骨瘤（osteoid osteoma）是一种孤立性、圆形的、成骨性的 良性肿瘤，以疼痛为主，较少见。常发生于儿童和少年，好发部位 以下肢长骨为主。病灶呈圆形或卵圆形瘤巢，被反应骨包围，生 长潜能有限，肿瘤直径很少超过1cm（图73-1）。CT 检查有助于发 现瘤巢。"
     },
     {
       "id": "2024_067",
@@ -1437,10 +1503,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第66章《周围神经损伤》· 书 p699（PDF p738）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 腰椎间盘突出",
+      "cardIds": [],
+      "textbookQuote": "【鉴别诊断】 1. 腰椎间盘突出症 梨状肌综合征易与腰椎间盘突出所致坐骨神经痛相混淆，但后者常有腰痛 伴腰椎代偿性侧弯畸形，腹部加压可加重或诱发坐骨神经痛。坐骨神经损害范围与椎间盘突出部位 相关。直腿抬高试验与加强试验阳性，而“4”字试验可为阴性。2. 神经鞘膜瘤 高位坐骨神经鞘膜瘤较为少见。其症状呈进行性加重，与活动或休息无关。"
     },
     {
       "id": "2024_068",
@@ -1458,10 +1525,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第3章《慢性阻塞性肺疾病》· 书 p27（PDF p58）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 双肺语颤减弱",
+      "cardIds": [],
+      "textbookQuote": "第三章 慢性阻塞性肺疾病 27 （二） 体征 1. 视诊 胸廓前后径增大，肋间隙增宽，剑突下胸骨下角增宽，称为桶状胸。部分病人呼吸变 浅，频率增快，严重者可有缩唇呼吸等。2. 触诊 双侧语颤减弱。3. 叩诊 肺部过清音，心浊音界缩小，肺下界和肝浊音界下降。4. 听诊 两肺呼吸音减弱，呼气期延长，部分病人可闻及湿啰音和 / 或干啰音。"
     },
     {
       "id": "2024_069",
@@ -1479,10 +1547,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第3章《慢性阻塞性肺疾病》· 书 p27（PDF p58）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 窦性心律，右心房肥厚，右心室肥厚",
+      "cardIds": [],
+      "textbookQuote": "第三章 慢性阻塞性肺疾病 27 （二） 体征 1. 视诊 胸廓前后径增大，肋间隙增宽，剑突下胸骨下角增宽，称为桶状胸。部分病人呼吸变 浅，频率增快，严重者可有缩唇呼吸等。2. 触诊 双侧语颤减弱。3. 叩诊 肺部过清音，心浊音界缩小，肺下界和肝浊音界下降。4. 听诊 两肺呼吸音减弱，呼气期延长，部分病人可闻及湿啰音和 / 或干啰音。"
     },
     {
       "id": "2024_070",
@@ -1500,10 +1569,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第3章《慢性阻塞性肺疾病》· 书 p27（PDF p58）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. PaO₂ 下降，PaCO₂ 上升，PH 下降",
+      "cardIds": [],
+      "textbookQuote": "第三章 慢性阻塞性肺疾病 27 （二） 体征 1. 视诊 胸廓前后径增大，肋间隙增宽，剑突下胸骨下角增宽，称为桶状胸。部分病人呼吸变 浅，频率增快，严重者可有缩唇呼吸等。2. 触诊 双侧语颤减弱。3. 叩诊 肺部过清音，心浊音界缩小，肺下界和肝浊音界下降。4. 听诊 两肺呼吸音减弱，呼气期延长，部分病人可闻及湿啰音和 / 或干啰音。"
     },
     {
       "id": "2024_071",
@@ -1521,10 +1591,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第59章《原发性肾小球疾病》· 书 p475（PDF p506）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 肾源性水肿",
+      "cardIds": [],
+      "textbookQuote": "肾炎性水肿时，血容量 常增加，伴肾素 - 血管紧张素 - 醛固酮系统活性抑制、抗利尿激素分泌减少，因高血压、毛细血管通透 性增加等因素而使水肿持续和加重。肾病性水肿组织间隙蛋白质含量低，水肿多从下肢部位开始；而 肾炎性水肿组织间隙蛋白质含量高，水肿多从眼睑、颜面部开始。"
     },
     {
       "id": "2024_072",
@@ -1542,10 +1613,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第59章《原发性肾小球疾病》· 书 p476（PDF p507）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 水钠潴留",
+      "cardIds": [],
+      "textbookQuote": "80% 的病人可有晨起眼睑及下肢水肿，可有一过性高血压。少数重症病人可发生充血性心力衰竭，常与水、钠潴留有关。起病初期血清C3 及总补体下降，8 周内逐渐恢复正常，对本病具有诊断意义。病人血清抗链球 菌溶血素O（ASO）滴度升高，提示近期内曾有过链球菌感染。"
     },
     {
       "id": "2024_073",
@@ -1563,10 +1635,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第49章《泌尿、男生殖系统疾病总论》· 书 p521（PDF p560）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 放射性核素肺通气/血流灌注显像",
+      "cardIds": [],
+      "textbookQuote": "④阴囊显像：放射性核素血流检查可判断睾 丸是否存活，并可与对侧的血流灌注相比较，常用于怀疑睾丸扭转或精索内静脉曲张等情况。⑤骨显 像：可显示全身骨髓系统有无肿瘤转移，如肾癌、前列腺癌骨转移。利用SPECT 进行骨显像在灵敏度 和准确性上高于X 线平片检查。"
     },
     {
       "id": "2024_074",
@@ -1584,10 +1657,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第29章《肺疾病》· 书 p270（PDF p309）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. SⅠQⅡTⅢ征",
+      "cardIds": [],
+      "textbookQuote": "1. 自发性气胸（spontaneous pneumothorax） 是肺大疱最常出现的并发症。临床表现为突发胸 痛、喘憋、咳嗽及呼吸困难，体格检查患侧胸部叩诊呈鼓音，听诊呼吸音减弱或消失，严重时可见气 管向健侧移位。病人症状的严重程度取决于气胸量的多少，发病时间长短，以及是否伴有其他肺部 疾病。"
     },
     {
       "id": "2024_075",
@@ -1605,10 +1679,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第34章《周围血管与淋巴疾病》· 书 p327（PDF p366）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 低分子肝素抗凝治疗",
+      "cardIds": [],
+      "textbookQuote": "采用低分子肝素抗凝是动脉栓塞的基础治疗，有助于防止继发血栓蔓延， 后续可桥接香豆素类衍生物或直接口服抗凝药。尿激酶等纤溶药物，可经外周静脉全身给药或经动 脉内导管在病变局部溶栓。治疗期间必须严密观察病人的凝血功能，及时调整用药剂量或中止治疗， 防止发生重要脏器出血性并发症。"
     },
     {
       "id": "2024_076",
@@ -1626,10 +1701,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第26章《心包疾病》· 书 p318（PDF p349）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 心脏压塞",
+      "cardIds": [],
+      "textbookQuote": "如果液体积聚 较慢，则出现亚急性或慢性心脏压塞，产生体循环静脉淤血征象，表现为颈静脉怒张，Kussmaul 征，即 吸气时颈静脉充盈更明显。还可出现奇脉，表现为桡动脉搏动呈吸气性显著减弱或消失、呼气时恢 复。奇脉也可通过血压测量来诊断，即吸气时动脉收缩压较吸气前下降10mmHg 或更多。"
     },
     {
       "id": "2024_077",
@@ -1647,10 +1723,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第26章《心包疾病》· 书 p318（PDF p349）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 渗出性心包炎",
+      "cardIds": [],
+      "textbookQuote": "如果液体积聚 较慢，则出现亚急性或慢性心脏压塞，产生体循环静脉淤血征象，表现为颈静脉怒张，Kussmaul 征，即 吸气时颈静脉充盈更明显。还可出现奇脉，表现为桡动脉搏动呈吸气性显著减弱或消失、呼气时恢 复。奇脉也可通过血压测量来诊断，即吸气时动脉收缩压较吸气前下降10mmHg 或更多。"
     },
     {
       "id": "2024_078",
@@ -1668,10 +1745,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第12章《肺动脉高压》· 书 p124（PDF p155）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 超声心动图",
+      "cardIds": [],
+      "textbookQuote": "【诊断】 根据病人有慢阻肺病或慢性支气管炎、肺气肿病史，或其他胸肺疾病病史，并出现肺动 脉压增高、右心室增大或右心功能不全的征象，如颈静脉怒张、P2＞A2、剑突下心脏搏动增强、肝大压 痛、肝颈静脉反流征阳性、下肢水肿等，心电图、X 线胸片、超声心动图有肺动脉增宽和右心增大、肥厚 的征象，可以作出诊断。"
     },
     {
       "id": "2024_079",
@@ -1689,10 +1767,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第48章《原发性肝癌》· 书 p429（PDF p460）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 原发性肝癌",
+      "cardIds": [],
+      "textbookQuote": "依照我国《原发性肝癌诊疗指南（2022 年版）》推荐的诊断标准，对于有HBV 或HCV 感染，或 有任何原因引起肝硬化者，满足下列两项中的任一项，即可临床诊断肝癌： （1） 具有两项典型的肝癌影像学特征（动态增强CT、多参数MRI、超声造影或肝细胞特异性对比 剂Gd-EOB-DTPA 增强MRI），病灶直径≤2cm。"
     },
     {
       "id": "2024_080",
@@ -1710,10 +1789,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第48章《原发性肝癌》· 书 p429（PDF p460）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 腹部增强CT",
+      "cardIds": [],
+      "textbookQuote": "依照我国《原发性肝癌诊疗指南（2022 年版）》推荐的诊断标准，对于有HBV 或HCV 感染，或 有任何原因引起肝硬化者，满足下列两项中的任一项，即可临床诊断肝癌： （1） 具有两项典型的肝癌影像学特征（动态增强CT、多参数MRI、超声造影或肝细胞特异性对比 剂Gd-EOB-DTPA 增强MRI），病灶直径≤2cm。"
     },
     {
       "id": "2024_081",
@@ -1731,10 +1811,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第48章《原发性肝癌》· 书 p429（PDF p460）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 血清AFP",
+      "cardIds": [],
+      "textbookQuote": "（2） 具有一项典型的肝癌影像学特征，同时合并病灶直径＞2cm 或血清AFP 升高，特别是持续 升高。以下情况应行肝病灶穿刺活检或密切随访血清AFP 变化及影像学改变以明确诊断：①病灶直径 ≤2cm，无或只有一项典型的肝癌影像学特征；②病灶直径＞2cm，无典型的肝癌影像学特征。"
     },
     {
       "id": "2024_082",
@@ -1752,10 +1833,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第62章《尿路感染》· 书 p502（PDF p533）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 肾病综合征",
+      "cardIds": [],
+      "textbookQuote": "②尿沉渣镜检有白细胞管型，并排除间质性肾炎、狼疮性肾炎等疾病；③肾小管功能受损的 表现；④血液检查：血白细胞和中性粒细胞升高，C 反应蛋白升高，血液细菌培养阳性。2. 慢性肾盂肾炎的诊断 判断是急性还是慢性肾盂肾炎，除反复发作的尿路感染病史之外，尚 需结合影像学及肾脏功能检查：①肾外形凹凸不平且双肾大小不等；"
     },
     {
       "id": "2024_083",
@@ -1773,10 +1855,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第59章《原发性肾小球疾病》· 书 p475（PDF p506）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 血清白蛋白",
+      "cardIds": [],
+      "textbookQuote": "当分子屏 障被破坏时，尿中还可出现除白蛋白以外更大分子的血浆蛋白，如免疫球蛋白、C3 等，提示肾小球滤 过膜有较严重的结构损伤。2. 血尿 离心后尿沉渣镜检每高倍视野红细胞超过3 个为显微镜下血尿，1L 尿中含1ml 血液 即呈现肉眼血尿。肾小球疾病特别是肾小球肾炎，其血尿常为无痛性、全程性血尿，可呈镜下或肉眼 血尿，持续性或间发性。"
     },
     {
       "id": "2024_084",
@@ -1794,10 +1877,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第59章《原发性肾小球疾病》· 书 p487（PDF p518）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 肾活检",
+      "cardIds": [],
+      "textbookQuote": "但近年的研究显示，有小部分尿蛋白在0.5～1.0g/d 的病人，肾活检病理改变并 不轻，应引起重视。发现进展趋势和避免肾毒性因素暴露是本病的管理重点。诊疗原则包括：①定期检查和追踪（每 3～6 个月1 次），监测尿常规、肾功能和血压的变化。女性病人在妊娠前及怀孕期间更需加强监测。②保护肾功能、避免肾损伤的因素（参见本章第一节）。"
     },
     {
       "id": "2024_085",
@@ -1815,10 +1899,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第79章《多发性骨髓瘤》· 书 p601（PDF p632）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. IgG 型",
+      "cardIds": [],
+      "textbookQuote": "（二） 骨髓 骨髓中原始、幼稚浆细胞异常增生，比例在10% 以上，最高可达70%～95%。骨髓瘤 细胞大小形态不一，成堆出现。可见双核或多核，核内可见核仁1～4 个。（三） 血清M 蛋白鉴定 血清中出现M 蛋白是本病的突出特点。血清蛋白电泳可见染色浓而 密集、单峰突起的M 蛋白，正常免疫球蛋白减少。"
     },
     {
       "id": "2024_086",
@@ -1836,10 +1921,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第79章《多发性骨髓瘤》· 书 p601（PDF p632）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. Ⅲ期A 亚型",
+      "cardIds": [],
+      "textbookQuote": "（二） 骨髓 骨髓中原始、幼稚浆细胞异常增生，比例在10% 以上，最高可达70%～95%。骨髓瘤 细胞大小形态不一，成堆出现。可见双核或多核，核内可见核仁1～4 个。（三） 血清M 蛋白鉴定 血清中出现M 蛋白是本病的突出特点。血清蛋白电泳可见染色浓而 密集、单峰突起的M 蛋白，正常免疫球蛋白减少。"
     },
     {
       "id": "2024_087",
@@ -1857,10 +1943,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第79章《多发性骨髓瘤》· 书 p601（PDF p632）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 美法仑",
+      "cardIds": [],
+      "textbookQuote": "（二） 骨髓 骨髓中原始、幼稚浆细胞异常增生，比例在10% 以上，最高可达70%～95%。骨髓瘤 细胞大小形态不一，成堆出现。可见双核或多核，核内可见核仁1～4 个。（三） 血清M 蛋白鉴定 血清中出现M 蛋白是本病的突出特点。血清蛋白电泳可见染色浓而 密集、单峰突起的M 蛋白，正常免疫球蛋白减少。"
     },
     {
       "id": "2024_088",
@@ -1878,10 +1965,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第97章《糖尿病》· 书 p746（PDF p777）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 特发性1 型糖尿病",
+      "cardIds": [],
+      "textbookQuote": "实验室检查：血糖达到或超过33.3mmol/L，一般有效血浆渗透压达到或超过320mOsm/（kg·H2O） 可诊断本病，有效血浆渗透压［mOsm/（kg·H2O）］=2×（血Na ++ 血K +）+ 血糖（均以mmol/L 计算）。血 钠正常或增高。尿酮体阴性或弱阳性，一般无明显酸中毒，借此与DKA 鉴别，但有时二者可同时 存在。"
     },
     {
       "id": "2024_089",
@@ -1899,10 +1987,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第93章《垂体后叶疾病》· 书 p683（PDF p714）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 可给予磺脲类口服降糖药",
+      "cardIds": [],
+      "textbookQuote": "本病血浆渗透压常低于275mOsm/ （kg·H2O），而尿渗透压可高于血浆渗透压。由于血容量充分，肾小球滤过率增加，血尿素氮、肌酐、尿 酸等浓度常降低。血浆AVP 相对于血浆渗透压呈不适当的高水平。【诊断与鉴别诊断】 （一） 诊断依据 主要诊断依据：①血钠降低（常低于130mmol/L）；"
     },
     {
       "id": "2024_090",
@@ -1920,10 +2009,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第3章《水、电解质代谢紊乱和酸碱平衡失调》· 书 p13（PDF p52）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. MODY",
+      "cardIds": [],
+      "textbookQuote": "重度缺水者除上述症状外，出现躁狂、幻觉、错乱、谵 妄、抽搐、昏迷、血压下降等症状甚至死亡。【诊断】 病史和临床表现有助于高渗性脱水的诊断。实验室检查异常包括：①尿比重和尿渗透 压高；②红细胞计数、血红蛋白量、血细胞比容轻度升高；③血清Na + 浓度＞150mmol/L 或血浆渗透 压＞310mOsm/（kg·H2O）。"
     },
     {
       "id": "2024_091",
@@ -1941,10 +2031,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第33章《主动脉疾病》· 书 p318（PDF p357）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 系统性红斑狼疮",
+      "cardIds": [],
+      "textbookQuote": "辅助检查：①实验室检查无特异性，在多发性大动脉炎的活动期，往往有红细胞计数减少，白细 胞计数增高，血清白蛋白降低，球蛋白增高，血沉增快，以及多项免疫检测指标异常（包括抗链球菌溶 血素O 滴度上升，C 反应蛋白升高，类风湿因子、抗主动脉抗体、Combs 抗体阳性等）。②多普勒超声、 CTA、MRA 等，可以检查动脉狭窄的部位和程度。"
     },
     {
       "id": "2024_092",
@@ -1962,10 +2053,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第56章《肾上腺外科疾病》· 书 p579（PDF p618）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 应用糖皮质激素",
+      "cardIds": [],
+      "textbookQuote": "FH-Ⅰ型，即糖皮质激素可 抑制性醛固酮增多症（glucocorticoid-remediable aldosteronism，GRA），是一种常染色体显性遗传病，表 现为相对较轻的高血压和低血钾症状，对常规降压药无效，但糖皮质激素能够维持血压和血钾水平 第五十六章 肾上腺外科疾病"
     },
     {
       "id": "2024_093",
@@ -1983,10 +2075,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第45章《胰腺疾病》· 书 p488（PDF p527）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 腹腔穿刺",
+      "cardIds": [],
+      "textbookQuote": "3. 恶心、呕吐 早期即可出现，呕吐往往剧烈而频繁。呕吐物为胃肠内容物，偶可呈咖啡色。呕 吐后腹痛不缓解。4. 腹膜炎体征 水肿性胰腺炎时压痛多只限于上腹部，常无明显肌紧张。坏死性胰腺炎时腹部 压痛明显，可伴有肌紧张和反跳痛，范围较广，可累及全腹。肠鸣音减弱或消失，腹腔渗液量大者移动 性浊音阳性。5. 其他 轻症病人可不发热或轻度发热。"
     },
     {
       "id": "2024_094",
@@ -2004,10 +2097,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第45章《胰腺疾病》· 书 p488（PDF p527）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 肝脾破裂",
+      "cardIds": [],
+      "textbookQuote": "3. 恶心、呕吐 早期即可出现，呕吐往往剧烈而频繁。呕吐物为胃肠内容物，偶可呈咖啡色。呕 吐后腹痛不缓解。4. 腹膜炎体征 水肿性胰腺炎时压痛多只限于上腹部，常无明显肌紧张。坏死性胰腺炎时腹部 压痛明显，可伴有肌紧张和反跳痛，范围较广，可累及全腹。肠鸣音减弱或消失，腹腔渗液量大者移动 性浊音阳性。5. 其他 轻症病人可不发热或轻度发热。"
     },
     {
       "id": "2024_095",
@@ -2025,10 +2119,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第45章《胰腺疾病》· 书 p488（PDF p527）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 急诊剖腹探查",
+      "cardIds": [],
+      "textbookQuote": "3. 恶心、呕吐 早期即可出现，呕吐往往剧烈而频繁。呕吐物为胃肠内容物，偶可呈咖啡色。呕 吐后腹痛不缓解。4. 腹膜炎体征 水肿性胰腺炎时压痛多只限于上腹部，常无明显肌紧张。坏死性胰腺炎时腹部 压痛明显，可伴有肌紧张和反跳痛，范围较广，可累及全腹。肠鸣音减弱或消失，腹腔渗液量大者移动 性浊音阳性。5. 其他 轻症病人可不发热或轻度发热。"
     },
     {
       "id": "2024_096",
@@ -2046,10 +2141,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第49章《泌尿、男生殖系统疾病总论》· 书 p518（PDF p557）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 充溢性尿失禁",
+      "cardIds": [],
+      "textbookQuote": "也可见于前列腺手术引起 的尿道外括约肌损伤，先天性异位输尿管开口于尿道、阴道或外阴前庭等，由于异位输尿管多与发育 不良的肾上极相连，大部分女性病人一直有持续的少量漏尿，但仍有正常排尿，所以这种症状易被误 诊为慢性的阴道分泌物。（2） 充溢性尿失禁：指尿液不连续地从尿道口不自主流出，多呈滴沥样，夜间多见。"
     },
     {
       "id": "2024_097",
@@ -2067,10 +2163,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第49章《泌尿、男生殖系统疾病总论》· 书 p522（PDF p561）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 良性前列腺增生",
+      "cardIds": [],
+      "textbookQuote": "6. 尿流动力学（urodynamics） 借助流体力学及电生理学方法研究和测定尿路输送、储存、排出 尿液的功能，为分析排尿障碍原因、选择治疗方式及评定疗效提供客观依据。目前临床上主要用于诊 断下尿路梗阻性疾病（如良性前列腺增生）、神经源性排尿功能异常、尿失禁以及遗尿症等。（张 旭） 本章思维导图"
     },
     {
       "id": "2024_098",
@@ -2088,10 +2185,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第44章《胆道疾病》· 书 p480（PDF p519）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 急性胆囊炎",
+      "cardIds": [],
+      "textbookQuote": "炎性息肉是胆囊黏膜的增生，呈多发，直径常小于 1cm，多同时合并胆囊结石和胆囊炎；胆囊腺肌增生是胆囊壁的良性增生性病变，如为局限型则类似 肿瘤。本病一般无症状，多为体检时由超声检查发现。少数病人可有右上腹疼痛、恶心呕吐、食欲缺乏 等症状；极个别病例可出现梗阻性黄疸、无结石性胆囊炎、胆道出血、诱发胰腺炎等；查体时可能有右 上腹压痛。"
     },
     {
       "id": "2024_099",
@@ -2109,10 +2207,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第44章《胆道疾病》· 书 p480（PDF p519）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. PTGD",
+      "cardIds": [],
+      "textbookQuote": "炎性息肉是胆囊黏膜的增生，呈多发，直径常小于 1cm，多同时合并胆囊结石和胆囊炎；胆囊腺肌增生是胆囊壁的良性增生性病变，如为局限型则类似 肿瘤。本病一般无症状，多为体检时由超声检查发现。少数病人可有右上腹疼痛、恶心呕吐、食欲缺乏 等症状；极个别病例可出现梗阻性黄疸、无结石性胆囊炎、胆道出血、诱发胰腺炎等；查体时可能有右 上腹压痛。"
     },
     {
       "id": "2024_100",
@@ -2130,10 +2229,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第42章《肝疾病》· 书 p444（PDF p483）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 肝脓肿",
+      "cardIds": [],
+      "textbookQuote": "【临床表现】 典型症状是寒战、高热、肝区疼痛和肝大。体温常可高达39～40℃，伴恶心、呕 吐、食欲缺乏和周身乏力。肝区钝痛或胀痛多属持续性，有时可伴右肩牵涉痛，右下胸及肝区叩击痛 或压痛；如脓肿位于肝前下缘表浅部位，可伴有右上腹肌紧张和局部明显触痛；巨大的肝脓肿可使 右季肋呈饱满状态，有时甚至可见局限性隆起，局部皮肤红肿。"
     },
     {
       "id": "2024_101",
@@ -2151,10 +2251,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第42章《肝疾病》· 书 p444（PDF p483）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 腹部CT",
+      "cardIds": [],
+      "textbookQuote": "【临床表现】 典型症状是寒战、高热、肝区疼痛和肝大。体温常可高达39～40℃，伴恶心、呕 吐、食欲缺乏和周身乏力。肝区钝痛或胀痛多属持续性，有时可伴右肩牵涉痛，右下胸及肝区叩击痛 或压痛；如脓肿位于肝前下缘表浅部位，可伴有右上腹肌紧张和局部明显触痛；巨大的肝脓肿可使 右季肋呈饱满状态，有时甚至可见局限性隆起，局部皮肤红肿。"
     },
     {
       "id": "2024_102",
@@ -2172,10 +2273,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第42章《肝疾病》· 书 p444（PDF p483）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 脓毒血症",
+      "cardIds": [],
+      "textbookQuote": "【临床表现】 典型症状是寒战、高热、肝区疼痛和肝大。体温常可高达39～40℃，伴恶心、呕 吐、食欲缺乏和周身乏力。肝区钝痛或胀痛多属持续性，有时可伴右肩牵涉痛，右下胸及肝区叩击痛 或压痛；如脓肿位于肝前下缘表浅部位，可伴有右上腹肌紧张和局部明显触痛；巨大的肝脓肿可使 右季肋呈饱满状态，有时甚至可见局限性隆起，局部皮肤红肿。"
     },
     {
       "id": "2024_103",
@@ -2193,10 +2295,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第73章《骨肿瘤》· 书 p765（PDF p804）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 骨肉瘤",
+      "cardIds": [],
+      "textbookQuote": "常形成梭形瘤 体，可累及骨膜、骨皮质及髓腔，病灶切面呈鱼肉状，棕红或灰白色。【临床表现】 主要症状为局部疼痛，多为持续性，逐渐加重，夜间尤重。可伴有局部肿块，附近关节 活动受限。局部表面皮温升高，静脉怒张。可以伴有全身恶病质表现。溶骨性骨肉瘤因侵蚀皮质骨而 导致病理性骨折。放射性核素骨显像可以确定肿瘤的大小并发现转移病灶。"
     },
     {
       "id": "2024_104",
@@ -2214,10 +2317,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第73章《骨肿瘤》· 书 p765（PDF p804）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 日光射线形态",
+      "cardIds": [],
+      "textbookQuote": "常形成梭形瘤 体，可累及骨膜、骨皮质及髓腔，病灶切面呈鱼肉状，棕红或灰白色。【临床表现】 主要症状为局部疼痛，多为持续性，逐渐加重，夜间尤重。可伴有局部肿块，附近关节 活动受限。局部表面皮温升高，静脉怒张。可以伴有全身恶病质表现。溶骨性骨肉瘤因侵蚀皮质骨而 导致病理性骨折。放射性核素骨显像可以确定肿瘤的大小并发现转移病灶。"
     },
     {
       "id": "2024_105",
@@ -2235,10 +2339,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第73章《骨肿瘤》· 书 p765（PDF p804）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 血清碱性磷酸酶",
+      "cardIds": [],
+      "textbookQuote": "常形成梭形瘤 体，可累及骨膜、骨皮质及髓腔，病灶切面呈鱼肉状，棕红或灰白色。【临床表现】 主要症状为局部疼痛，多为持续性，逐渐加重，夜间尤重。可伴有局部肿块，附近关节 活动受限。局部表面皮温升高，静脉怒张。可以伴有全身恶病质表现。溶骨性骨肉瘤因侵蚀皮质骨而 导致病理性骨折。放射性核素骨显像可以确定肿瘤的大小并发现转移病灶。"
     },
     {
       "id": "2024_106",
@@ -2256,10 +2361,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第63章《下肢骨、关节损伤》· 书 p660（PDF p699）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 化脓性关节炎",
+      "cardIds": [],
+      "textbookQuote": "660 第九篇 骨科疾病 第五节 | 髌骨骨折 髌骨骨折（fracture of the patella）占成人骨折的2.6%，可导致创伤性关节炎或膝关节活动受限。髌骨在膝关节活动中发挥重要的生物力学功能。若髌骨缺失，髌韧带更贴近膝关节的活动中心，使伸 膝力臂缩短，股四头肌肌力需增加30% 才能完成伸膝。"
     },
     {
       "id": "2024_107",
@@ -2277,10 +2383,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第63章《下肢骨、关节损伤》· 书 p663（PDF p702）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 关节腔用抗生素",
+      "cardIds": [],
+      "textbookQuote": "4. 典型体征为关节间隙压痛，压痛点位置往往可提示半月板损伤的部位。桶柄状撕裂致膝关节 交锁时可有关节伸屈活动受限。慢性损伤可致股四头肌萎缩、力弱。图63-29 膝关节半月板 （1）膝关节半月板的上面观 （2）内、外侧半月板前、后角和前、 后交叉韧带的附着处 图63-30 半月板的血供示意图"
     },
     {
       "id": "2024_108",
@@ -2300,8 +2407,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 严谨求实，勇于创新",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_109",
@@ -2319,10 +2427,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第15章《麻醉》· 书 p149（PDF p188）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 医生应公开说明其利益冲突",
+      "cardIds": [],
+      "textbookQuote": "（三） 控制性降压 在某些情况下，为了降低血管张力、便于施行手术（例如动脉导管未闭、颅内 动脉瘤等疾病的手术），或减少手术野的渗血以方便手术操作、减少失血量（例如脊柱手术、颅后窝手 术等），或控制血压过度升高、防止发生心血管并发症（例如心肌缺血、急性肺水肿等），麻醉期间需要 利用药物和 / 或麻醉技术使动脉血压降低并控制在一定水平，称为控"
     },
     {
       "id": "2024_110",
@@ -2342,8 +2451,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 知情同意权",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_111",
@@ -2363,8 +2473,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. “神经性耳鸣的原因有很多，让我为您仔细解释一下”",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_112",
@@ -2384,8 +2495,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 遵守法律法规，执行传染病防治原则",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_113",
@@ -2405,8 +2517,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 经患者同意，将其病例资料用于医院的临床教学",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_114",
@@ -2426,8 +2539,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 公司误导患者理解为常规检查",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_115",
@@ -2447,8 +2561,9 @@
       "source": "past_paper",
       "sourcePage": "",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 调动到医疗联合体外的医院执业",
+      "cardIds": [],
+      "textbookQuote": ""
     },
     {
       "id": "2024_116",
@@ -2466,12 +2581,13 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "第5章 · 书 p144（PDF p167）",
+      "sourcePage": "《生理学》第10版 第5章《呼吸》· 书 p145（PDF p168）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：C. FEV₁/FVC 降低，余气量增加",
       "cardIds": [
         "phy_05_01"
-      ]
+      ],
+      "textbookQuote": "进入肺泡的气 图5-8 用力肺活量（FVC）和用力呼气量（FEV）示意图 上、中、下线分别为阻塞性肺疾病患者、正常人和限制性肺疾病患者的 FVC 和FEV，曲线顶点位置降低（或补吸气幅度减小）表示FVC 减小， FEV1 为第1 秒内的FEV，曲线斜率降低表示FEV1/FVC 减小。"
     },
     {
       "id": "2024_117",
@@ -2489,12 +2605,13 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "第5章 · 书 p144（PDF p167）",
+      "sourcePage": "《生理学》第10版 第5章《呼吸》· 书 p145（PDF p168）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：B. FEV₁/FVC 基本不变，余气量减小",
       "cardIds": [
         "phy_05_01"
-      ]
+      ],
+      "textbookQuote": "进入肺泡的气 图5-8 用力肺活量（FVC）和用力呼气量（FEV）示意图 上、中、下线分别为阻塞性肺疾病患者、正常人和限制性肺疾病患者的 FVC 和FEV，曲线顶点位置降低（或补吸气幅度减小）表示FVC 减小， FEV1 为第1 秒内的FEV，曲线斜率降低表示FEV1/FVC 减小。"
     },
     {
       "id": "2024_118",
@@ -2512,13 +2629,14 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "第8章 · 书 p218（PDF p241）",
+      "sourcePage": "《生理学》第10版 第8章《尿的生成和排出》· 书 p219（PDF p242）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：A. 肾小囊内压升高",
       "cardIds": [
         "phy_08_01",
         "phy_08_03"
-      ]
+      ],
+      "textbookQuote": "2. 囊内压 正常情况下囊内压一般比较稳定，约10mmHg。当肾盂或输尿管结石、肿瘤压迫、蛋 白管型导致肾小管堵塞或任何原因引起输尿管阻塞时，小管液或终尿不能排出，可引起逆行性压力升"
     },
     {
       "id": "2024_119",
@@ -2536,13 +2654,14 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "第8章 · 书 p218（PDF p241）",
+      "sourcePage": "《生理学》第10版 第8章《尿的生成和排出》· 书 p232（PDF p255）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确项：D. 肾小球滤过总面积减少",
       "cardIds": [
         "phy_08_01",
         "phy_08_03"
-      ]
+      ],
+      "textbookQuote": "当肾小球滤过率减少或其他原因导致流经致密斑的小管液中 NaCl 量减少时，肾素释放增加；反之，则肾素释放减少。（2） 神经机制：肾交感神经兴奋时其末梢释放去甲肾上腺素，后者作用于球旁细胞膜中的β受体， 可直接刺激肾素释放。如急性大失血时，血量减少，血压下降，可反射性兴奋肾交感神经，从而使肾素 释放增加。"
     },
     {
       "id": "2024_120",
@@ -2560,10 +2679,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第7章《糖代谢》· 书 p121（PDF p150）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 葡萄糖-6-磷酸",
+      "cardIds": [],
+      "textbookQuote": "目前瓦尔 堡效应已成为肿瘤诊治的新依据和突破点。第四节 | 戊糖磷酸途径 戊糖磷酸途径（pentose phosphate pathway）是一条不产能的糖分解途径，从糖酵解的中间产物葡 萄糖-6- 磷酸开始形成旁路，最终返回糖酵解。此代谢途径目的是提供NADPH 和核糖磷酸。"
     },
     {
       "id": "2024_121",
@@ -2581,10 +2701,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第7章《糖代谢》· 书 p126（PDF p155）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 葡萄糖-6-磷酸",
+      "cardIds": [],
+      "textbookQuote": "但 是它们的调节效应恰好相反，例如磷酸化修饰使糖原合酶失 活、却使糖原磷酸化酶活化，导致糖原合成被抑制、而糖原分解 活跃。这种合成与分解代谢之间的反向精细调节，是生物体内 存在的普遍规律。（一） 酶促磷酸化修饰反向调节糖原的合成与分解 糖原磷酸化酶与糖原合酶的活性均受磷酸化和去磷酸化 的可逆调节，但它们被修饰后效应相反。"
     },
     {
       "id": "2024_122",
@@ -2602,10 +2723,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第7章《糖代谢》· 书 p134（PDF p163）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 乙酰CoA",
+      "cardIds": [],
+      "textbookQuote": "④抑制肝内糖异生，一方面 是因为磷酸烯醇式丙酮酸羧激酶的合成减少，另一方面是由于氨基酸加速合成肌蛋白质从而使糖异 生的原料减少。⑤糖的分解产物乙酰CoA 和NADPH 供应增多，促进合成脂肪酸。"
     },
     {
       "id": "2024_123",
@@ -2623,10 +2745,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第8章《脂质代谢》· 书 p160（PDF p189）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 甲羟戊酸",
+      "cardIds": [],
+      "textbookQuote": "可见，胆固醇合成的周期节律性是HMG-CoA 还原酶活性周期性改变 结果。2. HMG-CoA 还原酶活性受别构调节、化学修饰调节和酶含量调节 胆固醇合成产物甲羟戊 酸、胆固醇及胆固醇氧化产物7β- 羟胆固醇、25- 羟胆固醇是HMG-CoA 还原酶的别构抑制剂。"
     },
     {
       "id": "2024_124",
@@ -2644,10 +2767,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第18章《传染病》· 书 p349（PDF p374）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 血栓栓塞",
+      "cardIds": [],
+      "textbookQuote": "以输卵管 结核最多见，为女性不孕的原因之一，其次是子宫内膜和卵巢结核。（五） 骨与关节结核病 骨关节结核多见于儿童和青少年，多由血源播散所致。1. 骨结核 骨结核多侵犯脊椎骨、指骨及长骨骨骺（股骨下端和胫骨上端）等处。病变常由松质 骨内的小结核病灶开始，以后可发展为干酪样坏死型或增生型。干酪样坏死型可见明显干酪样坏死和死骨形成。"
     },
     {
       "id": "2024_125",
@@ -2665,10 +2789,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第3章《局部血液循环障碍》· 书 p52（PDF p77）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 氮气栓塞",
+      "cardIds": [],
+      "textbookQuote": "2. 减压病 又称沉箱病（caisson disease）和潜水员病（diver disease），是气体栓塞的一种。人体 从高气压环境迅速进入常压或低气压环境，原来溶于血液、组织液和脂肪组织的气体（包括氧气、二氧 化碳和氮气）迅速游离形成气泡。"
     },
     {
       "id": "2024_126",
@@ -2686,10 +2811,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第13章《泌尿系统疾病》· 书 p261（PDF p286）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 急性弥漫性增生性肾小球肾炎",
+      "cardIds": [],
+      "textbookQuote": "第十三章 泌尿系统疾病 261 表13-2 原发性肾小球疾病特点 类型 发病机制 光镜 电镜 免疫荧光 临床表现 急性弥漫性增生 性肾小球肾炎 免疫复合物，循 环或植入的抗原 弥漫性系膜细 胞和内皮细胞 增生 上皮下驼峰状沉 积物 GBM 和系膜 区颗粒状IgG、 IgM 和C3 沉 积为主 急性肾炎综合征 急进性肾小球 肾炎 抗GBM "
     },
     {
       "id": "2024_127",
@@ -2707,10 +2833,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第13章《泌尿系统疾病》· 书 p252（PDF p277）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. Ⅰ型快速进行性肾小球肾炎",
+      "cardIds": [],
+      "textbookQuote": "抗体与足细胞小 凹上的抗原复合物结合，并激活补体。免疫复合物自细胞表 面脱落，形成典型的上皮下沉积物（图13-7）。免疫荧光检查 显示弥漫颗粒状分布的免疫球蛋白或补体沉积。电镜检查 显示毛细血管基膜与足细胞之间有许多小块状电子致密沉 积物。与人膜性肾小球病相关的抗原尚未被确定。"
     },
     {
       "id": "2024_128",
@@ -2728,10 +2855,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第10章《间质性肺疾病》· 书 p107（PDF p138）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 淋巴细胞比例增加",
+      "cardIds": [],
+      "textbookQuote": "1/3 以上的病人同 时有气流受限。（三） 支气管镜检查与支气管肺泡灌洗 支气管镜下可以见到因隆突下淋巴结肿大所致的气 管隆突增宽，气管和支气管黏膜受累所致的黏膜结节。BALF 检查主要显示淋巴细胞比例增加，CD4/ CD8 的比值增加（＞3.5）。"
     },
     {
       "id": "2024_129",
@@ -2749,10 +2877,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第94章《甲状腺疾病》· 书 p687（PDF p718）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 中性粒细胞比例增加",
+      "cardIds": [],
+      "textbookQuote": "GD 也能导致胸腺增大，甲亢控制后减小或消失。GD 可伴发重症肌无力。甲状腺毒症患者骨转换增加，尿钙、磷、胶原分解产物排出增多，血25- 羟维生素D3 水平降低，可 致骨量减少、骨质疏松。6. 造血系统 白细胞总数和中性粒细胞数量降低，淋巴细胞比例增加，红细胞数量增加，血小板 数量和凝血机制正常。偶见伴发特发性血小板减少性紫癜和恶性贫血。"
     },
     {
       "id": "2024_130",
@@ -2770,10 +2899,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第125章《中毒》· 书 p914（PDF p945）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 发绀",
+      "cardIds": [],
+      "textbookQuote": "【实验室检查】 高铁血红蛋白含量显著高于正常；尿亚硝酸盐定性检测阳性；心电图可表现为窦 性心动过速；伴有心肌损害时心肌酶偏高。【诊断】 详细询问病史，结合临床表现、相关实验室检查，尤其是出现不能用基础疾病或者 缺氧解释的皮肤黏膜发绀时，应高度怀疑亚硝酸盐中毒。"
     },
     {
       "id": "2024_131",
@@ -2791,10 +2921,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第125章《中毒》· 书 p881（PDF p912）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 黄疸",
+      "cardIds": [],
+      "textbookQuote": "第二章 中毒 881 胺或硝基苯等中毒时，血高铁血红蛋白含量增加，出现发绀。②皮肤发红：一氧化碳中毒时皮肤黏膜 呈樱桃红色。③黄疸：毒蕈、鱼胆或四氯化碳中毒损害肝脏，出现黄疸。2. 眼部表现 瞳孔扩大见于阿托品、莨菪碱类中毒；瞳孔缩小见于OPI、氨基甲酸酯类杀虫药中 毒；视神经炎见于甲醇中毒。"
     },
     {
       "id": "2024_132",
@@ -2812,10 +2943,11 @@
       },
       "answer": "D",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第43章《门静脉高压症》· 书 p454（PDF p493）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：D. 门静脉",
+      "cardIds": [],
+      "textbookQuote": "6. CT、CT 血管造影（CTA）或磁共振门静脉血管成像（MRPVG） 可辅助评估肝硬化程度、肝 脏和脾脏的大小及体积、门静脉系统有无血栓形成及血栓的程度、肝动脉和脾动脉直径、门静脉和脾 静脉直径、入肝血流，确定有无肝脏肿瘤，以及了解侧支血管的部位、大小及其范围，有助于指导手术 方式的选择。"
     },
     {
       "id": "2024_133",
@@ -2833,10 +2965,11 @@
       },
       "answer": "A",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第43章《门静脉高压症》· 书 p454（PDF p493）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：A. 肝动脉",
+      "cardIds": [],
+      "textbookQuote": "6. CT、CT 血管造影（CTA）或磁共振门静脉血管成像（MRPVG） 可辅助评估肝硬化程度、肝 脏和脾脏的大小及体积、门静脉系统有无血栓形成及血栓的程度、肝动脉和脾动脉直径、门静脉和脾 静脉直径、入肝血流，确定有无肝脏肿瘤，以及了解侧支血管的部位、大小及其范围，有助于指导手术 方式的选择。"
     },
     {
       "id": "2024_134",
@@ -2854,10 +2987,11 @@
       },
       "answer": "B",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第44章《胆道疾病》· 书 p475（PDF p514）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：B. 急性化脓性胆管炎",
+      "cardIds": [],
+      "textbookQuote": "【临床表现】 男女发病比例接近，青壮年多见。多数病人有反复胆道感染病史和 / 或胆道手术 史。本病除有急性胆管炎的Charcot 三联征外，还有休克、中枢神经系统受抑制表现，称为Reynolds 五联征。本病发病急骤，病情进展迅速，可分为肝外梗阻和肝内梗阻两种。"
     },
     {
       "id": "2024_135",
@@ -2875,10 +3009,11 @@
       },
       "answer": "C",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第45章《胰腺疾病》· 书 p488（PDF p527）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确项：C. 重症急性胰腺炎",
+      "cardIds": [],
+      "textbookQuote": "少数严重病人的胰腺出血可经腹膜后途径渗入皮下，在腰部、季肋部和下腹 部皮肤出现大片青紫色瘀斑，称Grey-Turner 征；若出现在脐周，称Cullen 征。部分病人可有呕血和便 血。血钙降低时，可出现手足抽搐。重症者可有DIC 表现及中枢神经系统症状，如感觉迟钝、意识模 糊乃至昏迷。"
     },
     {
       "id": "2024_136",
@@ -2896,12 +3031,13 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "第1章 · 书 p10（PDF p33）",
+      "sourcePage": "《生理学》第10版 第1章《绪论》· 书 p11（PDF p34）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确选项：A. 使FⅤ活化为FⅤa；B. 使FⅧ活化为FⅧa；C. 使FⅪ活化为FⅪa",
       "cardIds": [
         "phy_01_03"
-      ]
+      ],
+      "textbookQuote": "值得一提的是，并不是所有正反馈所建立的稳态都是有利于 机体的，在异常的情况下，过强的正反馈也会导致病理性改变，形成恶性循环（vicious cycle），加快疾 病的发展。例如，当机体某处小血管破裂时，各种凝血因子通过正反馈相继被激活，使血液凝固，形成 血凝块，将血管破口封住。"
     },
     {
       "id": "2024_137",
@@ -2919,12 +3055,13 @@
       },
       "answer": "AC",
       "source": "past_paper",
-      "sourcePage": "第4章 · 书 p94（PDF p117）",
+      "sourcePage": "《生理学》第10版 第4章《血液循环》· 书 p90（PDF p113）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确选项：A. 窦房结细胞；C. 房室结细胞",
       "cardIds": [
         "phy_04_01"
-      ]
+      ],
+      "textbookQuote": "根据动作电位去极化速度快慢又可将心肌细胞分为快反应细胞（fast response cell）和慢 反应细胞（slow response cell）。综合以上两个电生理学特性，心肌细胞可分为快反应工作细胞（心房 肌、心室肌细胞）、快反应自律细胞（浦肯野细胞）以及慢反应自律细胞（窦房结、房室结细胞等）。快反 动画"
     },
     {
       "id": "2024_138",
@@ -2942,10 +3079,11 @@
       },
       "answer": "ABCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生理学》第10版 第6章《消化和吸收》· 书 p173（PDF p196）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 前列环素；B. 生长抑素；C. 表皮生长因子；D. 降钙素生成相关肽",
+      "cardIds": [],
+      "textbookQuote": "另外，黏膜还会暴露于有毒物质，如高浓度的酒精、阿司匹林和其他非类固醇类抗 炎药等。但是，黏膜层并未经常受损伤以至糜烂、溃疡和出血。这是因为胃和十二指肠黏膜具有很强 的细胞保护作用（cytoprotection），即胃和十二指肠黏膜能合成和释放某些物质来防止或减轻各种有 害刺激对细胞造成的损伤和坏死。"
     },
     {
       "id": "2024_139",
@@ -2963,13 +3101,14 @@
       },
       "answer": "ABD",
       "source": "past_paper",
-      "sourcePage": "第11章 · 书 p340（PDF p363）",
+      "sourcePage": "《生理学》第10版 第7章《能量代谢与体温》· 书 p207（PDF p230）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确选项：A. 生长激素；B. 肾上腺素；D. 去甲肾上腺素",
       "cardIds": [
         "phy_11_01",
         "phy_11_02"
-      ]
+      ],
+      "textbookQuote": "寒冷刺激能引起下丘脑 释放促甲状腺激素释放激素，后者刺激腺垂体释放促甲状腺激素，数周后甲状腺的活动明显增强，甲 状腺激素大量分泌，通过上调线粒体数量和体积、UCP 表达及Na +-K +-ATP 酶转录等可使代谢率增加 20%～30%。此外，肾上腺素、去甲肾上腺素和生长激素等也能促进代谢性产热。"
     },
     {
       "id": "2024_140",
@@ -2987,10 +3126,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生理学》第10版 第10章《神经系统的功能》· 书 p326（PDF p349）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 闭汗；B. 瞳孔扩大；C. 心率加快",
+      "cardIds": [],
+      "textbookQuote": "例如，在动物发动防御反应时，可出现瞳孔扩大、出汗、心率加快、血压升高、骨骼肌血管舒张、皮肤和 内脏血管收缩等交感活动的改变。其意义在于重新分配各器官的血流量，使骨骼肌在格斗或逃跑时 获得充足的血供。在某些情况下也可表现为副交感神经系统活动的相对亢进，如食物性刺激可增强 消化液分泌和消化道运动；性兴奋时生殖器官血管舒张；"
     },
     {
       "id": "2024_141",
@@ -3008,12 +3148,13 @@
       },
       "answer": "BCD",
       "source": "past_paper",
-      "sourcePage": "第11章 · 书 p340（PDF p363）",
+      "sourcePage": "《生理学》第10版 第11章《内分泌》· 书 p364（PDF p387）",
       "editionNote": "",
-      "explanation": "",
+      "explanation": "正确选项：B. 皮质醇分泌过多；C. 甲状腺激素分泌过多；D. 甲状旁腺激素分泌过多",
       "cardIds": [
         "phy_11_01"
-      ]
+      ],
+      "textbookQuote": "而PTH 合成和分泌过多（如甲状旁腺功能亢进），可导致血钙增高和血 磷减低，将造成广泛的骨吸收、骨质疏松以及血钙过高所致的一系列功能障碍，如反复发作的肾结石、 消化性溃疡和神经系统症状。1. 对肾脏的作用 PTH 可促进肾远曲小管和集合管对钙的重吸收，减少尿钙排泄，升高血钙。"
     },
     {
       "id": "2024_142",
@@ -3031,10 +3172,11 @@
       },
       "answer": "AB",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第26章《血液的生物化学》· 书 p487（PDF p516）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. ALA 合酶；B. 亚铁螯合酶",
+      "cardIds": [],
+      "textbookQuote": "（二） 重金属抑制ALA 脱水酶与亚铁螯合酶活性 ALA 脱水酶虽然也可被血红素抑制，但并不引起明显的生理效应，因为此酶的活性较ALA 合酶 强80 倍，故血红素的抑制基本上是通过ALA 合酶起作用。ALA 脱水酶和亚铁螯合酶对重金属（例如 铅）的抑制均非常敏感，因此血红素合成的抑制是铅中毒的重要体征。"
     },
     {
       "id": "2024_143",
@@ -3052,10 +3194,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第18章《常用的分子生物学技术》· 书 p348（PDF p377）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 酵母双杂交；B. 免疫共沉淀；C. GST Pull-down",
+      "cardIds": [],
+      "textbookQuote": "本部分简要介绍标 签蛋白质（tagged protein）牵拉沉淀实验（pull-down experiment）和酵母双杂交系统。（一） 利用重组表达的融合标签捕获相互作用的蛋白质复合物 标签蛋白质牵拉沉淀实验是基于亲和色谱原理，分析蛋白质体外直接相互作用的方法。"
     },
     {
       "id": "2024_144",
@@ -3073,10 +3216,11 @@
       },
       "answer": "ABD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第18章《常用的分子生物学技术》· 书 p354（PDF p383）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. PCR 结合测序技术；B. 核酸蛋白质相互作用技术；D. 生物信息学预测",
+      "cardIds": [],
+      "textbookQuote": "354 第三篇 分子生物学 1. PCR 结合测序技术分析启动子结 构 该方法最为简单和直接，即根据基因的启 动子序列，设计一对引物，然后以PCR 扩增启 动子，经克隆测序分析启动子序列。2. 核酸- 蛋白质相互作用研究技术分析 启动子 EMSA 和ChIP 等核酸- 蛋白质相互 作用技术就能确定基因序列中含有的反式作用 因子结合位点。"
     },
     {
       "id": "2024_145",
@@ -3094,10 +3238,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第23章《癌症的分子基础》· 书 p441（PDF p470）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. RB；B. P53；C. P16",
+      "cardIds": [],
+      "textbookQuote": "表23-3 常见的抑癌基因及其编码产物 名称 染色体定位 相关肿瘤 编码产物及功能 TP53 17p13.1 多种肿瘤 转录因子p53，细胞周期负调节和诱发 细胞凋亡 RB 13q14.2 视网膜母细胞瘤和骨肉瘤等 转录因子p105RB PTEN 10q23.3 胶质瘤、膀胱癌、前列腺癌和子宫内膜癌等 磷脂类信使的去磷酸化，抑制PI3K-"
     },
     {
       "id": "2024_146",
@@ -3115,10 +3260,11 @@
       },
       "answer": "ABCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第25章《肝的生物化学》· 书 p481（PDF p510）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 葡萄糖醛酸基；B. 硫酸根；C. 乙酰基；D. 甘氨酰基",
+      "cardIds": [],
+      "textbookQuote": "除了各种代谢，肝还可以通过生物转化反应提高某些内源性代谢产物或异源物水溶性和极性，易 于从尿或胆汁排出。生物转化分两相反应，第一相反应包括氧化、还原和水解；第二相反应是结合反 应，主要与葡萄糖醛酸、硫酸和乙酰基等结合。生物转化反应具有连续性、多样性和解毒与致毒的双 重性特点。胆汁是肝细胞分泌的兼具消化液和排泄液的液体。"
     },
     {
       "id": "2024_147",
@@ -3136,10 +3282,11 @@
       },
       "answer": "AB",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《生物化学与分子生物学》第10版 第8章《脂质代谢》· 书 p156（PDF p185）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 卵磷脂；B. 脑磷脂",
+      "cardIds": [],
+      "textbookQuote": "第二篇 代谢及其调节 156 （二） 甘油磷脂合成有两条途径 1. 磷脂酰胆碱和磷脂酰乙醇胺通过甘油二酯途径合成 甘油二酯是该途径的重要中间物， 胆碱（choline）和乙醇胺（ethanolamine）被活化成CDP- 胆碱（CDP-choline）和CDP- 乙醇胺（CDP- ethanolamine）后，分别与甘油二酯缩合，生成磷脂"
     },
     {
       "id": "2024_148",
@@ -3157,10 +3304,11 @@
       },
       "answer": "AB",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第6章《肿瘤》· 书 p111（PDF p136）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. RAS；B. MYC",
+      "cardIds": [],
+      "textbookQuote": "这种突变的Ras 蛋白不受上游信号控制，持续促进 细胞增殖（见图6-24）。2. 基因扩增（gene amplification） 特定基因过度复制（与基因组中其他基因的复制不成比例），其 拷贝数增加，导致特定的基因产物过量表达（overexpression）。例如，神经母细胞瘤中发生的NMYC 扩 增，乳腺癌、胃癌中HER2 基因扩增。"
     },
     {
       "id": "2024_149",
@@ -3178,10 +3326,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第4章《炎症》· 书 p60（PDF p85）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 稀释毒素；B. 杀灭病原体；C. 限制细菌扩散",
+      "cardIds": [],
+      "textbookQuote": "通常情况下，渗出液对机体具有积极意义：①稀释和中和毒素，减轻毒素对局部组织的损伤作用；②为局部浸润的白细胞带来营养物质，运走代谢产物；③渗出液中所含的抗体和补体有利于消灭病原 体；④渗出液中的纤维蛋白交织成网，不仅可限制病原微生物的扩散，还有利于白细胞吞噬消灭病原 图4-1 炎症反应的多步骤过程 动画"
     },
     {
       "id": "2024_150",
@@ -3199,10 +3348,11 @@
       },
       "answer": "AB",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第18章《传染病》· 书 p349（PDF p374）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 结核病；B. 伤寒",
+      "cardIds": [],
+      "textbookQuote": "最初为局灶性结核病变，继而发生干酪样坏 死，然后破坏肾乳头而破入肾盂成为结核性空洞（图18-8）。以后由 于病变的继续扩大，形成多个空洞，最后可使肾仅剩一空壳，肾功能 丧失。干酪样坏死物随尿下行，常使输尿管和膀胱感染。输尿管黏 膜可发生溃疡和形成结核性肉芽肿，使管壁增厚、管腔狭窄，甚至阻 塞，而引起肾盂积水或积脓。"
     },
     {
       "id": "2024_151",
@@ -3220,10 +3370,11 @@
       },
       "answer": "AB",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第14章《生殖系统和乳腺疾病》· 书 p274（PDF p299）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 均为男性遗传起源；B. 核型为二倍体",
+      "cardIds": [],
+      "textbookQuote": "（一） 病因和发病机制 病因未明，近年来葡萄胎染色体研究表明，80% 以上完全性葡萄胎为46XX，可能在受精时，父方的 单倍体精子23X 在空卵中自我复制而成纯合子46XX，两组染色体均来自父方。其余的完全性葡萄胎 为空卵在受精时和两个精子（23X 或23Y）结合，染色体核型为46XX 或46XY，这提示完全性葡萄胎均 为男性遗传起源。"
     },
     {
       "id": "2024_152",
@@ -3241,10 +3392,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第15章《内分泌系统疾病》· 书 p294（PDF p319）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 滤泡上皮细胞增生呈高柱状；B. 滤泡周围的胶质中有大量吸收空泡；C. 间质中有大量淋巴细胞浸润",
+      "cardIds": [],
+      "textbookQuote": "（一） 病理变化 1. 肉眼观 病变甲状腺弥漫性对称性增 大，为正常的2～4 倍，表面光滑，血管充血，质较 软，切面灰红呈分叶状，胶质少，无结节，质实如 肌肉样。2. 光镜下 包括：①滤泡上皮增生呈高柱 状，有的呈乳头样增生，并有小滤泡形成；②滤泡 腔内胶质稀薄，滤泡周边胶质出现许多大小不一 的上皮细胞的吸收空泡；"
     },
     {
       "id": "2024_153",
@@ -3262,10 +3414,11 @@
       },
       "answer": "ACD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《病理学》第10版 第11章《消化系统疾病》· 书 p202（PDF p227）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. HAV；C. HCV；D. HEV",
+      "cardIds": [],
+      "textbookQuote": "表11-3 各型肝炎病毒的特点 肝炎病毒型 病毒性质 潜伏期/ 周 传染途径 转成慢性肝炎的概率 发生重症肝炎的概率 HAV 单链RNA 2～6 粪- 口 罕见 0.1%～0.4% HBV DNA 4～26 密切接触、 输血、静脉注射 5%～10% ＜1% HCV 单链RNA 2～26 同上 ＞70% 极少 HDV 缺陷型RNA 4～7 "
     },
     {
       "id": "2024_154",
@@ -3283,10 +3436,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第15章《急性呼吸窘迫综合征》· 书 p143（PDF p174）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 重症急性胰腺炎；B. 脓毒症；C. 误吸",
+      "cardIds": [],
+      "textbookQuote": "通过CT 观察发现， ARDS 肺部形态改变具有两个特点，一是肺水肿和肺不张在肺内呈“不均一”分布，即在重力依赖区 表2-15-1 急性呼吸窘迫综合征的常见危险因素 肺炎 非肺源性感染中毒症 胃内容物吸入 大面积创伤 肺挫伤 胰腺炎 吸入性肺损伤 重度烧伤 非心源性休克 药物过量 输血相关急性肺损伤 肺血管炎 溺水"
     },
     {
       "id": "2024_155",
@@ -3304,10 +3458,11 @@
       },
       "answer": "BC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第22章《高血压》· 书 p271（PDF p302）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：B. 是否伴有急性心力衰竭；C. 是否伴有高血压脑病",
+      "cardIds": [],
+      "textbookQuote": "高血压亚急症（hypertensive urgencies）是 指血压明显升高但不伴严重临床症状及进行性靶器官损害。病人可以有血压明显升高造成的症状， 如头痛、胸闷、鼻出血和烦躁不安等。血压升高的程度不是区别高血压急症与亚急症的标准，区别两 者的唯一标准是有无新近发生的急性进行性靶器官损害。"
     },
     {
       "id": "2024_156",
@@ -3325,10 +3480,11 @@
       },
       "answer": "CD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第52章《胰腺炎》· 书 p443（PDF p474）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：C. 血清淀粉酶正常或降低；D. 血钙降低",
+      "cardIds": [],
+      "textbookQuote": "血清淀粉酶、脂肪酶的高低与病情程度无确切关联，部分重症胰腺炎病人胰酶可正常或轻度升 高。胰源性胸腔积液、腹腔积液、胰腺假性囊肿囊液的上述两个胰酶水平常明显升高。"
     },
     {
       "id": "2024_157",
@@ -3346,10 +3502,11 @@
       },
       "answer": "ABC",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第59章《原发性肾小球疾病》· 书 p480（PDF p511）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 微小病变型肾病；B. 膜性肾病；C. 狼疮肾炎",
+      "cardIds": [],
+      "textbookQuote": "表5-2-1 肾病综合征的分类和常见病因 分类 儿童 青少年 中老年 原发性 微小病变型肾病 系膜增生性肾小球肾炎 微小病变型肾病 局灶节段性肾小球硬化 系膜毛细血管性肾小球肾炎 膜性肾病 继发性 过敏性紫癜肾炎 乙型肝炎病毒相关性肾炎 狼疮性肾炎 狼疮性肾炎 过敏性紫癜肾炎 乙型肝炎病毒相关性肾炎 糖尿病肾脏病 肾淀粉样变性 骨髓瘤性肾"
     },
     {
       "id": "2024_158",
@@ -3367,10 +3524,11 @@
       },
       "answer": "AD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第82章《出血性疾病概述》· 书 p617（PDF p648）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. vWF 测定；D. TM 测定",
+      "cardIds": [],
+      "textbookQuote": "（1） 血管异常：血vWF、内皮素 -1（ET-1）及TM 测定等。（2） 血小板异常：血小板计数及形态学，血小板聚集试验，血小板表面P- 选择素（CD62P）、直接血 小板抗原（GPⅡb/Ⅲa 和GPⅠb/Ⅸ）单克隆抗体固相检测等。国际血栓与止血协会（ISTH）建议使用 流式细胞术评估遗传性和获得性血小板数量和功能紊乱。"
     },
     {
       "id": "2024_159",
@@ -3388,10 +3546,11 @@
       },
       "answer": "BCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《内科学》第10版 第90章《总论》· 书 p661（PDF p692）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：B. ¹³¹I 治疗；C. 急诊甲状腺切除术；D. 碘剂治疗",
+      "cardIds": [],
+      "textbookQuote": "四、 病因诊断 （一） 免疫学检查 通过测定血浆中存在的相关自身抗体可确定疾病与自身免疫有关，如谷氨酸 脱羧酶抗体（GADA）对1 型糖尿病诊断具有重要意义，Graves 病可检出TSH 受体抗体（TRAb），而桥 本甲状腺炎中可检出甲状腺过氧化物酶抗体（TPOAb）及甲状腺球蛋白抗体（TgAb）。"
     },
     {
       "id": "2024_160",
@@ -3409,10 +3568,11 @@
       },
       "answer": "ABCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第11章《肿瘤》· 书 p92（PDF p131）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 胃部分切除术；B. 胃远端/近端大部分切除术或全胃切除术；C. 胃癌扩大根治术；D. 联合脏器切除术",
+      "cardIds": [],
+      "textbookQuote": "3） 根治术及扩大根治术：将恶性肿瘤所在器官的部分或全部连同区域淋巴结整块切除的手术 称为癌根治术，若切除超过常规清扫范围，则称为扩大根治术。根治术只是手术方式的一种，其所谓 “根治”是针对切除范围而言的，术后仍有不同程度的复发率；反之，其他手术方式也有一定的治愈 率。对某一特定肿瘤选用何种手术应根据临床研究积累的证据而定。"
     },
     {
       "id": "2024_161",
@@ -3430,10 +3590,11 @@
       },
       "answer": "ABCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第39章《小肠疾病》· 书 p397（PDF p436）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 肝硬化门静脉高压；B. 腹腔感染；C. 真性红细胞增多症；D. 脾切除术后",
+      "cardIds": [],
+      "textbookQuote": "③肠系膜上静脉血栓形成（superior mesenteric venous thrombosis），可继发于腹腔感染、肝硬化门静脉高压致血流淤滞、真性红细胞增多症、 血液高凝状态、脾切除术后、妊娠或口服避孕药、外伤或手术造成血管损伤等。"
     },
     {
       "id": "2024_162",
@@ -3451,10 +3612,11 @@
       },
       "answer": "ACD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第43章《门静脉高压症》· 书 p454（PDF p493）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 血清胆红素；C. 血清白蛋白；D. 凝血酶原时间",
+      "cardIds": [],
+      "textbookQuote": "表43-1 Child-Pugh 分级 项目 异常程度得分 1 2 3 血清胆红素 /（μmol/L） ＜34.2 34.2～51.3 ＞51.3 血浆白蛋白 /（g/L） ＞35 28～35 ＜28 凝血酶原延长时间 /s 1～3 4～6 ＞6 腹水 无 少量，易控制 中等量，难控制 肝性脑病 无 轻度 中度以上 注：总分5～6 分者肝"
     },
     {
       "id": "2024_163",
@@ -3472,10 +3634,11 @@
       },
       "answer": "ABCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第44章《胆道疾病》· 书 p469（PDF p508）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 肝脏损伤；B. 胆囊炎；C. 胆管结石；D. 肝脏肿瘤",
+      "cardIds": [],
+      "textbookQuote": "④胆囊壁增厚（＞3mm）即伴有慢性 胆囊炎。行胆囊切除术时，有下列情况应同时行胆总管探查术：①术前病史、临床表现或影像学检查提示 胆总管有梗阻，包括梗阻性黄疸，胆总管结石，反复发作胆绞痛、胆管炎、胰腺炎；②术中证实胆总管有 病变，如术中胆道造影证实或扪及胆总管内有结石、蛔虫、肿块；"
     },
     {
       "id": "2024_164",
@@ -3493,10 +3656,11 @@
       },
       "answer": "ABCD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第69章《颈、腰椎退行性疾病》· 书 p719（PDF p758）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 双足踩棉花感；B. 双上肢麻木无力，浅反射减弱或消失；C. 二便功能障碍；D. 双下肢麻木无力，腱反射活跃或亢进",
+      "cardIds": [],
+      "textbookQuote": "病人出现上肢或下肢麻木无力、僵硬，双足踩棉花感，束带感，双手精细动作障碍。后期可出现二 便功能障碍。检查时可有感觉障碍平面，肌力减退，四肢腱反射活跃或亢进，而浅反射减弱或消失。Hoffmann 征、Babinski 征等病理征可呈阳性。"
     },
     {
       "id": "2024_165",
@@ -3514,10 +3678,11 @@
       },
       "answer": "ACD",
       "source": "past_paper",
-      "sourcePage": "",
+      "sourcePage": "《外科学》第10版 第25章《颈部疾病》· 书 p243（PDF p282）",
       "editionNote": "",
-      "explanation": "",
-      "cardIds": []
+      "explanation": "正确选项：A. 低热、盗汗、消瘦等全身症状；C. 疼痛是最早出现的症状；D. 寒性脓肿是少数患者就诊的原因",
+      "cardIds": [],
+      "textbookQuote": "少部分病人还可有低热、盗汗、食欲缺乏、消瘦等 全身症状。【诊断】 根据结核病接触史及局部体征，特别是已形成寒性脓肿，或已破溃形成经久不愈的窦道 或溃疡时，多可明确诊断。如果鉴别困难，可穿刺或切除一个或数个淋巴结做病理检查。【治疗】 1. 全身治疗 注意营养和休息。"
     }
   ]
 }
