@@ -1,4 +1,4 @@
-const CACHE_NAME = "kaoyan306-v2";
+const CACHE_NAME = "kaoyan306-v3";
 const CORE = ["./", "./index.html", "./manifest.json", "./data/catalog.json"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(CORE))); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k))))); });

@@ -848,7 +848,7 @@ function renderQ(q) {
       ${testSubmitted ? (pick===q.answer ? `<span class="pill pill-ok">✔ 正确</span>` : `<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`) : ''}
     </div>
     <div class="q-stem">${esc(q.stem)}</div>
-    ${["A","B","C","D"].map(k=>{
+    ${["A","B","C","D","E"].filter(k=>q.options&&q.options[k]).map(k=>{
       const p=pick.includes(k), a=(q.answer||"").includes(k);
       let cls=""; if(!testSubmitted&&p)cls="selected"; if(testSubmitted){if(a&&p)cls="right";else if(a&&!p)cls=isX?"missed":"right";else if(!a&&p)cls="wrong";}
       const mk=(!testSubmitted&&isX)?`<span class="elim-group" onclick="event.stopPropagation()">${["✓","✗","?"].map(m=>`<button class="elim-btn ${elim[k]===m?'on':''}" onclick="if(!testElim['${q.id}'])testElim['${q.id}']={};testElim['${q.id}']['${k}']=testElim['${q.id}']['${k}']==='${m}'?'':'${m}';renderTest();">${m}</button>`).join("")}</span>`:"";
