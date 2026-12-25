@@ -226,7 +226,7 @@
       <select id="sLvl1" onchange="onStudyLvl1()"></select>
       <select id="sLvl2" onchange="onStudyLvl2()"></select>
       <select id="sLvl3" onchange="renderStudy()"></select>
-      <input id="lecSearchInp" type="text" placeholder="搜索讲义/卡片…" oninput="renderStudy()" style="width:140px;" />
+      <input id="lecSearchInp" type="search" name="study_filter_q" autocomplete="off" readonly onfocus="this.removeAttribute('readonly')" placeholder="搜索讲义/卡片…" oninput="renderStudy()" style="width:140px;" />
       <div style="margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;" id="clozeChips" class="hidden">
         <button class="chip active" data-cloze="none" onclick="setCloze('none')">原样</button>
         <button class="chip" data-cloze="key" onclick="setCloze('key')">遮讲义重点</button>
@@ -319,9 +319,9 @@
       <div class="panel">
         <div class="side-title">☁️ 跨端云同步（按 Sync ID 分桶隔离）</div>
         <div style="display:grid;gap:7px;">
-          <input id="cfgWorkerUrl" placeholder="Worker 地址" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
-          <input id="cfgSyncId" placeholder="个人 Sync ID" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
-          <input id="cfgPasscode" type="password" placeholder="同步口令（Passcode）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgWorkerUrl" autocomplete="off" placeholder="Worker 地址" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgSyncId" autocomplete="off" placeholder="个人 Sync ID" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgPasscode" type="password" autocomplete="new-password" placeholder="同步口令（Passcode）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
           <button class="btn btn-sm btn-primary" onclick="saveCloudCfg()">保存配置</button>
@@ -334,9 +334,9 @@
       <div class="panel">
         <div class="side-title">🤖 BYOK AI 辅导（仅存本机）</div>
         <div style="display:grid;gap:7px;">
-          <input id="cfgAiBase" placeholder="Base URL" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
-          <input id="cfgAiModel" placeholder="模型名" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
-          <input id="cfgAiKey" type="password" placeholder="API Key（sk-...）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgAiBase" autocomplete="off" placeholder="Base URL" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgAiModel" autocomplete="off" placeholder="模型名" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgAiKey" type="password" autocomplete="new-password" placeholder="API Key（sk-...）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
         </div>
         <button class="btn btn-sm btn-primary" style="margin-top:8px;" onclick="saveAiCfg()">保存 AI 设置</button>
       </div>
@@ -1213,6 +1213,7 @@ window.resetProgress = () => { if(!confirm("确定重置全部进度？"))return
   await loadData();
   initStudySelectors();
   initTestSelectors();
+  document.getElementById("lecSearchInp").value = "";
   renderPlanStrip();
   renderStudy();
   renderSettings();
