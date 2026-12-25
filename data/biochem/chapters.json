@@ -4,222 +4,143 @@
     "title": "糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物",
     "label": "专题1",
     "sections": [
-      "（二）无氧氧化：葡萄糖→丙酮酸→乳酸",
-      "（三）有氧氧化：葡萄糖→丙酮酸→乙酰",
-      "（一）关键酶的特点",
-      "（二）关键酶活性的调节方式",
-      "（四）糖有氧氧化的关键酶"
+      "（一）成熟红细胞代谢"
     ],
-    "cardCount": 5
+    "cardCount": 1
   },
   {
     "chapter": 2,
     "title": "氧化磷酸化",
     "label": "专题2",
-    "sections": [
-      "一、胞浆H 穿梭进入线粒体",
-      "二、ATP",
-      "（一）概述",
-      "（二）构成",
-      "四、氧化磷酸化的调节"
-    ],
-    "cardCount": 5
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 3,
     "title": "磷酸戊糖途径、糖原、糖异生",
     "label": "专题3",
-    "sections": [
-      "一、磷酸戊糖途径（胞浆）",
-      "三、糖异生（线粒体和胞浆）",
-      "专题串联·糖代谢小结",
-      "（一）关键酶"
-    ],
-    "cardCount": 4
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 4,
     "title": "血浆脂蛋白",
     "label": "专题4",
-    "sections": [
-      "核心精讲·血浆脂蛋白",
-      "一、脂蛋白的分类",
-      "二、载脂蛋白apo 作为",
-      "三、脂蛋白的降解"
-    ],
-    "cardCount": 4
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 5,
     "title": "磷脂代谢、胆固醇代谢和胆汁酸",
     "label": "专题5",
-    "sections": [
-      "（一）胆固醇的酯化（在第3 号碳原子",
-      "（二）胆固醇的合成",
-      "（三）胆固醇的分解"
-    ],
-    "cardCount": 3
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 6,
     "title": "脂肪代谢",
     "label": "专题6",
-    "sections": [
-      "（二）甘油二酯途径",
-      "（一）脂肪动员",
-      "（二）利用甘油",
-      "（三）脂肪酸的分解（β 氧化）",
-      "三、必需脂肪酸（属于多不饱和脂肪酸）"
-    ],
-    "cardCount": 5
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 7,
     "title": "氨基酸代谢 & 氨基酸",
     "label": "专题7",
-    "sections": [
-      "一、氨基酸的脱羧基",
-      "二、转氨基",
-      "（一）肝、肾、脑的联合脱氨基=转氨基",
-      "（二）运输NH3（丙氨酸、谷氨酰胺）",
-      "专题串联·氨基酸（见思维导图·氨基酸"
-    ],
-    "cardCount": 5
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 8,
     "title": "蛋白质",
     "label": "专题8",
-    "sections": [
-      "核心精讲"
-    ],
-    "cardCount": 1
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 9,
     "title": "核苷酸代谢",
     "label": "专题9",
     "sections": [
-      "一、概述",
-      "（一）分解",
-      "（二）补救合成",
       "（三）从头合成"
     ],
-    "cardCount": 5
+    "cardCount": 1
   },
   {
     "chapter": 10,
     "title": "胆色素代谢",
     "label": "专题10",
-    "sections": [
-      "二、血红素的合成"
-    ],
-    "cardCount": 1
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 11,
     "title": "生物转化",
     "label": "专题11",
-    "sections": [
-      "核心精讲"
-    ],
-    "cardCount": 1
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 12,
     "title": "酶",
     "label": "专题12",
-    "sections": [
-      "一、所有酶都有活性中心",
-      "（一）酶和一般催化剂的共同点",
-      "（二）酶和一般催化剂的不同点",
-      "三、酶的调节",
-      "四、酶促反应速率"
-    ],
-    "cardCount": 5
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 13,
     "title": "维生素",
     "label": "专题13",
-    "sections": [
-      "核心精讲"
-    ],
-    "cardCount": 1
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 14,
     "title": "小基因",
     "label": "专题14",
-    "sections": [
-      "思维导图·分子生物学技术等"
-    ],
-    "cardCount": 1
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 15,
     "title": "核酸",
     "label": "专题15",
     "sections": [
-      "一、概述",
-      "二、一级结构",
-      "（一）B-DNA 的二级/双螺旋结构",
-      "（二）DNA 的高级/超螺旋结构",
-      "（三）DNA 的变性"
+      "（二）翻译的载体——tRNA"
     ],
-    "cardCount": 5
+    "cardCount": 1
   },
   {
     "chapter": 16,
     "title": "DNA的合成",
     "label": "专题16",
-    "sections": [
-      "核心精讲·DNA 的合成",
-      "（二）双向复制",
-      "（四）高保真性",
-      "（二）原核的DNA 聚合酶举例——D",
-      "（三）拓扑异构酶"
-    ],
-    "cardCount": 5
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 17,
     "title": "转录",
     "label": "专题17",
-    "sections": [
-      "（一）模板",
-      "（二）原料",
-      "（三）RNA 聚合酶",
-      "（一）起始",
-      "（二）延长"
-    ],
-    "cardCount": 5
+    "sections": [],
+    "cardCount": 0
   },
   {
     "chapter": 18,
     "title": "翻译",
     "label": "专题18",
     "sections": [
-      "（一）原料——编码氨基酸",
-      "（二）直接模板——mRNA",
-      "（三）载体——tRNA",
-      "（四）场所——核糖体/核蛋白体",
-      "（五）蛋白因子"
+      "（一）起始"
     ],
-    "cardCount": 5
+    "cardCount": 1
   },
   {
     "chapter": 19,
     "title": "基因表达调控",
     "label": "专题19",
     "sections": [
-      "一、基因表达的特点",
-      "二、DNA 和染色质水平的基因表达调",
-      "（一）原核——操纵子",
-      "（二）真核的转录起始水平基因表达调控",
-      "四、转录后水平的基因表达调控（主要影"
+      "二、DNA 和染色质水平的基因表达调"
     ],
-    "cardCount": 5
+    "cardCount": 1
   },
   {
     "chapter": 20,

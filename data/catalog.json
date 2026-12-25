@@ -1,6 +1,6 @@
 {
   "appTitle": "西医综合 306 · 随身背",
-  "version": "v0.3",
+  "version": "v0.5",
   "textbookEdition": "人卫第10版（2024）",
   "axes": [
     {
@@ -42,7 +42,7 @@
       "share": 12,
       "offset": 29,
       "ready": true,
-      "cardCount": 71,
+      "cardCount": 5,
       "lectureCount": 21
     },
     {
@@ -52,7 +52,7 @@
       "share": 12,
       "offset": 25,
       "ready": true,
-      "cardCount": 106,
+      "cardCount": 73,
       "lectureCount": 26
     },
     {
@@ -62,7 +62,7 @@
       "share": 33,
       "offset": 31,
       "ready": true,
-      "cardCount": 273,
+      "cardCount": 169,
       "lectureCount": 57
     },
     {
@@ -72,7 +72,7 @@
       "share": 23,
       "offset": 39,
       "ready": true,
-      "cardCount": 181,
+      "cardCount": 113,
       "lectureCount": 38
     },
     {
@@ -82,7 +82,7 @@
       "share": 6,
       "offset": 0,
       "ready": true,
-      "cardCount": 2,
+      "cardCount": 0,
       "lectureCount": 1
     }
   ]

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
-<title>西医综合 306 · 随身背（v0.3 教材锚定精讲版）</title>
+<title>西医综合 306 · 随身背（v0.5 导图挖空+精读版）</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1d4ed8">
 <style>
@@ -118,6 +118,15 @@
   .mm-label.leaf-hide { color: transparent; border: 1px dashed var(--primary); user-select: none; }
   .mm-label.leaf-hide.shown { color: var(--teal); background: var(--teal-bg); border-style: solid; }
 
+  /* Interactive Image-Occlusion Mind Map Viewer */
+  .mm-viewer-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; padding: 8px 10px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); }
+  .mm-stage-scroll { overflow: auto; max-height: 75vh; border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 4px; }
+  .mm-stage { position: relative; display: inline-block; transform-origin: top left; line-height: 0; }
+  .mm-stage img { display: block; width: 100%; height: auto; user-select: none; -webkit-user-drag: none; }
+  .mm-pill { position: absolute; background: #52c41a; border: 1.5px solid #237804; border-radius: 6px; cursor: pointer; transition: opacity .15s, background .15s; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .mm-pill:hover { filter: brightness(1.06); }
+  .mm-pill.revealed { background: rgba(21,128,61,0.08); border: 1.5px dashed rgba(21,128,61,0.55); box-shadow: none; }
+
   .chain-wrap { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; }
   .chain-step { padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); font-size: 13.5px; cursor: pointer; }
   .chain-step.locked { opacity: .45; border-style: dashed; text-align: center; color: var(--muted); }
@@ -185,7 +194,7 @@
 <header class="topbar">
   <div class="brand">
     <span class="brand-title">西医综合 306 · 随身背</span>
-    <span class="brand-badge">v0.3 · 第10版原文锚定</span>
+    <span class="brand-badge">v0.5 · 导图挖空+精读版</span>
   </div>
   <nav class="nav-tabs">
     <button class="nav-tab active" data-tab="study">背诵</button>
@@ -218,9 +227,9 @@
       <select id="sLvl2" onchange="onStudyLvl2()"></select>
       <select id="sLvl3" onchange="renderStudy()"></select>
       <input id="lecSearchInp" type="text" placeholder="搜索讲义/卡片…" oninput="renderStudy()" style="width:140px;" />
-      <div style="margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;" id="clozeChips">
-        <button class="chip" data-cloze="none" onclick="setCloze('none')">原样</button>
-        <button class="chip active" data-cloze="key" onclick="setCloze('key')">遮讲义重点</button>
+      <div style="margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;" id="clozeChips" class="hidden">
+        <button class="chip active" data-cloze="none" onclick="setCloze('none')">原样</button>
+        <button class="chip" data-cloze="key" onclick="setCloze('key')">遮讲义重点</button>
         <button class="chip" data-cloze="value" onclick="setCloze('value')">遮数值</button>
         <button class="chip" data-cloze="dir" onclick="setCloze('dir')">遮方向·词</button>
         <button class="chip" data-cloze="all" onclick="setCloze('all')">全遮正文</button>
@@ -350,6 +359,7 @@ let CHAPTER_CACHE = {};
 let CARD_CACHE = {};
 let LEC_CACHE = {};
 let MINDMAPS = [];
+let MM_PHYSIO_OCC = null;
 let DRILLS = [];
 let TTSX_QS = [];
 let EXAM_INDEX = [];
@@ -357,6 +367,9 @@ let EXAMS = {};
 let ALL_QUESTIONS = [];
 let CARD_MAP = {};
 let Q_MAP = {};
+let _mindmapsLoaded = false;
+let _testBanksLoaded = false;
+let _examLoading = {};
 
 let state = {
   dark: false, dailyGoal: 20, dailyReviewCap: 50, srsEnabled: true,
@@ -387,9 +400,10 @@ function scoreOfQuestion(q) {
 
 let curTab = "study";
 let studyView = "lecture";
-let clozeMode = "key";       // none | key | value | dir | all
+let clozeMode = "none";      // none | key | value | dir | all
 let planPanelOpen = false;
 let cardIdx = 0, lecIdx = 0, revealedChainSteps = 1, revealAllBody = false, mmHideLeaves = false;
+let mmPageIdx = 0, mmZoom = 100, mmRevealed = {};
 
 // Practice Test state (supports instant single-question check)
 let qSource = "all";
@@ -407,19 +421,55 @@ async function loadData() {
   if (EMBEDDED_DATA) {
     CATALOG = EMBEDDED_DATA.catalog; CHAPTER_CACHE = EMBEDDED_DATA.chapters;
     CARD_CACHE = EMBEDDED_DATA.cards; LEC_CACHE = EMBEDDED_DATA.lectures;
-    MINDMAPS = EMBEDDED_DATA.mindmaps || []; DRILLS = EMBEDDED_DATA.drills || [];
+    MINDMAPS = EMBEDDED_DATA.mindmaps || [];
+    MM_PHYSIO_OCC = EMBEDDED_DATA.mindmapPhysioOcc || null;
+    DRILLS = EMBEDDED_DATA.drills || [];
     TTSX_QS = EMBEDDED_DATA.ttsxQuestions || []; EXAM_INDEX = EMBEDDED_DATA.examIndex || [];
     EXAMS = EMBEDDED_DATA.exams || {};
+    _mindmapsLoaded = true;
+    _testBanksLoaded = true;
   } else {
     CATALOG = await (await fetch("data/catalog.json")).json();
-    MINDMAPS = await (await fetch("data/mindmaps.json")).json().catch(()=>[]);
-    DRILLS = await (await fetch("data/physio/drills.json")).json().catch(()=>[]);
-    TTSX_QS = await (await fetch("data/ttsx_questions.json")).json().catch(()=>[]);
     EXAM_INDEX = await (await fetch("data/exams/index.json")).json().catch(()=>[]);
-    for (const e of EXAM_INDEX) EXAMS[e.year] = await (await fetch(e.file)).json();
     await ensureSubjectLoaded("physio");
   }
   rebuildIndexes();
+}
+async function ensureMindmapsLoaded() {
+  if (EMBEDDED_DATA || _mindmapsLoaded) return;
+  const [mm, occ] = await Promise.all([
+    fetch("data/mindmaps.json").then(r=>r.ok?r.json():[]).catch(()=>[]),
+    fetch("data/mindmaps_physio_occlusion.json").then(r=>r.ok?r.json():null).catch(()=>null),
+  ]);
+  MINDMAPS = mm || [];
+  MM_PHYSIO_OCC = occ || null;
+  _mindmapsLoaded = true;
+}
+async function ensureTestBanksLoaded() {
+  if (EMBEDDED_DATA || _testBanksLoaded) return;
+  const [drills, ttsx] = await Promise.all([
+    fetch("data/physio/drills.json").then(r=>r.ok?r.json():[]).catch(()=>[]),
+    fetch("data/ttsx_questions.json").then(r=>r.ok?r.json():[]).catch(()=>[]),
+  ]);
+  DRILLS = drills || [];
+  TTSX_QS = ttsx || [];
+  _testBanksLoaded = true;
+  const latestComplete = EXAM_INDEX.find(e => (e.has_ans || 0) >= 100);
+  if (latestComplete) await ensureExamLoaded(latestComplete.year, false);
+  rebuildIndexes();
+}
+async function ensureExamLoaded(yr, doRebuild=true) {
+  yr = Number(yr);
+  if (!yr || EMBEDDED_DATA || EXAMS[yr] || _examLoading[yr]) return;
+  const entry = EXAM_INDEX.find(e => Number(e.year) === yr);
+  if (!entry) return;
+  _examLoading[yr] = true;
+  try {
+    const res = await fetch(entry.file);
+    if (res.ok) EXAMS[yr] = await res.json();
+  } catch(e){}
+  delete _examLoading[yr];
+  if (doRebuild) rebuildIndexes();
 }
 async function ensureSubjectLoaded(subj) {
   if (!subj || ["today_review","cross_axis","all_306"].includes(subj)) return;
@@ -444,6 +494,10 @@ function rebuildIndexes() {
   (state.userBank||[]).forEach(u => ALL_QUESTIONS.push(u));
   Q_MAP = {};
   ALL_QUESTIONS.forEach(q => { Q_MAP[q.id] = q; });
+  // Wire lecture embedded questions into Q_MAP so wrongMap & AI follow-up resolve them
+  Object.values(LEC_CACHE).forEach(pack => (pack.lectures||[]).forEach(lec => (lec.questions||[]).forEach(q => {
+    if (!Q_MAP[q.id]) Q_MAP[q.id] = q;
+  })));
 }
 
 // ===== Strict SRS (1/3/7/15/30) =====
@@ -494,18 +548,19 @@ function computeStreak() {
 }
 
 // ===== Color-Aware Cloze Renderer =====
-function renderClozeText(raw) {
+function renderClozeText(raw, modeOverride) {
+  const mode = modeOverride !== undefined ? modeOverride : clozeMode;
   let html = esc(raw);
   html = html.replace(/\{\{k:([^}]+)\}\}/g, (_, i) => {
-    if (clozeMode === "key") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
+    if (mode === "key") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
     return `<span class="cloze cloze-key">${i}</span>`;
   });
   html = html.replace(/\{\{v:([^}]+)\}\}/g, (_, i) => {
-    if (clozeMode === "value") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
+    if (mode === "value") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
     return `<span class="cloze">${i}</span>`;
   });
   html = html.replace(/\{\{d:([^}]+)\}\}/g, (_, i) => {
-    if (clozeMode === "dir") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
+    if (mode === "dir") return `<span class="cloze hide" onclick="revealCloze(this)">${i}</span>`;
     return `<span class="cloze">${i}</span>`;
   });
   html = html.replace(/\{\{b:([^}]+)\}\}/g, (_, i) => `<span class="cloze-blue">${i}</span>`);
@@ -552,13 +607,17 @@ function renderPlanStrip() {
   }
 }
 
-function switchTab(tab) {
+async function switchTab(tab) {
   curTab = tab;
   document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.tab===tab));
   ["study","test","exam","wrong","settings"].forEach(t => document.getElementById(`tab-${t}`).classList.toggle("hidden", t!==tab));
   if (tab==="study") renderStudy();
-  if (tab==="test") renderTest();
-  if (tab==="exam") renderExamRoom();
+  if (tab==="test") { await ensureTestBanksLoaded(); renderTest(); }
+  if (tab==="exam") {
+    const yr = Number(document.getElementById("exYearSel").value) || 2026;
+    await ensureExamLoaded(yr);
+    renderExamRoom();
+  }
   if (tab==="wrong") renderWrong();
   if (tab==="settings") renderSettings();
 }
@@ -595,6 +654,7 @@ window.setStudyView = async v => {
   studyView = v; cardIdx = 0; revealAllBody = false; revealedChainSteps = 1;
   document.querySelectorAll("#studyViewChips .chip").forEach(c => c.classList.toggle("active", c.dataset.sview===v));
   await ensureSubjectLoaded(document.getElementById("sLvl1").value);
+  if (v === "mindmap") await ensureMindmapsLoaded();
   renderStudy();
 };
 window.setCloze = m => {
@@ -660,24 +720,51 @@ function renderLectureQuestion(q) {
     <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
       <span class="pill pill-blue">${q.year} · #${q.num} · ${q.type}型</span>
       ${done && q.answer ? (pick===q.answer?`<span class="pill pill-ok">✔ 正确</span>`:`<span class="pill pill-high">✘ 错（答案：${q.answer}）</span>`) : ''}
-      <button class="btn btn-sm" style="margin-left:auto;" onclick="lecChecked['${q.id}']=true;renderStudy();">${done?'已显示解析':'查看答案与原文'}</button>
+      <button class="btn btn-sm" style="margin-left:auto;" onclick="checkLecQ('${q.id}')">${done?'已显示解析':'查看答案与原文'}</button>
     </div>
     <div class="q-stem">${esc(q.stem)}</div>
     ${opts}
     ${done ? renderExplainHTML(q) : ''}
   </div>`;
 }
+window.checkLecQ = qid => {
+  lecChecked[qid] = true;
+  if (Q_MAP[qid]) recordAnswerOutcome(Q_MAP[qid], lecDraft[qid] || "");
+  renderStudy();
+};
 window.pickLecQ = (qid, k, isX) => {
   if (lecChecked[qid]) return;
   if (isX) { let a=(lecDraft[qid]||"").split("").filter(Boolean); a=a.includes(k)?a.filter(x=>x!==k):a.concat(k); a.sort(); lecDraft[qid]=a.join(""); }
-  else { lecDraft[qid] = k; lecChecked[qid] = true; }
+  else {
+    lecDraft[qid] = k;
+    lecChecked[qid] = true;
+    if (Q_MAP[qid]) recordAnswerOutcome(Q_MAP[qid], k);
+  }
   renderStudy();
 };
+
+window.toggleMmMask = (page, idx) => {
+  const key = `${page}_${idx}`;
+  if (mmRevealed[key]) delete mmRevealed[key]; else mmRevealed[key] = 1;
+  renderStudy();
+};
+window.setAllMmMasks = (page, revealed) => {
+  const pg = (MM_PHYSIO_OCC && MM_PHYSIO_OCC.pages || []).find(p => p.page === page);
+  if (!pg) return;
+  pg.masks.forEach((_, idx) => {
+    const key = `${page}_${idx}`;
+    if (revealed) mmRevealed[key] = 1; else delete mmRevealed[key];
+  });
+  renderStudy();
+};
+window.setMmZoom = z => { mmZoom = z; renderStudy(); };
 
 function renderStudy() {
   const v1 = document.getElementById("sLvl1").value;
   const sb = document.getElementById("studySidebar"), main = document.getElementById("studyMain");
   const q = (document.getElementById("lecSearchInp").value || "").trim().toLowerCase();
+  const clozeBar = document.getElementById("clozeChips");
+  if (clozeBar) clozeBar.classList.toggle("hidden", studyView === "lecture" || studyView === "mindmap");
 
   if (studyView === "lecture") {
     const subj = CATALOG.subjects.some(s => s.id===v1) ? v1 : "physio";
@@ -717,7 +804,7 @@ function renderStudy() {
       <div class="card-box">
         <div class="card-head">
           <div>
-            <span class="pill pill-teal">讲义重点挖空已对齐原PDF红/粗标记</span>
+            <span class="pill pill-teal">原色精读（红字重点 · 蓝字助记）</span>
             <span class="pill">${SUBJECT_NAMES[subj]} · 共 ${lec.pageCount} 页</span>
             <div class="card-title">${esc(lec.title)}</div>
           </div>
@@ -731,8 +818,8 @@ function renderStudy() {
           ${overviewHtml}
           ${(lec.sections||[]).map(sec => `
             <div class="lec-sec">
-              <div class="lec-sec-head"><span>${esc(sec.heading)}</span><span class="pill" style="font-size:11px;">重点空 ${sec.keyCount||0}</span></div>
-              <div class="lec-sec-body ${clozeMode==='all'?'masked-all':''}" onclick="if(clozeMode==='all')this.classList.toggle('revealed');">${renderClozeText(sec.clozeContent||sec.content)}</div>
+              <div class="lec-sec-head"><span>${esc(sec.heading)}</span></div>
+              <div class="lec-sec-body">${renderClozeText(sec.clozeContent||sec.content, "none")}</div>
             </div>`).join("")}
         </div>
       </div>
@@ -743,13 +830,71 @@ function renderStudy() {
 
   if (studyView === "mindmap") {
     const targetSubj = CATALOG.subjects.some(s=>s.id===v1) ? v1 : "physio";
+    const subjBtns = (MINDMAPS.length ? MINDMAPS : [
+      {subject:"physio", title:"生理学思维导图目录（书签版）", nodeCount:51},
+      {subject:"biochem", title:"生物化学思维导图目录（书签版）", nodeCount:26},
+      {subject:"patho", title:"病理学思维导图目录（书签版）", nodeCount:38},
+      {subject:"intmed", title:"内科学（含诊断）思维导图目录（书签版）", nodeCount:68},
+      {subject:"surgery", title:"外科学思维导图目录（书签版）", nodeCount:46},
+    ]).map(m=>`<button class="btn btn-sm ${targetSubj===m.subject?'btn-primary':''}" style="width:100%;margin-bottom:5px;text-align:left;" onclick="document.getElementById('sLvl1').value='${m.subject}';ensureMindmapsLoaded().then(renderStudy);">🧠 ${esc(SUBJECT_NAMES[m.subject]||m.title)}${m.subject==='physio'?'（56页挖空图）':'（'+m.nodeCount+'节）'}</button>`).join("");
+
+    if (targetSubj === "physio" && MM_PHYSIO_OCC && (MM_PHYSIO_OCC.pages||[]).length) {
+      let pages = MM_PHYSIO_OCC.pages;
+      if (q) pages = pages.filter(p => (p.chapter + " " + p.title).toLowerCase().includes(q));
+      if (mmPageIdx >= pages.length) mmPageIdx = 0;
+      const pg = pages[mmPageIdx];
+      const revealedCount = pg ? pg.masks.filter((_, idx) => !!mmRevealed[`${pg.page}_${idx}`]).length : 0;
+
+      sb.innerHTML = `<div class="side-title"><span>思维导图 · 生理挖空</span><span class="pill pill-ok">${pages.length}页</span></div>
+        <div style="margin-bottom:8px;">${subjBtns}</div>
+        <div style="max-height:460px;overflow-y:auto;">
+          ${pages.map((p, i) => `<div class="ch-item ${i===mmPageIdx?'active':''}" onclick="mmPageIdx=${i};renderStudy();">
+            <div class="ch-name"><span>p${p.page}. ${esc(p.title)}</span><span style="font-size:11px;color:var(--teal)">${p.masks.length}空</span></div>
+            <div style="font-size:11px;color:var(--muted);">${esc(p.chapter)}</div>
+          </div>`).join("") || '<div style="color:var(--muted);font-size:12.5px;">未找到匹配导图页。</div>'}
+        </div>`;
+
+      if (!pg) { main.innerHTML = `<div class="panel">未找到匹配导图页。</div>`; return; }
+      const pillsHtml = pg.masks.map((m, idx) => {
+        const rev = !!mmRevealed[`${pg.page}_${idx}`];
+        return `<div class="mm-pill ${rev?'revealed':''}" title="点击${rev?'重新遮挡':'翻开答案'}" style="left:${m[0]}%;top:${m[1]}%;width:${m[2]}%;height:${m[3]}%;" onclick="toggleMmMask(${pg.page},${idx})"></div>`;
+      }).join("");
+      main.innerHTML = `<div class="card-box">
+        <div class="card-head">
+          <div>
+            <span class="pill pill-teal">${esc(pg.chapter)}</span>
+            <span class="pill">p${pg.page} / ${MM_PHYSIO_OCC.pageCount}（原图 p${pg.origPage}）</span>
+            <div class="card-title">${esc(pg.title)}</div>
+          </div>
+          <span class="pill pill-blue">已翻开 ${revealedCount} / ${pg.masks.length}</span>
+        </div>
+        <div class="mm-viewer-bar">
+          <button class="btn btn-sm" onclick="mmPageIdx=Math.max(0,mmPageIdx-1);renderStudy();">‹ 上一页</button>
+          <button class="btn btn-sm" onclick="mmPageIdx=Math.min(${pages.length-1},mmPageIdx+1);renderStudy();">下一页 ›</button>
+          <button class="btn btn-sm btn-teal" onclick="setAllMmMasks(${pg.page},true)">全显本页</button>
+          <button class="btn btn-sm btn-warn" onclick="setAllMmMasks(${pg.page},false)">全遮本页</button>
+          <span style="margin-left:auto;display:inline-flex;gap:4px;">
+            ${[100,140,180].map(z=>`<button class="btn btn-sm ${mmZoom===z?'btn-primary':''}" onclick="setMmZoom(${z})">${z}%</button>`).join("")}
+          </span>
+        </div>
+        <div class="mm-stage-scroll">
+          <div class="mm-stage" style="width:${mmZoom}%;">
+            <img src="${pg.img}" loading="lazy" alt="${esc(pg.title)}" onerror="this.parentElement.innerHTML='<div style=\\'padding:24px;line-height:1.6;color:#526074;\\'>未能加载导图图片（${pg.img}）。若正在使用离线单文件版，请通过在线 PWA 链接访问生理学 56 页图像遮挡导图。</div>';" />
+            ${pillsHtml}
+          </div>
+        </div>
+        <div style="margin-top:8px;font-size:12px;color:var(--muted);">💡 点击任意绿色遮挡块即可单独翻开/盖上答案；支持放大至 140% / 180% 拖动细看。</div>
+      </div>`;
+      return;
+    }
+
     const mm = MINDMAPS.find(m=>m.subject===targetSubj) || MINDMAPS[0];
     sb.innerHTML = `<div class="side-title"><span>思维导图（书签树）</span></div>
-      ${MINDMAPS.map(m=>`<button class="btn btn-sm ${mm&&mm.id===m.id?'btn-primary':''}" style="width:100%;margin-bottom:6px;text-align:left;" onclick="document.getElementById('sLvl1').value='${m.subject}';renderStudy();">🧠 ${esc(m.title)}（${m.nodeCount}）</button>`).join("")}
+      ${subjBtns}
       <label style="display:flex;align-items:center;gap:6px;margin-top:8px;font-size:12.5px;cursor:pointer;">
         <input type="checkbox" ${mmHideLeaves?'checked':''} onchange="mmHideLeaves=!mmHideLeaves;renderStudy();"> 隐藏末级节点自测
       </label>`;
-    if (!mm) { main.innerHTML = `<div class="panel">暂无导图数据。</div>`; return; }
+    if (!mm) { main.innerHTML = `<div class="panel">正在加载或暂无导图数据…</div>`; return; }
     const renderNode = n => {
       const hasKids = n.children && n.children.length > 0;
       if (q && !n.title.toLowerCase().includes(q) && !hasKids) return "";
@@ -757,7 +902,11 @@ function renderStudy() {
       const clickAttr = mmHideLeaves && !hasKids ? `onclick="this.classList.toggle('shown')"` : "";
       return `<div class="mm-node"><span class="mm-label ${cls}" ${clickAttr}>${esc(n.title)} <span style="opacity:.65;font-size:11px;">p${n.page}</span></span>${hasKids?n.children.map(renderNode).join(""):""}</div>`;
     };
-    main.innerHTML = `<div class="card-box"><div class="card-head"><div><div class="card-title">${esc(mm.title)}</div><span class="pill pill-blue">共 ${mm.pageCount} 页 · ${mm.nodeCount} 个知识节点</span></div></div><div style="margin-top:10px;">${mm.tree.map(renderNode).join("")}</div></div>`;
+    main.innerHTML = `<div class="card-box">
+      <div class="card-head"><div><div class="card-title">${esc(mm.title)}</div><span class="pill pill-blue">共 ${mm.pageCount} 页 · ${mm.nodeCount} 个知识节点</span></div></div>
+      <div class="card-tip" style="margin-bottom:10px;">📌 生理学 56 页图像遮挡挖空导图已上线；${esc(SUBJECT_NAMES[targetSubj]||targetSubj)} 目前展示书签目录树，补充对应挖空 PDF 后可按同一流程一键接入。</div>
+      <div style="margin-top:10px;">${mm.tree.map(renderNode).join("")}</div>
+    </div>`;
     return;
   }
 
@@ -815,7 +964,12 @@ window.rateCard = (cid, g) => {
 function initTestSelectors() {
   document.getElementById("tLvl1").innerHTML = [`<option value="all">全部科目</option>`]
     .concat(CATALOG.subjects.map(s=>`<option value="${s.id}" ${s.id==='physio'?'selected':''}>${s.icon} ${s.name}</option>`)).join("");
-  document.getElementById("exYearSel").innerHTML = EXAM_INDEX.map(e=>`<option value="${e.year}">${e.year} 年 306 真题（${e.total}题${e.has_ans!==undefined?` · 标答${e.has_ans}`:''}）</option>`).join("");
+  const complete = EXAM_INDEX.filter(e => (e.has_ans || 0) >= 100);
+  const partial = EXAM_INDEX.filter(e => (e.has_ans || 0) < 100);
+  const optHtml = e => `<option value="${e.year}" ${Number(e.year)===2026?'selected':''}>${e.year} 年 306 真题（${e.total}题${e.has_ans!==undefined?` · 标答${e.has_ans}`:''}）</option>`;
+  document.getElementById("exYearSel").innerHTML =
+    (complete.length ? `<optgroup label="✅ 完整标答 · 可自动判分">${complete.map(optHtml).join("")}</optgroup>` : "") +
+    (partial.length ? `<optgroup label="📝 刷题练习 · 标答待补齐">${partial.map(optHtml).join("")}</optgroup>` : "");
   onTestLvl1(false);
 }
 window.setQSource = s => { qSource=s; testSubmitted=false; testChecked={}; document.querySelectorAll("#srcChips .chip").forEach(c=>c.classList.toggle("active",c.dataset.src===s)); renderTest(); };
@@ -937,7 +1091,15 @@ function renderExamRoom() {
   const scope = document.getElementById("exScopeSel").value;
   const ex = EXAMS[yr];
   const body = document.getElementById("examBody");
-  if (!ex) { body.innerHTML=`<div class="panel">暂无该年份真题。</div>`; return; }
+  if (!ex) {
+    body.innerHTML = `<div class="panel" style="text-align:center;color:var(--muted);padding:24px;">正在按需加载 ${yr} 年真题…</div>`;
+    ensureExamLoaded(yr).then(() => { if (curTab === "exam") renderExamRoom(); });
+    return;
+  }
+  const idxEntry = EXAM_INDEX.find(e => Number(e.year) === yr);
+  const partialBanner = (idxEntry && (idxEntry.has_ans || 0) < 100)
+    ? `<div class="card-tip" style="margin-top:0;margin-bottom:10px;">⚠️ ${yr} 年真题目前仅核对了 <strong>${idxEntry.has_ans || 0} / ${idxEntry.total}</strong> 题标答，适合限时刷题训练；如需整卷自动判分，请选择「✅ 完整标答」分组（2024–2026）。</div>`
+    : "";
   examQuestions = scope==="all" ? ex.questions : ex.questions.filter(q=>q.subject===scope);
 
   let scoreHtml = "";
@@ -956,7 +1118,7 @@ function renderExamRoom() {
       let cls=""; if(examSubmitted)cls=(examDraft[q.id]===q.answer)?"ok":"err"; else if(examFlags[q.id])cls="flag"; else if(examDraft[q.id])cls="done";
       return `<div class="sheet-num ${cls}" onclick="document.getElementById('exam_q_${q.id}').scrollIntoView({behavior:'smooth',block:'center'})">${q.num}</div>`;
     }).join("")}</div></details>`;
-  body.innerHTML = scoreHtml + sheetHtml + examQuestions.map(q=>renderInteractiveQ(q,"exam")).join("");
+  body.innerHTML = partialBanner + scoreHtml + sheetHtml + examQuestions.map(q=>renderInteractiveQ(q,"exam")).join("");
 }
 
 // ===== TAB 4: WRONG & FAV =====
@@ -985,13 +1147,14 @@ function renderSettings() {
   cfgAiBase.value=state.aiConfig.baseUrl||"https://api.deepseek.com/v1"; cfgAiModel.value=state.aiConfig.model||"deepseek-chat"; cfgAiKey.value=state.aiConfig.apiKey||"";
   const totalLec=CATALOG.subjects.reduce((a,s)=>a+(s.lectureCount||0),0), totalCards=CATALOG.subjects.reduce((a,s)=>a+(s.cardCount||0),0);
   const lecQs = Object.values(LEC_CACHE).reduce((a,p)=>a+(p.lectures||[]).reduce((b,l)=>b+(l.questions||[]).length,0),0);
-  statsPanel.innerHTML = `<div class="side-title">📌 v0.3 全科教材锚定版数据总览</div>
+  statsPanel.innerHTML = `<div class="side-title">📌 v0.5 导图挖空 + 原色精读版数据总览</div>
     <ul style="font-size:12.5px;color:var(--muted);padding-left:18px;margin:4px 0;">
-      <li><strong>6 科电子讲义</strong>：${totalLec} 份（已按原 PDF 红/加粗标记智能挖空，考情分值已独立折叠不挖空）</li>
-      <li><strong>讲义内嵌真题</strong>：${lecQs} 道（已转为可交互选择题）</li>
-      <li><strong>总题库</strong>：2024/2026 真题 330 题 + 大纲训练 ${DRILLS.length} 题 + 27内部题库 ${TTSX_QS.length} 题</li>
-      <li><strong>考点闪卡</strong>：${totalCards} 张（严格 1/3/7/15/30 天艾宾浩斯）</li>
-      <li><strong>思维导图</strong>：5 科共 229 个三级书签节点</li>
+      <li><strong>生理学思维导图挖空</strong>：56 页图像遮挡交互版（2,244 个独立可点绿块，按页懒加载）</li>
+      <li><strong>6 科电子讲义</strong>：${totalLec} 份（原色精读模式：保留红字重点与蓝字助记，不强行挖空）</li>
+      <li><strong>讲义内嵌真题</strong>：${lecQs} 道（已全部转为可交互选择题并打通错题本）</li>
+      <li><strong>总题库</strong>：2016–2026 真题按需懒加载 + 大纲训练 + 27内部题库</li>
+      <li><strong>精炼闪卡</strong>：${totalCards} 张（严格 1/3/7/15/30 天艾宾浩斯，已清理非生理厚卡）</li>
+      <li><strong>思维导图目录</strong>：5 科共 229 个三级书签节点</li>
     </ul>`;
 }
 window.askAi = async qid => {
