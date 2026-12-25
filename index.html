@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
-<title>西医综合 306 · 随身背（v0.5 导图挖空+精读版）</title>
+<title>西医综合 306 · 随身背（v0.6 全五科导图挖空版）</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1d4ed8">
 <style>
@@ -194,7 +194,7 @@
 <header class="topbar">
   <div class="brand">
     <span class="brand-title">西医综合 306 · 随身背</span>
-    <span class="brand-badge">v0.5 · 导图挖空+精读版</span>
+    <span class="brand-badge">v0.6 · 全五科导图挖空版</span>
   </div>
   <nav class="nav-tabs">
     <button class="nav-tab active" data-tab="study">背诵</button>
@@ -359,7 +359,7 @@ let CHAPTER_CACHE = {};
 let CARD_CACHE = {};
 let LEC_CACHE = {};
 let MINDMAPS = [];
-let MM_PHYSIO_OCC = null;
+let MM_OCC_CACHE = {};
 let DRILLS = [];
 let TTSX_QS = [];
 let EXAM_INDEX = [];
@@ -368,6 +368,7 @@ let ALL_QUESTIONS = [];
 let CARD_MAP = {};
 let Q_MAP = {};
 let _mindmapsLoaded = false;
+let _mmOccLoading = {};
 let _testBanksLoaded = false;
 let _examLoading = {};
 
@@ -403,7 +404,7 @@ let studyView = "lecture";
 let clozeMode = "none";      // none | key | value | dir | all
 let planPanelOpen = false;
 let cardIdx = 0, lecIdx = 0, revealedChainSteps = 1, revealAllBody = false, mmHideLeaves = false;
-let mmPageIdx = 0, mmZoom = 100, mmRevealed = {};
+let mmPageIdxBySubj = {}, mmZoom = 100, mmRevealed = {};
 
 // Practice Test state (supports instant single-question check)
 let qSource = "all";
@@ -422,7 +423,7 @@ async function loadData() {
     CATALOG = EMBEDDED_DATA.catalog; CHAPTER_CACHE = EMBEDDED_DATA.chapters;
     CARD_CACHE = EMBEDDED_DATA.cards; LEC_CACHE = EMBEDDED_DATA.lectures;
     MINDMAPS = EMBEDDED_DATA.mindmaps || [];
-    MM_PHYSIO_OCC = EMBEDDED_DATA.mindmapPhysioOcc || null;
+    MM_OCC_CACHE = EMBEDDED_DATA.mindmapOcc || {};
     DRILLS = EMBEDDED_DATA.drills || [];
     TTSX_QS = EMBEDDED_DATA.ttsxQuestions || []; EXAM_INDEX = EMBEDDED_DATA.examIndex || [];
     EXAMS = EMBEDDED_DATA.exams || {};
@@ -435,15 +436,22 @@ async function loadData() {
   }
   rebuildIndexes();
 }
-async function ensureMindmapsLoaded() {
-  if (EMBEDDED_DATA || _mindmapsLoaded) return;
-  const [mm, occ] = await Promise.all([
-    fetch("data/mindmaps.json").then(r=>r.ok?r.json():[]).catch(()=>[]),
-    fetch("data/mindmaps_physio_occlusion.json").then(r=>r.ok?r.json():null).catch(()=>null),
-  ]);
-  MINDMAPS = mm || [];
-  MM_PHYSIO_OCC = occ || null;
-  _mindmapsLoaded = true;
+const MM_OCC_SUBJECTS = ["physio", "biochem", "patho", "intmed", "surgery"];
+async function ensureMindmapsLoaded(subj) {
+  if (EMBEDDED_DATA) return;
+  if (!_mindmapsLoaded) {
+    MINDMAPS = await fetch("data/mindmaps.json").then(r=>r.ok?r.json():[]).catch(()=>[]);
+    _mindmapsLoaded = true;
+  }
+  const target = MM_OCC_SUBJECTS.includes(subj) ? subj : "physio";
+  if (!MM_OCC_CACHE[target] && !_mmOccLoading[target]) {
+    _mmOccLoading[target] = true;
+    try {
+      const res = await fetch(`data/mindmaps_${target}_occlusion.json`);
+      if (res.ok) MM_OCC_CACHE[target] = await res.json();
+    } catch(e){}
+    delete _mmOccLoading[target];
+  }
 }
 async function ensureTestBanksLoaded() {
   if (EMBEDDED_DATA || _testBanksLoaded) return;
@@ -654,7 +662,7 @@ window.setStudyView = async v => {
   studyView = v; cardIdx = 0; revealAllBody = false; revealedChainSteps = 1;
   document.querySelectorAll("#studyViewChips .chip").forEach(c => c.classList.toggle("active", c.dataset.sview===v));
   await ensureSubjectLoaded(document.getElementById("sLvl1").value);
-  if (v === "mindmap") await ensureMindmapsLoaded();
+  if (v === "mindmap") await ensureMindmapsLoaded(document.getElementById("sLvl1").value);
   renderStudy();
 };
 window.setCloze = m => {
@@ -743,16 +751,17 @@ window.pickLecQ = (qid, k, isX) => {
   renderStudy();
 };
 
-window.toggleMmMask = (page, idx) => {
-  const key = `${page}_${idx}`;
+window.toggleMmMask = (subj, page, idx) => {
+  const key = `${subj}_${page}_${idx}`;
   if (mmRevealed[key]) delete mmRevealed[key]; else mmRevealed[key] = 1;
   renderStudy();
 };
-window.setAllMmMasks = (page, revealed) => {
-  const pg = (MM_PHYSIO_OCC && MM_PHYSIO_OCC.pages || []).find(p => p.page === page);
+window.setAllMmMasks = (subj, page, revealed) => {
+  const occ = MM_OCC_CACHE[subj];
+  const pg = (occ && occ.pages || []).find(p => p.page === page);
   if (!pg) return;
   pg.masks.forEach((_, idx) => {
-    const key = `${page}_${idx}`;
+    const key = `${subj}_${page}_${idx}`;
     if (revealed) mmRevealed[key] = 1; else delete mmRevealed[key];
   });
   renderStudy();
@@ -829,26 +838,42 @@ function renderStudy() {
   }
 
   if (studyView === "mindmap") {
-    const targetSubj = CATALOG.subjects.some(s=>s.id===v1) ? v1 : "physio";
-    const subjBtns = (MINDMAPS.length ? MINDMAPS : [
-      {subject:"physio", title:"生理学思维导图目录（书签版）", nodeCount:51},
-      {subject:"biochem", title:"生物化学思维导图目录（书签版）", nodeCount:26},
-      {subject:"patho", title:"病理学思维导图目录（书签版）", nodeCount:38},
-      {subject:"intmed", title:"内科学（含诊断）思维导图目录（书签版）", nodeCount:68},
-      {subject:"surgery", title:"外科学思维导图目录（书签版）", nodeCount:46},
-    ]).map(m=>`<button class="btn btn-sm ${targetSubj===m.subject?'btn-primary':''}" style="width:100%;margin-bottom:5px;text-align:left;" onclick="document.getElementById('sLvl1').value='${m.subject}';ensureMindmapsLoaded().then(renderStudy);">🧠 ${esc(SUBJECT_NAMES[m.subject]||m.title)}${m.subject==='physio'?'（56页挖空图）':'（'+m.nodeCount+'节）'}</button>`).join("");
+    const targetSubj = MM_OCC_SUBJECTS.includes(v1) ? v1 : "physio";
+    const subjMeta = [
+      {subject:"physio", label:"生理学"},
+      {subject:"biochem", label:"生物化学"},
+      {subject:"patho", label:"病理学"},
+      {subject:"intmed", label:"内科学"},
+      {subject:"surgery", label:"外科学"},
+    ];
+    const subjBtns = subjMeta.map(m => {
+      const occM = MM_OCC_CACHE[m.subject];
+      const badge = occM ? `${occM.pageCount}页挖空` : `挖空导图`;
+      return `<button class="btn btn-sm ${targetSubj===m.subject?'btn-primary':''}" style="width:100%;margin-bottom:5px;text-align:left;" onclick="document.getElementById('sLvl1').value='${m.subject}';ensureMindmapsLoaded('${m.subject}').then(renderStudy);">🧠 ${m.label}（${badge}）</button>`;
+    }).join("");
 
-    if (targetSubj === "physio" && MM_PHYSIO_OCC && (MM_PHYSIO_OCC.pages||[]).length) {
-      let pages = MM_PHYSIO_OCC.pages;
+    const occ = MM_OCC_CACHE[targetSubj];
+    if (!occ && !EMBEDDED_DATA) {
+      sb.innerHTML = `<div class="side-title"><span>全五科思维导图挖空</span></div><div style="margin-bottom:8px;">${subjBtns}</div>`;
+      main.innerHTML = `<div class="panel" style="text-align:center;color:var(--muted);padding:24px;">正在按需加载「${SUBJECT_NAMES[targetSubj]||targetSubj}」思维导图挖空…</div>`;
+      ensureMindmapsLoaded(targetSubj).then(() => { if (curTab === "study" && studyView === "mindmap") renderStudy(); });
+      return;
+    }
+
+    if (occ && (occ.pages||[]).length) {
+      let pages = occ.pages;
       if (q) pages = pages.filter(p => (p.chapter + " " + p.title).toLowerCase().includes(q));
+      let mmPageIdx = mmPageIdxBySubj[targetSubj] || 0;
       if (mmPageIdx >= pages.length) mmPageIdx = 0;
+      mmPageIdxBySubj[targetSubj] = mmPageIdx;
       const pg = pages[mmPageIdx];
-      const revealedCount = pg ? pg.masks.filter((_, idx) => !!mmRevealed[`${pg.page}_${idx}`]).length : 0;
+      const revealedCount = pg ? pg.masks.filter((_, idx) => !!mmRevealed[`${targetSubj}_${pg.page}_${idx}`]).length : 0;
+      const srcTag = (pg && pg.sourceTag) || occ.sourceTag || "思维导图交互挖空";
 
-      sb.innerHTML = `<div class="side-title"><span>思维导图 · 生理挖空</span><span class="pill pill-ok">${pages.length}页</span></div>
+      sb.innerHTML = `<div class="side-title"><span>${SUBJECT_NAMES[targetSubj]||targetSubj} · 导图挖空</span><span class="pill pill-ok">${pages.length}页</span></div>
         <div style="margin-bottom:8px;">${subjBtns}</div>
         <div style="max-height:460px;overflow-y:auto;">
-          ${pages.map((p, i) => `<div class="ch-item ${i===mmPageIdx?'active':''}" onclick="mmPageIdx=${i};renderStudy();">
+          ${pages.map((p, i) => `<div class="ch-item ${i===mmPageIdx?'active':''}" onclick="mmPageIdxBySubj['${targetSubj}']=${i};renderStudy();">
             <div class="ch-name"><span>p${p.page}. ${esc(p.title)}</span><span style="font-size:11px;color:var(--teal)">${p.masks.length}空</span></div>
             <div style="font-size:11px;color:var(--muted);">${esc(p.chapter)}</div>
           </div>`).join("") || '<div style="color:var(--muted);font-size:12.5px;">未找到匹配导图页。</div>'}
@@ -856,30 +881,31 @@ function renderStudy() {
 
       if (!pg) { main.innerHTML = `<div class="panel">未找到匹配导图页。</div>`; return; }
       const pillsHtml = pg.masks.map((m, idx) => {
-        const rev = !!mmRevealed[`${pg.page}_${idx}`];
-        return `<div class="mm-pill ${rev?'revealed':''}" title="点击${rev?'重新遮挡':'翻开答案'}" style="left:${m[0]}%;top:${m[1]}%;width:${m[2]}%;height:${m[3]}%;" onclick="toggleMmMask(${pg.page},${idx})"></div>`;
+        const rev = !!mmRevealed[`${targetSubj}_${pg.page}_${idx}`];
+        return `<div class="mm-pill ${rev?'revealed':''}" title="点击${rev?'重新遮挡':'翻开答案'}" style="left:${m[0]}%;top:${m[1]}%;width:${m[2]}%;height:${m[3]}%;" onclick="toggleMmMask('${targetSubj}',${pg.page},${idx})"></div>`;
       }).join("");
       main.innerHTML = `<div class="card-box">
         <div class="card-head">
           <div>
             <span class="pill pill-teal">${esc(pg.chapter)}</span>
-            <span class="pill">p${pg.page} / ${MM_PHYSIO_OCC.pageCount}（原图 p${pg.origPage}）</span>
+            <span class="pill">${esc(srcTag)}</span>
+            <span class="pill">p${pg.page} / ${occ.pageCount}${pg.origPage?`（原图 p${pg.origPage}）`:''}</span>
             <div class="card-title">${esc(pg.title)}</div>
           </div>
           <span class="pill pill-blue">已翻开 ${revealedCount} / ${pg.masks.length}</span>
         </div>
         <div class="mm-viewer-bar">
-          <button class="btn btn-sm" onclick="mmPageIdx=Math.max(0,mmPageIdx-1);renderStudy();">‹ 上一页</button>
-          <button class="btn btn-sm" onclick="mmPageIdx=Math.min(${pages.length-1},mmPageIdx+1);renderStudy();">下一页 ›</button>
-          <button class="btn btn-sm btn-teal" onclick="setAllMmMasks(${pg.page},true)">全显本页</button>
-          <button class="btn btn-sm btn-warn" onclick="setAllMmMasks(${pg.page},false)">全遮本页</button>
+          <button class="btn btn-sm" onclick="mmPageIdxBySubj['${targetSubj}']=Math.max(0,(mmPageIdxBySubj['${targetSubj}']||0)-1);renderStudy();">‹ 上一页</button>
+          <button class="btn btn-sm" onclick="mmPageIdxBySubj['${targetSubj}']=Math.min(${pages.length-1},(mmPageIdxBySubj['${targetSubj}']||0)+1);renderStudy();">下一页 ›</button>
+          <button class="btn btn-sm btn-teal" onclick="setAllMmMasks('${targetSubj}',${pg.page},true)">全显本页</button>
+          <button class="btn btn-sm btn-warn" onclick="setAllMmMasks('${targetSubj}',${pg.page},false)">全遮本页</button>
           <span style="margin-left:auto;display:inline-flex;gap:4px;">
             ${[100,140,180].map(z=>`<button class="btn btn-sm ${mmZoom===z?'btn-primary':''}" onclick="setMmZoom(${z})">${z}%</button>`).join("")}
           </span>
         </div>
         <div class="mm-stage-scroll">
           <div class="mm-stage" style="width:${mmZoom}%;">
-            <img src="${pg.img}" loading="lazy" alt="${esc(pg.title)}" onerror="this.parentElement.innerHTML='<div style=\\'padding:24px;line-height:1.6;color:#526074;\\'>未能加载导图图片（${pg.img}）。若正在使用离线单文件版，请通过在线 PWA 链接访问生理学 56 页图像遮挡导图。</div>';" />
+            <img src="${pg.img}" loading="lazy" alt="${esc(pg.title)}" onerror="this.parentElement.innerHTML='<div style=\\'padding:24px;line-height:1.6;color:#526074;\\'>未能加载导图图片（${pg.img}）。若正在使用离线单文件版，请通过在线 PWA 链接访问全五科图像遮挡导图。</div>';" />
             ${pillsHtml}
           </div>
         </div>
@@ -904,7 +930,6 @@ function renderStudy() {
     };
     main.innerHTML = `<div class="card-box">
       <div class="card-head"><div><div class="card-title">${esc(mm.title)}</div><span class="pill pill-blue">共 ${mm.pageCount} 页 · ${mm.nodeCount} 个知识节点</span></div></div>
-      <div class="card-tip" style="margin-bottom:10px;">📌 生理学 56 页图像遮挡挖空导图已上线；${esc(SUBJECT_NAMES[targetSubj]||targetSubj)} 目前展示书签目录树，补充对应挖空 PDF 后可按同一流程一键接入。</div>
       <div style="margin-top:10px;">${mm.tree.map(renderNode).join("")}</div>
     </div>`;
     return;
@@ -1147,14 +1172,13 @@ function renderSettings() {
   cfgAiBase.value=state.aiConfig.baseUrl||"https://api.deepseek.com/v1"; cfgAiModel.value=state.aiConfig.model||"deepseek-chat"; cfgAiKey.value=state.aiConfig.apiKey||"";
   const totalLec=CATALOG.subjects.reduce((a,s)=>a+(s.lectureCount||0),0), totalCards=CATALOG.subjects.reduce((a,s)=>a+(s.cardCount||0),0);
   const lecQs = Object.values(LEC_CACHE).reduce((a,p)=>a+(p.lectures||[]).reduce((b,l)=>b+(l.questions||[]).length,0),0);
-  statsPanel.innerHTML = `<div class="side-title">📌 v0.5 导图挖空 + 原色精读版数据总览</div>
+  statsPanel.innerHTML = `<div class="side-title">📌 v0.6 全五科导图挖空版数据总览</div>
     <ul style="font-size:12.5px;color:var(--muted);padding-left:18px;margin:4px 0;">
-      <li><strong>生理学思维导图挖空</strong>：56 页图像遮挡交互版（2,244 个独立可点绿块，按页懒加载）</li>
+      <li><strong>全五科思维导图挖空</strong>：生理 / 生化 / 病理 / 内科 / 外科 全部已接入图像遮挡挖空（按科按页懒加载）</li>
       <li><strong>6 科电子讲义</strong>：${totalLec} 份（原色精读模式：保留红字重点与蓝字助记，不强行挖空）</li>
       <li><strong>讲义内嵌真题</strong>：${lecQs} 道（已全部转为可交互选择题并打通错题本）</li>
       <li><strong>总题库</strong>：2016–2026 真题按需懒加载 + 大纲训练 + 27内部题库</li>
       <li><strong>精炼闪卡</strong>：${totalCards} 张（严格 1/3/7/15/30 天艾宾浩斯，已清理非生理厚卡）</li>
-      <li><strong>思维导图目录</strong>：5 科共 229 个三级书签节点</li>
     </ul>`;
 }
 window.askAi = async qid => {
