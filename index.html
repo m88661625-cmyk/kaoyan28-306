@@ -319,14 +319,20 @@
       </div>
 
       <div class="panel">
-        <div class="side-title">☁️ 跨端云同步（按 Sync ID 分桶隔离）</div>
+        <div class="side-title">☁️ 跨端云同步（Cloudflare Worker KV · 按 Sync ID 隔离）</div>
         <div style="display:grid;gap:7px;">
-          <input id="cfgWorkerUrl" autocomplete="off" placeholder="Worker 地址" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
-          <input id="cfgSyncId" autocomplete="off" placeholder="个人 Sync ID" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgWorkerUrl" autocomplete="off" placeholder="Worker 地址（如 https://kaoyan306-sync.xxx.workers.dev）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <input id="cfgSyncId" autocomplete="off" placeholder="个人 Sync ID（可选，留空默认 default）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
           <input id="cfgPasscode" type="password" autocomplete="new-password" placeholder="同步口令（Passcode）" style="padding:6px 9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);">
+          <label style="font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px;">
+            <input id="cfgAutoSync" type="checkbox" onchange="toggleAutoSync(this.checked)"> 开启自动同步（进度变化 3 秒后静默推送，启动时静默拉取）
+          </label>
         </div>
+        <div id="cloudSyncStatus" style="margin-top:7px;font-size:12px;color:var(--muted);line-height:1.5;">未配置云同步（本地存储已开启）</div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
-          <button class="btn btn-sm btn-primary" onclick="saveCloudCfg()">保存配置</button>
+          <button class="btn btn-sm btn-primary" onclick="saveAndSyncCloud()">☁️ 保存并立即同步</button>
+          <button class="btn btn-sm" onclick="testCloudSync()">🔍 测试连接</button>
+          <button class="btn btn-sm" onclick="pullCloudSync()">⬇️ 仅从云端拉取</button>
           <button class="btn btn-sm" onclick="exportProgress()">导出进度 JSON</button>
           <label class="btn btn-sm" style="display:inline-flex;align-items:center;">导入进度 JSON<input type="file" accept=".json" style="display:none" onchange="importProgress(event)"></label>
           <button class="btn btn-sm btn-bad" onclick="resetProgress()">重置进度</button>
@@ -378,16 +384,22 @@ let state = {
   dark: false, dailyGoal: 20, dailyReviewCap: 50, srsEnabled: true,
   dailyLogs: {}, cardSrs: {}, favCards: {}, wrongMap: {}, qStats: {}, userBank: [],
   aiConfig: { baseUrl:"https://api.deepseek.com/v1", model:"deepseek-chat", apiKey:"" },
-  cloudSync: { workerUrl:"", syncId:"", passcode:"" }
+  cloudSync: { workerUrl:"", syncId:"", passcode:"", autoSync:true, lastSyncAt:"" }
 };
 try {
   const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem("kaoyan306_state_v2") || "{}");
   state = Object.assign(state, saved);
   ["dailyLogs","cardSrs","favCards","wrongMap","qStats"].forEach(k => { if (!state[k]) state[k] = {}; });
   if (!Array.isArray(state.userBank)) state.userBank = [];
+  if (!state.cloudSync || typeof state.cloudSync !== "object") state.cloudSync = { workerUrl:"", syncId:"", passcode:"", autoSync:true, lastSyncAt:"" };
+  if (typeof state.cloudSync.autoSync !== "boolean") state.cloudSync.autoSync = true;
 } catch(e){}
 
-function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e){} }
+let _autoSyncTimer = null;
+function saveState(skipAutoSync) {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch(e){}
+  if (!skipAutoSync && typeof scheduleAutoSync === "function") scheduleAutoSync();
+}
 function todayStr(d) { const dt = d?new Date(d):new Date(); return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`; }
 function addDays(ds, days) { const [y,m,d]=ds.split("-").map(Number); const dt=new Date(y,m-1,d); dt.setDate(dt.getDate()+days); return todayStr(dt); }
 function ensureLog(ds) { if (!state.dailyLogs[ds]) state.dailyLogs[ds]={newIds:[],revIds:[],hardIds:[]}; return state.dailyLogs[ds]; }
@@ -1188,6 +1200,9 @@ function renderWrong() {
 function renderSettings() {
   document.getElementById("userBankCount").textContent = `已导入 ${state.userBank.length} 题`;
   cfgWorkerUrl.value=state.cloudSync.workerUrl||""; cfgSyncId.value=state.cloudSync.syncId||""; cfgPasscode.value=state.cloudSync.passcode||"";
+  const autoEl = document.getElementById("cfgAutoSync");
+  if (autoEl) autoEl.checked = state.cloudSync.autoSync !== false;
+  updateCloudStatusUI();
   cfgAiBase.value=state.aiConfig.baseUrl||"https://api.deepseek.com/v1"; cfgAiModel.value=state.aiConfig.model||"deepseek-chat"; cfgAiKey.value=state.aiConfig.apiKey||"";
   const totalLec=CATALOG.subjects.reduce((a,s)=>a+(s.lectureCount||0),0), totalCards=CATALOG.subjects.reduce((a,s)=>a+(s.cardCount||0),0);
   const lecQs = Object.values(LEC_CACHE).reduce((a,p)=>a+(p.lectures||[]).reduce((b,l)=>b+(l.questions||[]).length,0),0);
@@ -1229,7 +1244,155 @@ ${tbCtx}`;
     out.innerHTML = `<div class="ai-box">${renderSimpleMd(content)}</div>`;
   } catch(e) { out.innerHTML = `<div class="ai-box" style="color:var(--bad);">请求失败：${esc(e.message)}</div>`; }
 };
-window.saveCloudCfg = () => { state.cloudSync={workerUrl:cfgWorkerUrl.value.trim(),syncId:cfgSyncId.value.trim(),passcode:cfgPasscode.value.trim()}; saveState(); toast("云同步配置已保存"); };
+// ===== CLOUD SYNC (Cloudflare Worker KV) =====
+function getCloudCfg() {
+  const c = state.cloudSync || {};
+  return {
+    url: String(c.workerUrl || "").trim().replace(/\/+$/, ""),
+    syncId: String(c.syncId || "").trim() || "default",
+    passcode: String(c.passcode || "").trim(),
+    autoSync: c.autoSync !== false,
+    lastSyncAt: c.lastSyncAt || ""
+  };
+}
+function cloudHeaders(cfg) {
+  return {
+    "Content-Type": "application/json",
+    "X-Passcode": cfg.passcode,
+    "X-Sync-Id": cfg.syncId
+  };
+}
+function updateCloudStatusUI(msg, color) {
+  const el = document.getElementById("cloudSyncStatus");
+  if (!el) return;
+  const cfg = getCloudCfg();
+  if (msg) {
+    el.style.color = color || "var(--muted)";
+    el.textContent = msg;
+    return;
+  }
+  if (!cfg.url || !cfg.passcode) {
+    el.style.color = "var(--muted)";
+    el.textContent = "未配置云同步（本地存储已开启）";
+  } else if (cfg.lastSyncAt) {
+    el.style.color = "var(--ok, #059669)";
+    el.textContent = `✅ 已配置 · 上次同步：${new Date(cfg.lastSyncAt).toLocaleString()} · Sync ID: ${cfg.syncId}`;
+  } else {
+    el.style.color = "var(--muted)";
+    el.textContent = `已配置 · 尚未执行云同步 · Sync ID: ${cfg.syncId}`;
+  }
+}
+function buildSyncPayload() {
+  // Explicitly omit aiConfig & cloudSync — NEVER send secrets to cloud!
+  return {
+    dailyGoal: state.dailyGoal,
+    dailyReviewCap: state.dailyReviewCap,
+    srsEnabled: state.srsEnabled,
+    dailyLogs: state.dailyLogs || {},
+    cardSrs: state.cardSrs || {},
+    favCards: state.favCards || {},
+    wrongMap: state.wrongMap || {},
+    qStats: state.qStats || {},
+    userBank: Array.isArray(state.userBank) ? state.userBank : []
+  };
+}
+function applyMergedState(merged) {
+  if (!merged || typeof merged !== "object") return;
+  if (merged.dailyGoal != null) state.dailyGoal = Number(merged.dailyGoal) || 20;
+  if (merged.dailyReviewCap != null) state.dailyReviewCap = Number(merged.dailyReviewCap) || 50;
+  if (typeof merged.srsEnabled === "boolean") state.srsEnabled = merged.srsEnabled;
+  ["dailyLogs", "cardSrs", "favCards", "wrongMap", "qStats"].forEach(k => {
+    if (merged[k] && typeof merged[k] === "object") state[k] = merged[k];
+  });
+  if (Array.isArray(merged.userBank)) state.userBank = merged.userBank;
+  state.cloudSync.lastSyncAt = merged.updatedAt || new Date().toISOString();
+  saveState(true);
+  rebuildIndexes();
+  renderPlanStrip();
+  if (curTab === "study") renderStudy();
+  if (curTab === "settings") renderSettings();
+  updateCloudStatusUI();
+}
+function scheduleAutoSync() {
+  const cfg = getCloudCfg();
+  if (!cfg.autoSync || !cfg.url || !cfg.passcode) return;
+  clearTimeout(_autoSyncTimer);
+  _autoSyncTimer = setTimeout(() => { syncCloudNow(true); }, 3000);
+}
+async function syncCloudNow(silent) {
+  const cfg = getCloudCfg();
+  if (!cfg.url || !cfg.passcode) {
+    if (!silent) toast("请先填写 Worker 地址和同步口令");
+    return;
+  }
+  if (!silent) updateCloudStatusUI("⏳ 正在推送并合并云端进度…", "var(--muted)");
+  try {
+    const res = await fetch(cfg.url + "/api/sync", {
+      method: "POST",
+      headers: cloudHeaders(cfg),
+      body: JSON.stringify(buildSyncPayload())
+    });
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok || !j.ok) throw new Error(j.error || ("HTTP " + res.status));
+    applyMergedState(j.merged || {});
+    if (!silent) toast("☁️ 云同步成功（已合并双端进度）");
+  } catch(e) {
+    updateCloudStatusUI("❌ 同步失败：" + e.message, "var(--bad, #dc2626)");
+    if (!silent) toast("同步失败：" + e.message);
+  }
+}
+window.saveCloudCfg = () => {
+  state.cloudSync = Object.assign({}, state.cloudSync, {
+    workerUrl: cfgWorkerUrl.value.trim(),
+    syncId: cfgSyncId.value.trim(),
+    passcode: cfgPasscode.value.trim(),
+    autoSync: document.getElementById("cfgAutoSync") ? document.getElementById("cfgAutoSync").checked : true
+  });
+  saveState(true);
+  updateCloudStatusUI();
+  toast("云同步配置已保存");
+};
+window.saveAndSyncCloud = async () => {
+  window.saveCloudCfg();
+  await syncCloudNow(false);
+};
+window.toggleAutoSync = checked => {
+  state.cloudSync.autoSync = Boolean(checked);
+  saveState(true);
+  toast(checked ? "已开启自动云同步" : "已关闭自动云同步");
+};
+window.testCloudSync = async () => {
+  window.saveCloudCfg();
+  const cfg = getCloudCfg();
+  if (!cfg.url || !cfg.passcode) { toast("请先填写 Worker 地址和同步口令"); return; }
+  updateCloudStatusUI("⏳ 正在测试连接…", "var(--muted)");
+  try {
+    const res = await fetch(cfg.url + "/api/health", { method: "GET", headers: cloudHeaders(cfg) });
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok || !j.ok) throw new Error(j.error || ("HTTP " + res.status));
+    updateCloudStatusUI(`✅ 连接正常 · KV 绑定：${j.hasKV ? "已就绪" : "未绑定"} · Sync ID: ${cfg.syncId}`, "var(--ok, #059669)");
+    toast("Worker 连接正常");
+  } catch(e) {
+    updateCloudStatusUI("❌ 连接失败：" + e.message, "var(--bad, #dc2626)");
+    toast("连接失败：" + e.message);
+  }
+};
+window.pullCloudSync = async () => {
+  window.saveCloudCfg();
+  const cfg = getCloudCfg();
+  if (!cfg.url || !cfg.passcode) { toast("请先填写 Worker 地址和同步口令"); return; }
+  updateCloudStatusUI("⏳ 正在从云端拉取…", "var(--muted)");
+  try {
+    const res = await fetch(cfg.url + "/api/sync", { method: "GET", headers: cloudHeaders(cfg) });
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok || !j.ok) throw new Error(j.error || ("HTTP " + res.status));
+    applyMergedState(j.data || {});
+    toast("⬇️ 已从云端拉取进度");
+  } catch(e) {
+    updateCloudStatusUI("❌ 拉取失败：" + e.message, "var(--bad, #dc2626)");
+    toast("拉取失败：" + e.message);
+  }
+};
 window.saveAiCfg = () => { state.aiConfig={baseUrl:cfgAiBase.value.trim(),model:cfgAiModel.value.trim(),apiKey:cfgAiKey.value.trim()}; saveState(); toast("AI 设置已保存"); };
 window.downloadTemplate = fmt => {
   const c = fmt==="json" ? JSON.stringify([{subject:"physio",chapter:1,type:"A",stem:"示例",options:{A:"A",B:"B",C:"C",D:"D"},answer:"B"}],null,2) : "subject,chapter,type,stem,A,B,C,D,answer\nphysio,1,A,示例,A,B,C,D,B";
@@ -1252,6 +1415,8 @@ window.resetProgress = () => { if(!confirm("确定重置全部进度？"))return
   renderPlanStrip();
   renderStudy();
   renderSettings();
+  const _ccfg = getCloudCfg();
+  if (_ccfg.autoSync && _ccfg.url && _ccfg.passcode) { syncCloudNow(true); }
 })();
 </script>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}</script>
