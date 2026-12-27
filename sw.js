@@ -1,4 +1,4 @@
-const CACHE_NAME = "kaoyan306-v18";
+const CACHE_NAME = "kaoyan306-v19";
 const CORE = ["./", "./index.html", "./manifest.json", "./data/catalog.json"];
 self.addEventListener("install", e => {
   self.skipWaiting();
