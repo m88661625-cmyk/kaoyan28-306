@@ -1963,10 +1963,10 @@
         "C": "2 型糖尿病",
         "D": "糖尿病前期"
       },
-      "answer": "B",
+      "answer": "C",
       "source": "past_paper",
       "sourcePage": "《内科学》第10版 第97章《糖尿病》· 书 p732（PDF p763）",
-      "editionNote": "",
+      "editionNote": "内科10版p728：起病缓无酮症有MODY家族史最似2型",
       "explanation": "正确项：B. 特发性1 型糖尿病",
       "cardIds": [],
       "textbookQuote": "表7-8-2 糖尿病诊断标准 诊断标准 静脉血浆葡萄糖或HbA1c 水平 典型糖尿病症状 加上随机血糖 ≥11.1mmol/L 或加上空腹血糖（FPG） ≥7.0mmol/L 或加上OGTT 2 小时血糖（2hPG） ≥11.1mmol/L 或加上HbA1c ≥6.5% 无糖尿病典型症状者，须改日复查确认 注：典型糖尿病症状包括烦渴多饮、"
@@ -1985,13 +1985,13 @@
         "C": "可给予双胍类口服降糖药",
         "D": "首选胰岛素治疗"
       },
-      "answer": "B",
+      "answer": "D",
       "source": "past_paper",
-      "sourcePage": "《内科学》第10版 第60章《继发性肾病》· 书 p493（PDF p524）",
-      "editionNote": "",
+      "sourcePage": "《内科学》第10版 第22章《高血压》· 书 p265（PDF p296）",
+      "editionNote": "内科10版p728：MODY无酮症、至少5年无需胰岛素",
       "explanation": "正确项：B. 可给予磺脲类口服降糖药",
       "cardIds": [],
-      "textbookQuote": "2. 控制血糖 DKD 病人糖化血红蛋白应控制在≤7%。常用的口服降糖药物包括八大类：①双 胍类；②α- 葡萄糖苷酶抑制剂；③磺酰脲类；④格列奈类；⑤噻唑烷二酮类；⑥二肽基肽酶 -4 抑制剂；⑦SGLT2i；⑧胰高血糖素样肽 -1 受体激动剂（GLP-1RA）。"
+      "textbookQuote": "＞65 岁 （女性） ● 吸烟或被动吸烟 ● 糖耐量受损和 / 或空腹血糖受损 ● 血脂异常 TC≥5.2mmol/L（200mg/dl） 或LDL-C＞3.4mmol/L（130mg/dl） 或HDL-C＜1.0mmol/L（40mg/dl） ● 早发心血管病家族史（一级亲属 发病年龄＜50 岁） ● 腹型肥胖（腰围：男性≥90cm， "
     },
     {
       "id": "2024_090",
